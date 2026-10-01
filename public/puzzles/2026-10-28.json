@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0057",
+  "number": 57,
+  "date": "2026-10-28",
+  "answer": {
+    "makeId": "mz",
+    "make": "MZ",
+    "modelId": "mz-baghira",
+    "model": "Baghira",
+    "year": 2004,
+    "acceptModelIds": [
+      "mz-baghira"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.5,
+      "y": 0.6
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0057/l1.webp",
+        "w": 359,
+        "h": 269,
+        "rect": {
+          "w": 359,
+          "h": 269
+        },
+        "bytes": 10202
+      },
+      {
+        "level": 2,
+        "src": "img/0057/l2.webp",
+        "w": 620,
+        "h": 465,
+        "rect": {
+          "w": 620,
+          "h": 465
+        },
+        "bytes": 28918
+      },
+      {
+        "level": 3,
+        "src": "img/0057/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1044,
+          "h": 783
+        },
+        "bytes": 63906
+      },
+      {
+        "level": 4,
+        "src": "img/0057/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1795,
+          "h": 1346
+        },
+        "bytes": 105408
+      },
+      {
+        "level": 5,
+        "src": "img/0057/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3101,
+          "h": 2326
+        },
+        "bytes": 132080
+      }
+    ],
+    "full": {
+      "src": "img/0057/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 239666
+    }
+  },
+  "credit": {
+    "fileTitle": "File:MuZ 660E Baghira Bj2004.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:MuZ_660E_Baghira_Bj2004.jpg",
+    "author": "San Andreas",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2004: 'Bj2004' (Baujahr, a build year) in the Commons title and 'manufactured 2004' in the description; inside the blind range 1998-2007 and catalogYears 1998-2008. Capture date is 2013. | blind: MZ (MuZ) Baghira 660 Street Moto / Black Panther (supermoto wheels, black) 1998-2007 (high) | Black bike in low evening sun, so contrast is low and the left side of the frame is in shadow. The MZ logo on the engine case is about 0.11 from the focus and appears at level 2. Year rests on ",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-01"
+  }
+}

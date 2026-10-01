@@ -16,7 +16,7 @@
     "generate": "tsx tools/generate.ts",
     "catalog": "tsx tools/catalog.ts",
     "fetch": "tsx tools/fetch.ts",
-    "prefetch": "tsx tools/prefetch.ts",
+    "cache": "tsx tools/prefetch.ts",
     "crop": "tsx tools/crop.ts",
     "og": "tsx tools/og.ts",
     "schedule": "tsx tools/schedule.ts",

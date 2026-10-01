@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0060",
+  "number": 60,
+  "date": "2026-10-31",
+  "answer": {
+    "makeId": "triumph",
+    "make": "Triumph",
+    "modelId": "triumph-rocket-iii",
+    "model": "Rocket III",
+    "year": 2011,
+    "acceptModelIds": [
+      "triumph-rocket-iii"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.35,
+      "y": 0.56
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0060/l1.webp",
+        "w": 455,
+        "h": 341,
+        "rect": {
+          "w": 455,
+          "h": 341
+        },
+        "bytes": 20746
+      },
+      {
+        "level": 2,
+        "src": "img/0060/l2.webp",
+        "w": 786,
+        "h": 590,
+        "rect": {
+          "w": 786,
+          "h": 590
+        },
+        "bytes": 53530
+      },
+      {
+        "level": 3,
+        "src": "img/0060/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1324,
+          "h": 993
+        },
+        "bytes": 72938
+      },
+      {
+        "level": 4,
+        "src": "img/0060/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2276,
+          "h": 1707
+        },
+        "bytes": 96786
+      },
+      {
+        "level": 5,
+        "src": "img/0060/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3932,
+          "h": 2949
+        },
+        "bytes": 112196
+      }
+    ],
+    "full": {
+      "src": "img/0060/full.webp",
+      "w": 1400,
+      "h": 1076,
+      "bytes": 246608
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Triumph Rocket III (1).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Triumph_Rocket_III_(1).jpg",
+    "author": "Cjp24",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2011 from the Commons description ('Triumph Rocket III de 2011'). Capture date is 2019, so 2011 is not the photo year. It sits inside the blind range 2010-2017 (Roadster) and catalog 2004-2020. | blind: Triumph Rocket III Roadster (blacked-out 2294cc triple) 2010-2017 (medium) | A second motorcycle is partly visible directly behind the headlamps and cannot be cropped out. The description does not name the Roadster variant, so it is published as the family entry. 'de 2011' is unq",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-01"
+  }
+}

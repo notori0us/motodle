@@ -259,7 +259,7 @@ export async function checkCandidate(candidate: ReviewCandidate, opts: CheckCand
   if (result.wouldFetch || !result.data) {
     throw new Error(
       `check.ts: candidate ${candidate.candidateId} original is not cached at ${opts.cacheDir} — run ` +
-        '"npm run prefetch" first (check.ts never downloads anything itself).',
+        '"npm run cache" first (check.ts never downloads anything itself).',
     );
   }
 

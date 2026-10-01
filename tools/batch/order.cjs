@@ -1,5 +1,5 @@
 // Reorder approved candidates in the review file for variety; drop duplicate models (keep the best); optional holds.
-// Usage: node order.js <review.json> <pool.json> <pool2.json> [heldIds,comma]
+// Usage: node order.cjs <review.json> <pool.json> <pool2.json> [heldIds,comma]
 const fs = require('fs');
 const [,, reviewPath, poolA, poolB, heldArg] = process.argv;
 const held = new Set((heldArg || '').split(',').filter(Boolean));

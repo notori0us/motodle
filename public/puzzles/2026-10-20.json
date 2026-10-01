@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0049",
+  "number": 49,
+  "date": "2026-10-20",
+  "answer": {
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-monkey",
+    "model": "Monkey",
+    "year": 2019,
+    "acceptModelIds": [
+      "honda-monkey"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.6,
+      "y": 0.61
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0049/l1.webp",
+        "w": 355,
+        "h": 266,
+        "rect": {
+          "w": 355,
+          "h": 266
+        },
+        "bytes": 6978
+      },
+      {
+        "level": 2,
+        "src": "img/0049/l2.webp",
+        "w": 612,
+        "h": 459,
+        "rect": {
+          "w": 612,
+          "h": 459
+        },
+        "bytes": 18722
+      },
+      {
+        "level": 3,
+        "src": "img/0049/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1031,
+          "h": 773
+        },
+        "bytes": 37172
+      },
+      {
+        "level": 4,
+        "src": "img/0049/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1773,
+          "h": 1330
+        },
+        "bytes": 60558
+      },
+      {
+        "level": 5,
+        "src": "img/0049/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3062,
+          "h": 2297
+        },
+        "bytes": 86122
+      }
+    ],
+    "full": {
+      "src": "img/0049/full.webp",
+      "w": 1400,
+      "h": 1750,
+      "bytes": 204632
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Barber Vintage Motorsports Museum (Birmingham, Alabama) - 2019 Honda Monkey.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Barber_Vintage_Motorsports_Museum_(Birmingham,_Alabama)_-_2019_Honda_Monkey.jpg",
+    "author": "Nheyob",
+    "license": {
+      "id": "CC0",
+      "name": "CC0",
+      "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "jurisdiction": null
+    },
+    "attributionRequired": false,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2019, from the Commons title and description ('2019 Honda Monkey', Barber museum label). It falls inside the blind range 2018-2026 and catalogYears 1961-present. Revived-nameplate check: the text year and the blind range are both the modern 125 generation (2018 on), same era. The capture date is 2024, so it is not a photo-date echo. No operator override. | blind: Honda Monkey 125 (Z125MA, JB02/JB03) 2018-2026 (high) | Two things to glance at. (1) A red vehicle with script letter",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-01"
+  }
+}

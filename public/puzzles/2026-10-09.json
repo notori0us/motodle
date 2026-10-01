@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0038",
+  "number": 38,
+  "date": "2026-10-09",
+  "answer": {
+    "makeId": "laverda",
+    "make": "Laverda",
+    "modelId": "laverda-750sfc",
+    "model": "750 SFC",
+    "year": 1972,
+    "acceptModelIds": [
+      "laverda-750sfc"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.74,
+      "y": 0.73
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0038/l1.webp",
+        "w": 425,
+        "h": 319,
+        "rect": {
+          "w": 425,
+          "h": 319
+        },
+        "bytes": 11912
+      },
+      {
+        "level": 2,
+        "src": "img/0038/l2.webp",
+        "w": 735,
+        "h": 551,
+        "rect": {
+          "w": 735,
+          "h": 551
+        },
+        "bytes": 36916
+      },
+      {
+        "level": 3,
+        "src": "img/0038/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1237,
+          "h": 928
+        },
+        "bytes": 50494
+      },
+      {
+        "level": 4,
+        "src": "img/0038/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2127,
+          "h": 1595
+        },
+        "bytes": 46794
+      },
+      {
+        "level": 5,
+        "src": "img/0038/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3674,
+          "h": 2756
+        },
+        "bytes": 57624
+      }
+    ],
+    "full": {
+      "src": "img/0038/full.webp",
+      "w": 1400,
+      "h": 967,
+      "bytes": 92068
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1972 Laverda 750 SFC 1st series noBG.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1972_Laverda_750_SFC_1st_series_noBG.jpg",
+    "author": "Quelle: User:Alfvanbeem / Freisteller, Bildbearbeitung & Retusche von Auge=mit",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1972. 'Bj. 1972' (Baujahr, a build year) in the description and a leading '1972' in the title; inside the blind range 1971-1973 and the catalog years 1971-1976. | blind: Laverda 750 SFC (drum-brake early series) 1971-1973 (high) | Background was digitally removed (retouched image), with slight halo edges. The catalog name covers the SFC, which is itself a production racer. The Shell sticker and '58' plate appear at wider zoom levels (not spoilers).",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-01"
+  }
+}

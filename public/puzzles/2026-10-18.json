@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0047",
+  "number": 47,
+  "date": "2026-10-18",
+  "answer": {
+    "makeId": "triumph",
+    "make": "Triumph",
+    "modelId": "triumph-trident-900",
+    "model": "Trident 900",
+    "year": 1994,
+    "acceptModelIds": [
+      "triumph-trident-900"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.52,
+      "y": 0.54
+    },
+    "sourceCrop": {
+      "x": 0,
+      "y": 0.035,
+      "w": 1,
+      "h": 0.965
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0047/l1.webp",
+        "w": 304,
+        "h": 228,
+        "rect": {
+          "w": 304,
+          "h": 228
+        },
+        "bytes": 5498
+      },
+      {
+        "level": 2,
+        "src": "img/0047/l2.webp",
+        "w": 526,
+        "h": 395,
+        "rect": {
+          "w": 526,
+          "h": 395
+        },
+        "bytes": 13208
+      },
+      {
+        "level": 3,
+        "src": "img/0047/l3.webp",
+        "w": 885,
+        "h": 664,
+        "rect": {
+          "w": 885,
+          "h": 664
+        },
+        "bytes": 54186
+      },
+      {
+        "level": 4,
+        "src": "img/0047/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1522,
+          "h": 1142
+        },
+        "bytes": 104908
+      },
+      {
+        "level": 5,
+        "src": "img/0047/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2629,
+          "h": 1972
+        },
+        "bytes": 143800
+      }
+    ],
+    "full": {
+      "src": "img/0047/full.webp",
+      "w": 1400,
+      "h": 963,
+      "bytes": 246166
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Triumph Trident 900 right.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Triumph_Trident_900_right.jpg",
+    "author": "Nimbus227",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 1994, from the Commons description's leading year ('1994 Triumph Trident 900 motorcycle right side view'). It falls inside the blind range 1991-1998 and catalogYears 1991-1998. The capture date is 2022, so it is not a photo-date echo. No operator override. | blind: Triumph Trident 900 (Hinckley T309) 1991-1998 (high) | Glance at three things. (1) The year rests on the uploader's description only, and the blind agent thought the green/cream scheme suggests 1995-1998, so 1994 coul",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-01"
+  }
+}

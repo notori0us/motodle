@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0050",
+  "number": 50,
+  "date": "2026-10-21",
+  "answer": {
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-crf250l",
+    "model": "CRF250L",
+    "year": 2012,
+    "acceptModelIds": [
+      "honda-crf250l"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.36,
+      "y": 0.56
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0050/l1.webp",
+        "w": 277,
+        "h": 208,
+        "rect": {
+          "w": 277,
+          "h": 208
+        },
+        "bytes": 8078
+      },
+      {
+        "level": 2,
+        "src": "img/0050/l2.webp",
+        "w": 479,
+        "h": 359,
+        "rect": {
+          "w": 479,
+          "h": 359
+        },
+        "bytes": 21560
+      },
+      {
+        "level": 3,
+        "src": "img/0050/l3.webp",
+        "w": 806,
+        "h": 605,
+        "rect": {
+          "w": 806,
+          "h": 605
+        },
+        "bytes": 49722
+      },
+      {
+        "level": 4,
+        "src": "img/0050/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1386,
+          "h": 1040
+        },
+        "bytes": 71208
+      },
+      {
+        "level": 5,
+        "src": "img/0050/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2394,
+          "h": 1796
+        },
+        "bytes": 90624
+      }
+    ],
+    "full": {
+      "src": "img/0050/full.webp",
+      "w": 1400,
+      "h": 1400,
+      "bytes": 171424
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Honda CRF250L 2011 Tokyo Motor Show-2.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Honda_CRF250L_2011_Tokyo_Motor_Show-2.jpg",
+    "author": "PekePON",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2012 from the Commons description ('CRF250L 2012', shot at the Tokyo Motor Show). The show and capture date are December 2011 (title says 2011), so 2012 is not the event or capture year; it is the launch model year. It sits inside the blind range 2012-2016 and catalog 2012-present. | blind: Honda CRF250L (first generation, show/pre-production display bike) 2012-2016 (high) | Floor placard at bottom centre (x 0.31-0.62, y 0.84-1.0) legibly reads 'CRF250L' (model name, no year). I",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-01"
+  }
+}

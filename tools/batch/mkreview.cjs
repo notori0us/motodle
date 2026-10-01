@@ -1,5 +1,5 @@
 // Build the operator review page: one row per scheduled puzzle with l1 / l4 / full previews, the answer, and both verifier verdicts.
-// Usage: node mkreview.js <out.html> <review.json> <pool.json,pool2.json> <verdicts-A.json,verdicts-B.json,...> <fromDate>
+// Usage: node mkreview.cjs <out.html> <review.json> <pool.json,pool2.json> <verdicts-A.json,verdicts-B.json,...> <fromDate>
 const fs = require('fs'); const path = require('path'); const sharp = require('sharp');
 const [,, outPath, reviewPath, poolsArg, verdictsArg, fromDate] = process.argv;
 const review = JSON.parse(fs.readFileSync(reviewPath));

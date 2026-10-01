@@ -1,4 +1,4 @@
-// Triage the fetched review file into a verification pool. Usage: node triage.js <review.json> <out pool.json> [cap]
+// Triage the fetched review file into a verification pool. Usage: node triage.cjs <review.json> <out pool.json> [cap]
 const fs = require('fs');
 const [,, reviewPath, outPath, capArg] = process.argv;
 const CAP = Number(capArg || 90);

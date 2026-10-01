@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0042",
+  "number": 42,
+  "date": "2026-10-13",
+  "answer": {
+    "makeId": "ducati",
+    "make": "Ducati",
+    "modelId": "ducati-monster-696",
+    "model": "Monster 696",
+    "year": 2012,
+    "acceptModelIds": [
+      "ducati-monster-696"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.47,
+      "y": 0.65
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0042/l1.webp",
+        "w": 380,
+        "h": 285,
+        "rect": {
+          "w": 380,
+          "h": 285
+        },
+        "bytes": 7514
+      },
+      {
+        "level": 2,
+        "src": "img/0042/l2.webp",
+        "w": 657,
+        "h": 493,
+        "rect": {
+          "w": 657,
+          "h": 493
+        },
+        "bytes": 26372
+      },
+      {
+        "level": 3,
+        "src": "img/0042/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1106,
+          "h": 830
+        },
+        "bytes": 66384
+      },
+      {
+        "level": 4,
+        "src": "img/0042/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1901,
+          "h": 1426
+        },
+        "bytes": 98774
+      },
+      {
+        "level": 5,
+        "src": "img/0042/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3283,
+          "h": 2462
+        },
+        "bytes": 127548
+      }
+    ],
+    "full": {
+      "src": "img/0042/full.webp",
+      "w": 1400,
+      "h": 1400,
+      "bytes": 231048
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Ducati Monster 696, 2012.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ducati_Monster_696,_2012.jpg",
+    "author": "Thomas Skowron",
+    "license": {
+      "id": "CC-BY-4.0",
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2012: in the title ('Ducati Monster 696, 2012') and leading the description ('2012 Ducati Monster 696'). It is inside the blind range 2008-2014 and catalog 2008-2014, and is not the capture year (2015). | blind: Ducati Monster 696 2008-2014 (high) | Clutch-cover 'DUCATI' wordmark enters the window from about level 2-3. Displacement badging is not legible, so 696 rather than another small Monster rests on the Commons text plus the double-sided swingarm. Car wheel visible top righ",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-01"
+  }
+}

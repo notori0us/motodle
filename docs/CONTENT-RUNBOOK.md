@@ -26,7 +26,7 @@ candidates → 182 eligible → 125 reviewed → 46 approved → 33 shipped.
 1. **Fetch.** Pick model ids (all of them is fine; misses are cheap) and run the Commons walk:
    ```sh
    node -e 'const c=require("./public/catalog.json");console.log(c.models.map(m=>m.id).join("\n"))' > /tmp/models.txt
-   npm run fetch -- --models-file /tmp/models.txt --out data/review/$(date -u +%F)-batch01.json --per-model 8
+   npx tsx tools/fetch.ts --models-file /tmp/models.txt --out data/review/$(date -u +%F)-batch01.json --per-model 8
    ```
    Serial, rate-limited, ~8 minutes for the original 333 ids; since the 2026-09-12 catalog
    expansion (816 models) a run over every id walks ~800 categories, ~20 minutes serial. Many of
@@ -44,31 +44,37 @@ candidates → 182 eligible → 125 reviewed → 46 approved → 33 shipped.
    marker, portrait aspect, description-only year, absent model name, SDC P180 presence/match,
    uploader) — shown to the operator, never auto-decided.
 2. **Triage** into a pool (usable 4:3 width ≥ 2182 px, year confidence high/medium, ≤ 2 per
-   model, balanced by make; skip models already scheduled):
+   model, balanced by make):
    ```sh
-   node tools/batch/triage.js data/review/<batch>.json /tmp/pool.json 90
+   node tools/batch/triage.cjs data/review/<batch>.json /tmp/pool.json 90
    ```
-   Then attach the cached Commons descriptions (the same script's sibling logic lives at the
-   bottom of `triage.js` in comments; the first batch did it inline) and download thumbnails:
+   Triage does not skip models that already have a puzzle or candidates decided in an earlier
+   batch; filter those out of the review file first if the batch re-walks old categories. Then
+   download thumbnails and attach the cached Commons text (the adjudicator needs the description
+   and capture date; triage alone does not carry them):
    ```sh
    IDS=$(node -e 'console.log(require("/tmp/pool.json").map(x=>x.candidateId).join(","))')
-   npm run prefetch -- --review data/review/<batch>.json --ids "$IDS" --thumbs /tmp/thumbs
+   npm run cache -- --review data/review/<batch>.json --ids "$IDS" --decisions all --thumbs /tmp/thumbs
+   node tools/batch/attach-commons.cjs /tmp/pool.json /tmp/pool /tmp/thumbs   # writes /tmp/pool/bNN.json + args.json
    ```
 3. **Verify** with the Workflow tool (user opt-in required — "use a workflow"). Script:
-   `tools/batch/workflows/content-verify.js`. Args: `{ ids: [...], thumbsDir, poolPath, today, start }`.
-   Stage 1 identifies each photo BLIND (no metadata, only the image + catalog); stage 2
-   adjudicates against Commons text + catalog years + the blind result and proposes
-   focus/sourceCrop. Both Opus. Batches of 8 per agent. On a 4-core box the per-workflow cap is
-   2 concurrent agents, so split 90 ids across 2–3 workflow runs. Save each run's `rows` to
-   `/tmp/verdicts-N.json`.
-4. **Apply** verdicts, cache originals, order for variety, dry-run:
+   `tools/batch/workflows/content-verify.js`, args = the contents of `/tmp/pool/args.json`
+   (`{ repo, thumbsDir, poolDir, batches }`). Stage 1 identifies each photo BLIND (no metadata,
+   only the image + catalog); stage 2 adjudicates against Commons text + catalog years + the
+   blind result and proposes focus/sourceCrop. Both Opus, batches of 8 per agent; on a 4-core box
+   2 agents run at a time. Save the run's `rows` to `/tmp/verdicts-1.json`.
+4. **Apply** verdicts, cache originals, order for variety, dry-run. `apply-verdicts` HOLDS (leaves
+   `pending` with a `HELD` note) any approval without a focus point, with a blind model id that
+   differs from the claim, or with a sourceCrop that leaves less than 2182 px; a `VARIANT` line
+   means add both the family and variant id to that puzzle's `acceptModelIds` by hand after
+   scheduling. Run `npm run check:content` (OCR for legible years) after caching originals:
    ```sh
-   node tools/batch/apply-verdicts.js data/review/<batch>.json /tmp/verdicts-1.json /tmp/pool.json   # once per run
-   npm run prefetch -- --review data/review/<batch>.json --decisions approve --originals
-   node tools/batch/order.js data/review/<batch>.json /tmp/pool.json /tmp/pool.json <heldIds,comma>
+   node tools/batch/apply-verdicts.cjs data/review/<batch>.json /tmp/verdicts-1.json /tmp/pool.json $(date -u +%F)   # once per run
+   npm run cache -- --review data/review/<batch>.json --decisions approve --originals
+   node tools/batch/order.cjs data/review/<batch>.json /tmp/pool.json /tmp/pool.json <heldIds,comma>
    npm run schedule -- --review data/review/<batch>.json --start <first free date> --dry-run
    ```
-   `order.js` keeps one photo per model and alternates era and make across consecutive days.
+   `order.cjs` keeps one photo per model and alternates era and make across consecutive days.
 5. **Schedule.** `npm run schedule` (no `--dry-run`) crops every approved candidate. If it throws
    `crop.ts: no WebP quality … fits budget`, the candidate right after the last written date is
    too detailed for the byte budgets: set it to `pending` with a `HELD:` note and re-run;
@@ -78,7 +84,7 @@ candidates → 182 eligible → 125 reviewed → 46 approved → 33 shipped.
    `{ puzzles: [{number, date}, …] }`. Views l1/l2/l4/full per puzzle for legible years,
    faces, placards, blank first clues. Apply any `fix` (focus/sourceCrop into `operator.*`),
    re-run schedule, re-check the changed puzzles by eye.
-7. **Review page** for the operator: `NODE_PATH=$PWD/node_modules node tools/batch/mkreview.js
+7. **Review page** for the operator: `NODE_PATH=$PWD/node_modules node tools/batch/mkreview.cjs
    /tmp/review.html data/review/<batch>.json /tmp/pool.json /tmp/verdicts-1.json,… <fromDate>`
    and publish it as an artifact. The operator spot-checks and can veto any future date.
 8. **Commit** `public/puzzles`, `docs/ATTRIBUTION.md`, a copy of the batch under
@@ -142,7 +148,7 @@ What it does, in order — every step through "pre-flight checks" runs whether o
 the preview page from step 5 is where *you* look for legible year text on l4/l5 before shipping.
 `data/review/manual.json` is `.gitignore`d; copy `data/review/manual.json` to
 `docs/content-review/manual.json` in the same commit so a later wrong-year fix (ROADMAP item 1)
-has a committed file to edit. Never run `npm run prefetch` over a manual review file — a `--file`
+has a committed file to edit. Never run `npm run cache` over a manual review file — a `--file`
 candidate's `thumbUrl`/`originalUrl` are the synthetic `motodle://local-upload/<sha>` scheme,
 which goes to a real (and unsupported) `fetch()` once the 7-day cache entry `add` wrote has
 expired.
@@ -162,7 +168,7 @@ not a replacement contract — and is the fallback if the wrapper itself is ever
    candidate block, PLAN §3.4 shape; `schema/review.schema.json` validates it).
 3. Edit the candidate: `decision: "approve"`, `operator.year` if the title's year is not the
    model year, `operator.focus`, `operator.sourceCrop` if a placard or second bike must go.
-4. `npm run prefetch -- --review data/review/manual.json --originals`, then
+4. `npm run cache -- --review data/review/manual.json --originals`, then
    `npm run schedule -- --review data/review/manual.json --start <date>`, then look at
    `public/puzzles/img/NNNN/l1.webp` … `full.webp` yourself, then `npm run generate`, `npm test`,
    commit, push.

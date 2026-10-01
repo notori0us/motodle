@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0046",
+  "number": 46,
+  "date": "2026-10-17",
+  "answer": {
+    "makeId": "mz",
+    "make": "MZ",
+    "modelId": "mzts250",
+    "model": "TS 250",
+    "year": 1978,
+    "acceptModelIds": [
+      "mzts250"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.52,
+      "y": 0.56
+    },
+    "sourceCrop": {
+      "x": 0.09,
+      "y": 0,
+      "w": 0.615,
+      "h": 1
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0046/l1.webp",
+        "w": 279,
+        "h": 209,
+        "rect": {
+          "w": 279,
+          "h": 209
+        },
+        "bytes": 6632
+      },
+      {
+        "level": 2,
+        "src": "img/0046/l2.webp",
+        "w": 482,
+        "h": 362,
+        "rect": {
+          "w": 482,
+          "h": 362
+        },
+        "bytes": 18914
+      },
+      {
+        "level": 3,
+        "src": "img/0046/l3.webp",
+        "w": 812,
+        "h": 609,
+        "rect": {
+          "w": 812,
+          "h": 609
+        },
+        "bytes": 38218
+      },
+      {
+        "level": 4,
+        "src": "img/0046/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1396,
+          "h": 1047
+        },
+        "bytes": 54244
+      },
+      {
+        "level": 5,
+        "src": "img/0046/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2412,
+          "h": 1809
+        },
+        "bytes": 79634
+      }
+    ],
+    "full": {
+      "src": "img/0046/full.webp",
+      "w": 1400,
+      "h": 1280,
+      "bytes": 156986
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Hochgurgl-Top Mountain Motorcycle Museum-MZ TS 250 (Mlitary)-1978-243ccm-01ESD.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hochgurgl-Top_Mountain_Motorcycle_Museum-MZ_TS_250_(Mlitary)-1978-243ccm-01ESD.jpg",
+    "author": "Rikki Mitterer",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1978, no override. Description says 'built in 1978 in Zschopau' (a build year) and the title carries 1978. It falls inside the blind range 1973-1981 and catalogYears 1973-1981. | blind: MZ TS 250 (military/NVA version, likely TS 250/1) 1973-1981 (medium) | The crop's right edge is tight: the tyre's edge and the placard's left edge nearly coincide at about x 0.70, estimated from the thumbnail. The operator should check at full size that no '1978' or 'MZ' placard text survives and",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-01"
+  }
+}

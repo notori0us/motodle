@@ -3,7 +3,7 @@ export const meta = {
   description: 'Vision check of every scheduled puzzle\'s rendered crops for spoilers, faces, blank first clues and bad crops',
   phases: [{ title: 'Crop check', detail: 'view l1/l2/l4/full per puzzle', model: 'opus' }],
 }
-const REPO = '.' // agents run with the repository root as their working directory
+const REPO = args.repo || '.' // absolute repo root; '.' only works when agents start in the repository
 const puzzles = args.puzzles
 const BATCH = 6
 const batches = []
