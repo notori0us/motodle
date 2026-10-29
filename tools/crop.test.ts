@@ -1,6 +1,10 @@
+import { promises as fs } from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import sharp from 'sharp';
 import { describe, expect, it } from 'vitest';
-import { assertInvariants, baseRect, computeExtractRects } from './crop';
-import { MIN_LEVEL1_PX } from '../schema/constants';
+import { assertInvariants, baseRect, computeExtractRects, cropImage } from './crop';
+import { DEFAULT_CROP_FRACTIONS, FULL_TARGET_WIDTH, MIN_LEVEL1_PX } from '../schema/constants';
 
 describe('baseRect', () => {
   it('returns the full width when W/H already equals or exceeds 4:3', () => {
@@ -91,5 +95,22 @@ describe('assertInvariants', () => {
     // A tiny image where two large fractions both saturate at the full width.
     const rects = computeExtractRects(300, 300, { x: 0.5, y: 0.5 }, [0.95, 0.97, 0.99, 1.0, 1.0]);
     expect(() => assertInvariants(rects)).toThrow(/strictly increasing/);
+  });
+});
+
+describe('cropImage — EXIF orientation', () => {
+  it('honours a rotated orientation tag (portrait display of a landscape-encoded JPEG)', async () => {
+    const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'motodle-crop-'));
+    const inputPath = path.join(dir, 'rotated.jpg');
+    // 3200x2400 pixels, orientation 6 = displayed rotated 90° clockwise, i.e. 2400x3200.
+    await sharp({ create: { width: 3200, height: 2400, channels: 3, background: '#4080c0' } })
+      .withMetadata({ orientation: 6 })
+      .jpeg()
+      .toFile(inputPath);
+    const out = await cropImage({ inputPath, outDir: path.join(dir, 'out'), focus: { x: 0.5, y: 0.5 } });
+    expect(out.full.w).toBe(Math.min(FULL_TARGET_WIDTH, 2400));
+    expect(out.full.h).toBe(Math.round(3200 * (Math.min(FULL_TARGET_WIDTH, 2400) / 2400)));
+    const expected = computeExtractRects(2400, 3200, { x: 0.5, y: 0.5 }, DEFAULT_CROP_FRACTIONS);
+    expect(out.levels.map((l) => l.rect)).toEqual(expected.map((r) => ({ w: r.bw, h: r.bh })));
   });
 });

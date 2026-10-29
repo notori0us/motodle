@@ -149,7 +149,13 @@ export async function cropImage(opts: CropOptions): Promise<CropOutput> {
 
   await fs.mkdir(opts.outDir, { recursive: true });
 
-  const meta = await sharp(opts.inputPath).metadata();
+  // Bake any EXIF orientation in first, so width/height and every rect refer to the displayed image.
+  let input: string | Buffer = opts.inputPath;
+  let meta = await sharp(opts.inputPath).metadata();
+  if (meta.orientation && meta.orientation !== 1) {
+    input = await sharp(opts.inputPath).rotate().png().toBuffer();
+    meta = await sharp(input).metadata();
+  }
   if (!meta.width || !meta.height) {
     throw new Error(`crop.ts: could not read dimensions of ${opts.inputPath}`);
   }
@@ -168,12 +174,12 @@ export async function cropImage(opts: CropOptions): Promise<CropOutput> {
     const top = clamp(Math.round(sourceCrop.y * meta.height), 0, meta.height - 1);
     const width = clamp(Math.round(sourceCrop.w * meta.width), 1, meta.width - left);
     const height = clamp(Math.round(sourceCrop.h * meta.height), 1, meta.height - top);
-    const croppedBuffer = await sharp(opts.inputPath).extract({ left, top, width, height }).png().toBuffer();
+    const croppedBuffer = await sharp(input).extract({ left, top, width, height }).png().toBuffer();
     baseImage = sharp(croppedBuffer);
     W = width;
     H = height;
   } else {
-    baseImage = sharp(opts.inputPath);
+    baseImage = sharp(input);
     W = meta.width;
     H = meta.height;
   }
