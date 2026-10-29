@@ -1,7 +1,8 @@
-// Triage the fetched review file into a verification pool. Usage: node triage.cjs <review.json> <out pool.json> [cap]
+// Triage the fetched review file into a verification pool. Usage: node triage.cjs <review.json> <out pool.json> [cap] [perModel]
 const fs = require('fs');
-const [,, reviewPath, outPath, capArg] = process.argv;
+const [,, reviewPath, outPath, capArg, perModelArg] = process.argv;
 const CAP = Number(capArg || 90);
+const PER_MODEL = Number(perModelArg || 2);
 const MIN = 2182;
 const r = JSON.parse(fs.readFileSync(reviewPath, 'utf8'));
 const cat = JSON.parse(fs.readFileSync(require('path').join(__dirname, '../../public/catalog.json'), 'utf8'));
@@ -32,7 +33,7 @@ while (pool.length < CAP && progress) {
     const mids = Object.keys(modelsOf).filter(m => modelsOf[m].length > 0).sort((a, b) => (perModel[a] || 0) - (perModel[b] || 0));
     if (!mids.length) continue;
     const mid = mids[0];
-    if ((perModel[mid] || 0) >= 2) continue; // at most 2 candidates per model in the pool
+    if ((perModel[mid] || 0) >= PER_MODEL) continue; // per-model cap (default 2)
     const x = modelsOf[mid].shift(); perModel[mid] = (perModel[mid] || 0) + 1; pool.push(x); progress = true;
     if (pool.length >= CAP) break;
   }

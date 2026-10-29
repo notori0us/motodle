@@ -21,7 +21,10 @@ future date; nothing here posts anywhere or touches AWS.
 ## Batch path (AI vision review)
 
 Runs from the repo root. Numbers are from the first batch (2026-09-03): 330 models → 1,041
-candidates → 182 eligible → 125 reviewed → 46 approved → 33 shipped.
+candidates → 182 eligible → 125 reviewed → 46 approved → 33 shipped. Batch03 (2026-10-29,
+`--per-model 24` over 816 models): 4,614 candidates → 324 eligible on 111 unused models → 223
+reviewed → 52 approved → 35 shipped (5 byte-budget holds, 12 same-model duplicates). Expect
+about one shipped puzzle per three reviewed, and the unused-model count to bound the batch.
 
 1. **Fetch.** Pick model ids (all of them is fine; misses are cheap) and run the Commons walk:
    ```sh
@@ -48,8 +51,11 @@ candidates → 182 eligible → 125 reviewed → 46 approved → 33 shipped.
    ```sh
    node tools/batch/triage.cjs data/review/<batch>.json /tmp/pool.json 90
    ```
-   Triage does not skip models that already have a puzzle or candidates decided in an earlier
-   batch; filter those out of the review file first if the batch re-walks old categories. Then
+   Run `node tools/batch/exclude-earlier.cjs data/review/<batch>.json public/puzzles
+   data/review/<earlier>.json …` first: triage does not skip models that already have a puzzle
+   or candidates decided/held in an earlier batch. The optional fourth triage argument is the
+   per-model cap (default 2; batch03 used 3 because only 111 unused models had eligible photos —
+   extra photos per model raise that model's odds, they do not add days). Then
    download thumbnails and attach the cached Commons text (the adjudicator needs the description
    and capture date; triage alone does not carry them):
    ```sh
