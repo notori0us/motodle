@@ -4,20 +4,20 @@
   "number": 85,
   "date": "2026-11-25",
   "answer": {
-    "makeId": "harley-davidson",
-    "make": "Harley-Davidson",
-    "modelId": "harley-davidson-street-glide",
-    "model": "Street Glide",
-    "year": 2015,
+    "makeId": "yamaha",
+    "make": "Yamaha",
+    "modelId": "yamaha-royal-star",
+    "model": "Royal Star",
+    "year": 1996,
     "acceptModelIds": [
-      "harley-davidson-street-glide"
+      "yamaha-royal-star"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.35,
-      "y": 0.5
+      "x": 0.5,
+      "y": 0.62
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,24 +31,24 @@
       {
         "level": 1,
         "src": "img/0085/l1.webp",
-        "w": 444,
-        "h": 333,
+        "w": 533,
+        "h": 400,
         "rect": {
-          "w": 444,
-          "h": 333
+          "w": 533,
+          "h": 400
         },
-        "bytes": 13462
+        "bytes": 20920
       },
       {
         "level": 2,
         "src": "img/0085/l2.webp",
-        "w": 766,
-        "h": 575,
+        "w": 900,
+        "h": 675,
         "rect": {
-          "w": 766,
-          "h": 575
+          "w": 920,
+          "h": 690
         },
-        "bytes": 41108
+        "bytes": 58552
       },
       {
         "level": 3,
@@ -56,10 +56,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1290,
-          "h": 968
+          "w": 1550,
+          "h": 1163
         },
-        "bytes": 66236
+        "bytes": 90202
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2218,
-          "h": 1664
+          "w": 2664,
+          "h": 1998
         },
-        "bytes": 79400
+        "bytes": 96110
       },
       {
         "level": 5,
@@ -78,23 +78,23 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 3830,
-          "h": 2873
+          "w": 4601,
+          "h": 3451
         },
-        "bytes": 92566
+        "bytes": 93176
       }
     ],
     "full": {
       "src": "img/0085/full.webp",
       "w": 1400,
-      "h": 1050,
-      "bytes": 175034
+      "h": 932,
+      "bytes": 204206
     }
   },
   "credit": {
-    "fileTitle": "File:Harley-Davidson Street Glide (2015).jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Street_Glide_(2015).jpg",
-    "author": "Olinone",
+    "fileTitle": "File:Yamaha XVZ 1300 Royal Star.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Yamaha_XVZ_1300_Royal_Star.jpg",
+    "author": "Reisecruiser",
     "license": {
       "id": "CC-BY-SA-4.0",
       "name": "CC BY-SA 4.0",
@@ -107,8 +107,8 @@
   },
   "yearEvidence": {
     "confidence": "medium",
-    "source": "title+description",
-    "note": "Fetcher-proposed 2015 from the title and description 'Harley-Davidson Street Glide (2015)'. It is inside the blind Rushmore range 2014-2016 and the catalog range 2006-present. The capture year is 2023. | blind: Harley-Davidson Street Glide (FLHX, Rushmore Twin Cam 103) 2014-2016 (medium) | An apparel hang-tag at the top (x0.21-0.27, y0.0-0.10) cannot be cropped without clipping the windscreen. The operator should check at full resolution that it shows no 4-digit year. The horn cover is aftermark",
+    "source": "description",
+    "note": "Fetcher-proposed 1996 from the description 'Bj. 1996' (Baujahr = build year). That is inside the blind range 1996-2001 and the catalog range 1996-2013. Not an override. | blind: Yamaha Royal Star Tour Classic (XVZ1300) 1996-2001 (high) | The bike carries Tour Classic-style screen and bags. The catalog only has the family entry yamaha-royal-star, so that is fine. Background water ripples are mild texture.",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

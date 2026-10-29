@@ -4,20 +4,20 @@
   "number": 77,
   "date": "2026-11-17",
   "answer": {
-    "makeId": "harley-davidson",
-    "make": "Harley-Davidson",
-    "modelId": "harley-davidson-fatboy",
-    "model": "Fat Boy",
-    "year": 2018,
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-cb350",
+    "model": "CB350",
+    "year": 1971,
     "acceptModelIds": [
-      "harley-davidson-fatboy"
+      "honda-cb350"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.63,
-      "y": 0.57
+      "x": 0.54,
+      "y": 0.62
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,35 +31,35 @@
       {
         "level": 1,
         "src": "img/0077/l1.webp",
-        "w": 549,
-        "h": 412,
+        "w": 278,
+        "h": 209,
         "rect": {
-          "w": 549,
-          "h": 412
+          "w": 278,
+          "h": 209
         },
-        "bytes": 21852
+        "bytes": 8130
       },
       {
         "level": 2,
         "src": "img/0077/l2.webp",
-        "w": 900,
-        "h": 675,
+        "w": 480,
+        "h": 360,
         "rect": {
-          "w": 948,
-          "h": 711
+          "w": 480,
+          "h": 360
         },
-        "bytes": 54294
+        "bytes": 24576
       },
       {
         "level": 3,
         "src": "img/0077/l3.webp",
-        "w": 900,
-        "h": 675,
+        "w": 809,
+        "h": 607,
         "rect": {
-          "w": 1597,
-          "h": 1198
+          "w": 809,
+          "h": 607
         },
-        "bytes": 69092
+        "bytes": 63006
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2746,
-          "h": 2060
+          "w": 1390,
+          "h": 1043
         },
-        "bytes": 83752
+        "bytes": 99454
       },
       {
         "level": 5,
@@ -78,23 +78,23 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 4742,
-          "h": 3557
+          "w": 2401,
+          "h": 1801
         },
-        "bytes": 86026
+        "bytes": 112850
       }
     ],
     "full": {
       "src": "img/0077/full.webp",
       "w": 1400,
-      "h": 933,
-      "bytes": 173314
+      "h": 873,
+      "bytes": 192086
     }
   },
   "credit": {
-    "fileTitle": "File:Harley Davidson Fat Boy 2018 FLFBS.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_Fat_Boy_2018_FLFBS.jpg",
-    "author": "Nitot",
+    "fileTitle": "File:1971 Honda CB350K4.jpeg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1971_Honda_CB350K4.jpeg",
+    "author": "Chrisjapan",
     "license": {
       "id": "CC-BY-SA-4.0",
       "name": "CC BY-SA 4.0",
@@ -106,9 +106,9 @@
     "creditNote": "Own work"
   },
   "yearEvidence": {
-    "confidence": "medium",
+    "confidence": "high",
     "source": "title+description",
-    "note": "Fetcher-proposed 2018, from the title and description 'Fat Boy 2018 FLFBS 114 ci'. It is inside the blind range (2018-2024) and the catalog range (1990-present). The Sept 2017 capture date fits a 2018 model-year launch. Not an override. | blind: Harley-Davidson Softail Fat Boy 114 (FLFBS, Milwaukee-Eight) 2018-2024 (high) | The '114' air-cleaner badge sits just left of the focus and may appear at level 2. The tank bar-and-shield appears at level 3 or above, which is fine.",
+    "note": "Fetcher-proposed 1971, from the leading title token and the description '1971 Honda CB350 K4 Japanese Domestic model'. It is inside the blind range (1971-1973) and the catalog range (1968-1973). Not an override. | blind: Honda CB350 (K3/K4) 1971-1973 (high) | K-designations differ by market: JDM 1971 vs a US K4 at about 1972. The year is as the uploader stated, and a \u00b11 is possible. The usable width is 2527, close to the floor.",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

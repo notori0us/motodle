@@ -4,22 +4,27 @@
   "number": 97,
   "date": "2026-12-07",
   "answer": {
-    "makeId": "yamaha",
-    "make": "Yamaha",
-    "modelId": "yamaha-yzfr6",
-    "model": "YZF-R6",
-    "year": 2018,
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-versys-1000",
+    "model": "Versys 1000",
+    "year": 2012,
     "acceptModelIds": [
-      "yamaha-yzfr6"
+      "kawasaki-versys-1000"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.61,
-      "y": 0.51
+      "x": 0.51,
+      "y": 0.81
     },
-    "sourceCrop": null,
+    "sourceCrop": {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.785
+    },
     "cropFractions": [
       0.11,
       0.19,
@@ -31,35 +36,35 @@
       {
         "level": 1,
         "src": "img/0097/l1.webp",
-        "w": 246,
-        "h": 185,
+        "w": 285,
+        "h": 214,
         "rect": {
-          "w": 246,
-          "h": 185
+          "w": 285,
+          "h": 214
         },
-        "bytes": 4206
+        "bytes": 8982
       },
       {
         "level": 2,
         "src": "img/0097/l2.webp",
-        "w": 426,
-        "h": 320,
+        "w": 492,
+        "h": 369,
         "rect": {
-          "w": 426,
-          "h": 320
+          "w": 492,
+          "h": 369
         },
-        "bytes": 10186
+        "bytes": 23874
       },
       {
         "level": 3,
         "src": "img/0097/l3.webp",
-        "w": 717,
-        "h": 538,
+        "w": 829,
+        "h": 622,
         "rect": {
-          "w": 717,
-          "h": 538
+          "w": 829,
+          "h": 622
         },
-        "bytes": 28046
+        "bytes": 62356
       },
       {
         "level": 4,
@@ -67,10 +72,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1232,
-          "h": 924
+          "w": 1425,
+          "h": 1069
         },
-        "bytes": 64108
+        "bytes": 66018
       },
       {
         "level": 5,
@@ -78,27 +83,27 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2128,
-          "h": 1596
+          "w": 2461,
+          "h": 1846
         },
-        "bytes": 110024
+        "bytes": 56514
       }
     ],
     "full": {
       "src": "img/0097/full.webp",
       "w": 1400,
-      "h": 923,
-      "bytes": 198974
+      "h": 824,
+      "bytes": 85412
     }
   },
   "credit": {
-    "fileTitle": "File:2018 Yamaha YZF-R6-0.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2018_Yamaha_YZF-R6-0.jpg",
-    "author": "Kuro202",
+    "fileTitle": "File:Kawasaki Versys1000 Pearl Stardust White right-side 2011 Tokyo Motor Show.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kawasaki_Versys1000_Pearl_Stardust_White_right-side_2011_Tokyo_Motor_Show.jpg",
+    "author": "PekePON",
     "license": {
-      "id": "CC-BY-SA-4.0",
-      "name": "CC BY-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
       "jurisdiction": null
     },
     "attributionRequired": true,
@@ -106,9 +111,9 @@
     "creditNote": "Own work"
   },
   "yearEvidence": {
-    "confidence": "high",
-    "source": "title+description",
-    "note": "crop-check 2026-10-29 fix applied; Fetcher-proposed 2018, taken from the title/description '2018 Yamaha YZF-R6'. It is inside the blind RJ27 range of 2017-2020 and inside catalogYears 1999-2020. The capture year is 2022, so this is not a capture date. | blind: Yamaha YZF-R6 (RJ27 generation, R1-style front) 2017-2020 (high) | A large Kawasaki dealer sign with Japanese text sits top centre-right (x0.55-0.92, y0.03-0.28) and could misdirect at levels 4-5 and the reveal. The R6 Race (2021+) is unli",
+    "confidence": "medium",
+    "source": "description",
+    "note": "crop-check 2026-10-29 fix applied; Fetcher-proposed 2012 from the description, which labels the exhibited bike as the 2012 model. It is not the show or capture year (2011). It is inside the blind range and catalogYears. | blind: Kawasaki Versys 1000 (first gen, pearl white with panniers + top box) 2012-2014 (high) | The spec placard at bottom centre was only checked on the 960 px thumb. Glance at the full-resolution image to confirm the spec table has no model-year line (displacement '1,043' is ",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

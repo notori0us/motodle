@@ -4,20 +4,20 @@
   "number": 94,
   "date": "2026-12-04",
   "answer": {
-    "makeId": "kawasaki",
-    "make": "Kawasaki",
-    "modelId": "kawasaki-w650",
-    "model": "W650",
-    "year": 2000,
+    "makeId": "yamaha",
+    "make": "Yamaha",
+    "modelId": "yamaha-yzfr1",
+    "model": "YZF-R1",
+    "year": 2015,
     "acceptModelIds": [
-      "kawasaki-w650"
+      "yamaha-yzfr1"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.53,
-      "y": 0.66
+      "x": 0.35,
+      "y": 0.43
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,35 +31,35 @@
       {
         "level": 1,
         "src": "img/0094/l1.webp",
-        "w": 282,
-        "h": 212,
+        "w": 347,
+        "h": 260,
         "rect": {
-          "w": 282,
-          "h": 212
+          "w": 347,
+          "h": 260
         },
-        "bytes": 6912
+        "bytes": 5768
       },
       {
         "level": 2,
         "src": "img/0094/l2.webp",
-        "w": 486,
-        "h": 365,
+        "w": 600,
+        "h": 450,
         "rect": {
-          "w": 486,
-          "h": 365
+          "w": 600,
+          "h": 450
         },
-        "bytes": 26100
+        "bytes": 15360
       },
       {
         "level": 3,
         "src": "img/0094/l3.webp",
-        "w": 819,
-        "h": 614,
+        "w": 900,
+        "h": 675,
         "rect": {
-          "w": 819,
-          "h": 614
+          "w": 1010,
+          "h": 758
         },
-        "bytes": 60944
+        "bytes": 37858
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1408,
-          "h": 1056
+          "w": 1736,
+          "h": 1302
         },
-        "bytes": 85616
+        "bytes": 62206
       },
       {
         "level": 5,
@@ -78,23 +78,23 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2432,
-          "h": 1824
+          "w": 2998,
+          "h": 2249
         },
-        "bytes": 70742
+        "bytes": 77122
       }
     ],
     "full": {
       "src": "img/0094/full.webp",
       "w": 1400,
-      "h": 1050,
-      "bytes": 133690
+      "h": 1150,
+      "bytes": 168458
     }
   },
   "credit": {
-    "fileTitle": "File:Kawasaki W650 (1).JPG",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kawasaki_W650_(1).JPG",
-    "author": "Michael1952",
+    "fileTitle": "File:2015 Yamaha YZF-R1 crop.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1_crop.JPG",
+    "author": "Rainmaker47",
     "license": {
       "id": "CC-BY-SA-4.0",
       "name": "CC BY-SA 4.0",
@@ -103,12 +103,12 @@
     },
     "attributionRequired": true,
     "modified": "cropped, resized, re-encoded to WebP",
-    "creditNote": "Michael"
+    "creditNote": "Own work"
   },
   "yearEvidence": {
-    "confidence": "medium",
-    "source": "description",
-    "note": "Fetcher-proposed 2000 from the Commons description 'Kawasaki W650 2000'. It is inside the blind range 1999-2007 and catalogYears 1999-2007; no override. | blind: Kawasaki W650 1999-2007 (high) | The year 2000 comes only from free description text ('W650 2000 Albany ...'), not a 'model year' phrase. The W650 looked largely the same from 1999 to 2007, so the year can't be checked visually.",
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2015, from the leading title and description token; inside the blind range 2015-2019 and the catalog range 1998-present. Not an override. | blind: Yamaha YZF-R1 (RN32, 2015 generation) Race Blu 2015-2019 (high) | The 'YAMAHA' lower-fairing text sits at the edge of the level-2 window. The capture date in EXIF says 2011, which is a wrong camera clock and irrelevant. A partial YZ dirt bike is visible in the background at the far left.",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

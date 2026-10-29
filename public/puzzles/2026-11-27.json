@@ -4,20 +4,20 @@
   "number": 87,
   "date": "2026-11-27",
   "answer": {
-    "makeId": "honda",
-    "make": "Honda",
-    "modelId": "honda-vfr800",
-    "model": "VFR800",
-    "year": 2000,
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-ninja-zx9r",
+    "model": "Ninja ZX-9R",
+    "year": 2003,
     "acceptModelIds": [
-      "honda-vfr800"
+      "kawasaki-ninja-zx9r"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.38,
-      "y": 0.7
+      "x": 0.64,
+      "y": 0.72
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,24 +31,24 @@
       {
         "level": 1,
         "src": "img/0087/l1.webp",
-        "w": 359,
-        "h": 269,
+        "w": 338,
+        "h": 254,
         "rect": {
-          "w": 359,
-          "h": 269
+          "w": 338,
+          "h": 254
         },
-        "bytes": 11968
+        "bytes": 6878
       },
       {
         "level": 2,
         "src": "img/0087/l2.webp",
-        "w": 620,
-        "h": 465,
+        "w": 584,
+        "h": 438,
         "rect": {
-          "w": 620,
-          "h": 465
+          "w": 584,
+          "h": 438
         },
-        "bytes": 28454
+        "bytes": 19584
       },
       {
         "level": 3,
@@ -56,10 +56,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1044,
-          "h": 783
+          "w": 983,
+          "h": 737
         },
-        "bytes": 56330
+        "bytes": 52110
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1795,
-          "h": 1346
+          "w": 1690,
+          "h": 1268
         },
-        "bytes": 68150
+        "bytes": 81158
       },
       {
         "level": 5,
@@ -78,37 +78,37 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 3101,
-          "h": 2326
+          "w": 2918,
+          "h": 2189
         },
-        "bytes": 102768
+        "bytes": 116516
       }
     ],
     "full": {
       "src": "img/0087/full.webp",
       "w": 1400,
       "h": 1050,
-      "bytes": 231030
+      "bytes": 237150
     }
   },
   "credit": {
-    "fileTitle": "File:2000 Honda VFR800Fi.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2000_Honda_VFR800Fi.jpg",
-    "author": "Raoufhakam",
+    "fileTitle": "File:ZX-9R 2003 Crotch Rocket.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:ZX-9R_2003_Crotch_Rocket.jpg",
+    "author": "Stephen Durham",
     "license": {
-      "id": "CC-BY-SA-4.0",
-      "name": "CC BY-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
       "jurisdiction": null
     },
     "attributionRequired": true,
     "modified": "cropped, resized, re-encoded to WebP",
-    "creditNote": "Own work"
+    "creditNote": "originally posted to Flickr as ZX-9R Crotch Rocket"
   },
   "yearEvidence": {
-    "confidence": "high",
+    "confidence": "medium",
     "source": "title+description",
-    "note": "Fetcher-proposed 2000, high confidence, from the leading title token '2000 Honda VFR800Fi' and the description ('green 2000 VFR800Fi'). It falls inside the blind 5th-gen RC46 range 1998-2001 and inside catalog 1998-2021. 2016 is only the capture date. | blind: Honda VFR800FI Interceptor (5th gen, RC46) 1998-2001 (high) | The 'VFR Interceptor' fairing badge shows from level 3 or 4 (allowed). In North America the bike is marketed as 'Interceptor', but the catalog name VFR800 covers it.",
+    "note": "Fetcher-proposed 2003. It is in the title ('ZX-9R 2003') and the owner's description ('My 2003 Kawasaki ZX-9R'). Capture date is 2006, so this is not the photo year. 2003 is inside the blind range 2000-2003 and catalog 1994-2003. | blind: Kawasaki Ninja ZX-9R (E/F, 2000-2003) 2000-2003 (high) | The amber fork-mounted indicator sits just above the focus. The year rests on the owner's word: 2003 versus 2002 F-model is indistinguishable by eye.",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

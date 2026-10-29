@@ -4,20 +4,20 @@
   "number": 80,
   "date": "2026-11-20",
   "answer": {
-    "makeId": "harley-davidson",
-    "make": "Harley-Davidson",
-    "modelId": "harley-davidson-road-king",
-    "model": "Road King",
-    "year": 2005,
+    "makeId": "triumph",
+    "make": "Triumph",
+    "modelId": "triumph-trident-t150",
+    "model": "Trident T150",
+    "year": 1972,
     "acceptModelIds": [
-      "harley-davidson-road-king"
+      "triumph-trident-t150"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.4,
-      "y": 0.63
+      "x": 0.47,
+      "y": 0.66
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,35 +31,35 @@
       {
         "level": 1,
         "src": "img/0080/l1.webp",
-        "w": 400,
-        "h": 300,
+        "w": 248,
+        "h": 186,
         "rect": {
-          "w": 400,
-          "h": 300
+          "w": 248,
+          "h": 186
         },
-        "bytes": 20566
+        "bytes": 4696
       },
       {
         "level": 2,
         "src": "img/0080/l2.webp",
-        "w": 691,
-        "h": 518,
+        "w": 428,
+        "h": 321,
         "rect": {
-          "w": 691,
-          "h": 518
+          "w": 428,
+          "h": 321
         },
-        "bytes": 50482
+        "bytes": 14888
       },
       {
         "level": 3,
         "src": "img/0080/l3.webp",
-        "w": 900,
-        "h": 675,
+        "w": 721,
+        "h": 541,
         "rect": {
-          "w": 1164,
-          "h": 873
+          "w": 721,
+          "h": 541
         },
-        "bytes": 90742
+        "bytes": 48792
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2001,
-          "h": 1501
+          "w": 1239,
+          "h": 929
         },
-        "bytes": 104154
+        "bytes": 102864
       },
       {
         "level": 5,
@@ -78,37 +78,37 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 3456,
-          "h": 2592
+          "w": 2139,
+          "h": 1604
         },
-        "bytes": 93174
+        "bytes": 159016
       }
     ],
     "full": {
       "src": "img/0080/full.webp",
       "w": 1400,
-      "h": 1163,
-      "bytes": 246660
+      "h": 946,
+      "bytes": 244926
     }
   },
   "credit": {
-    "fileTitle": "File:2005 Harley-Davidson Road King \"In Honor of You\" Petersen Automotive Museum.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2005_Harley-Davidson_Road_King_\"In_Honor_of_You\"_Petersen_Automotive_Museum.jpg",
-    "author": "TaurusEmerald",
+    "fileTitle": "File:1972 Triumph Trident 750 (3701747486).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1972_Triumph_Trident_750_(3701747486).jpg",
+    "author": "Phil Sangwell from United Kingdom",
     "license": {
-      "id": "CC-BY-SA-4.0",
-      "name": "CC BY-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
       "jurisdiction": null
     },
     "attributionRequired": true,
     "modified": "cropped, resized, re-encoded to WebP",
-    "creditNote": "Own work"
+    "creditNote": "1972 Triumph Trident 750"
   },
   "yearEvidence": {
-    "confidence": "high",
-    "source": "title+description",
-    "note": "Fetcher-proposed 2005 from the Commons title and description ('A 2005 Harley-Davidson Road King'). It falls inside the blind Twin Cam range 1999-2016 and the catalog range 1994-present. No override. | blind: Harley-Davidson Road King (Twin Cam, heavily customised 'bagger/cholo' style with ape hangers, fat-spoke 21in+ front wheel, Tour-Pak) 1999-2016 (medium) | Heavy custom (engraved chrome, ape hangers, 26in-style front wheel) may make the base model harder to read. The Harley script on the tank",
+    "confidence": "medium",
+    "source": "title",
+    "note": "Fetcher-proposed 1972 from the Commons title ('1972 Triumph Trident 750'). It is within \u00b11 of the blind 1973-75 range and inside catalog 1968-1975. No operator override. | blind: Triumph Trident T150V 1973-1975 (high) | The disc front brake points to 1973+ spec, while the title says 1972. It could be a late-1972 build, a 1972 registration or retrofitted forks, so the year may be \u00b11. The round tax disc on the fork leg at about (0.19, 0.55) should be checked at full res for a legible expiry year. ",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

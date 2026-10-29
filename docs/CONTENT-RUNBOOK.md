@@ -100,7 +100,10 @@ about one shipped puzzle per three reviewed, and the unused-model count to bound
 Gotchas already hit: `formatversion=2` returns `imageinfo` as an array; PD files may have no
 licence URL (schedule falls back to the file page); an adjudicator's empty focus can arrive as
 `0` — treat `0,0` as unset; registration years and event years in titles are not model years;
-`Category:Indian Scout` mixes 1920s and 2015+ bikes.
+`Category:Indian Scout` mixes 1920s and 2015+ bikes. A `modelIdOverride` set during adjudication can land on a model that
+already has a puzzle (batch03 #76, NSU Sportmax, vetoed and reshifted 2026-10-29) — `order.cjs` now
+demotes those; a post-publish veto of a future date is "delete the puzzle, shift every later puzzle one
+day earlier (number = date), `npm run generate`".
 
 ## Manual path (no AI)
 

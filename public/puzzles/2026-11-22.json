@@ -4,22 +4,27 @@
   "number": 82,
   "date": "2026-11-22",
   "answer": {
-    "makeId": "yamaha",
-    "make": "Yamaha",
-    "modelId": "yamaha-xt500",
-    "model": "XT500",
-    "year": 1986,
+    "makeId": "harley-davidson",
+    "make": "Harley-Davidson",
+    "modelId": "harley-davidson-road-glide",
+    "model": "Road Glide",
+    "year": 2023,
     "acceptModelIds": [
-      "yamaha-xt500"
+      "harley-davidson-road-glide"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.48,
-      "y": 0.65
+      "x": 0.45,
+      "y": 0.55
     },
-    "sourceCrop": null,
+    "sourceCrop": {
+      "x": 0.08,
+      "y": 0.05,
+      "w": 0.743,
+      "h": 0.9
+    },
     "cropFractions": [
       0.11,
       0.19,
@@ -31,35 +36,35 @@
       {
         "level": 1,
         "src": "img/0082/l1.webp",
-        "w": 563,
-        "h": 422,
+        "w": 245,
+        "h": 184,
         "rect": {
-          "w": 563,
-          "h": 422
+          "w": 245,
+          "h": 184
         },
-        "bytes": 10278
+        "bytes": 9584
       },
       {
         "level": 2,
         "src": "img/0082/l2.webp",
-        "w": 900,
-        "h": 675,
+        "w": 424,
+        "h": 318,
         "rect": {
-          "w": 973,
-          "h": 730
+          "w": 424,
+          "h": 318
         },
-        "bytes": 38132
+        "bytes": 23538
       },
       {
         "level": 3,
         "src": "img/0082/l3.webp",
-        "w": 900,
-        "h": 675,
+        "w": 713,
+        "h": 535,
         "rect": {
-          "w": 1638,
-          "h": 1229
+          "w": 713,
+          "h": 535
         },
-        "bytes": 76002
+        "bytes": 51014
       },
       {
         "level": 4,
@@ -67,10 +72,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2816,
-          "h": 2112
+          "w": 1226,
+          "h": 920
         },
-        "bytes": 115528
+        "bytes": 71004
       },
       {
         "level": 5,
@@ -78,37 +83,37 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 4864,
-          "h": 3648
+          "w": 2118,
+          "h": 1589
         },
-        "bytes": 102870
+        "bytes": 69652
       }
     ],
     "full": {
       "src": "img/0082/full.webp",
       "w": 1400,
-      "h": 933,
-      "bytes": 225000
+      "h": 1272,
+      "bytes": 154850
     }
   },
   "credit": {
-    "fileTitle": "File:Yamaha XT500 1U6 1986.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Yamaha_XT500_1U6_1986.jpg",
-    "author": "JokielGram",
+    "fileTitle": "File:Moscow, 2023 Harley-Davidson Road Glide Special (Milwaukee-Eight 107) on sale 01.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Moscow,_2023_Harley-Davidson_Road_Glide_Special_(Milwaukee-Eight_107)_on_sale_01.jpg",
+    "author": "Retired electrician",
     "license": {
-      "id": "CC-BY-SA-4.0",
-      "name": "CC BY-SA 4.0",
-      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "id": "CC0",
+      "name": "CC0",
+      "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "jurisdiction": null
     },
-    "attributionRequired": true,
+    "attributionRequired": false,
     "modified": "cropped, resized, re-encoded to WebP",
     "creditNote": "Own work"
   },
   "yearEvidence": {
     "confidence": "medium",
     "source": "title+description",
-    "note": "Fetcher-proposed 1986 from the title 'Yamaha XT500 1U6 1986' and the description 'Typ 1U6 Baujahr 1986'. Baujahr is a build year. It falls inside the blind range 1980-1989 and the catalog range 1976-1989. No override. | blind: Yamaha XT500 (later silver-tank livery) 1980-1989 (high) | The stubble field is fine-textured, which affects the byte budget. Logos show from level 3.",
+    "note": "Fetcher-proposed 2023 from the Commons title and description ('2023 Harley-Davidson Road Glide Special ... on sale'). It is inside the blind range 2017-2023 and the catalog range 1998-present. Not an override. | blind: Harley-Davidson Road Glide (frame-mounted shark-nose fairing, Milwaukee-Eight) with Tour-Pak (Road Glide Limited/Ultra-style) 2017-2023 (medium) | The crop's right edge is tight. It leaves only about 6 px at full resolution between the Tour-Pak taillight and the placard heading, s",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

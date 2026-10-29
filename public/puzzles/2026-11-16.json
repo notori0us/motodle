@@ -4,27 +4,22 @@
   "number": 76,
   "date": "2026-11-16",
   "answer": {
-    "makeId": "nsu",
-    "make": "NSU",
-    "modelId": "nsu-sportmax",
-    "model": "Sportmax",
-    "year": 1955,
+    "makeId": "harley-davidson",
+    "make": "Harley-Davidson",
+    "modelId": "harley-davidson-fatboy",
+    "model": "Fat Boy",
+    "year": 2018,
     "acceptModelIds": [
-      "nsu-sportmax"
+      "harley-davidson-fatboy"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.76,
-      "y": 0.65
+      "x": 0.63,
+      "y": 0.57
     },
-    "sourceCrop": {
-      "x": 0.07,
-      "y": 0,
-      "w": 0.93,
-      "h": 0.665
-    },
+    "sourceCrop": null,
     "cropFractions": [
       0.11,
       0.19,
@@ -36,35 +31,35 @@
       {
         "level": 1,
         "src": "img/0076/l1.webp",
-        "w": 290,
-        "h": 218,
+        "w": 549,
+        "h": 412,
         "rect": {
-          "w": 290,
-          "h": 218
+          "w": 549,
+          "h": 412
         },
-        "bytes": 2222
+        "bytes": 21852
       },
       {
         "level": 2,
         "src": "img/0076/l2.webp",
-        "w": 501,
-        "h": 376,
+        "w": 900,
+        "h": 675,
         "rect": {
-          "w": 501,
-          "h": 376
+          "w": 948,
+          "h": 711
         },
-        "bytes": 10294
+        "bytes": 54294
       },
       {
         "level": 3,
         "src": "img/0076/l3.webp",
-        "w": 844,
-        "h": 633,
+        "w": 900,
+        "h": 675,
         "rect": {
-          "w": 844,
-          "h": 633
+          "w": 1597,
+          "h": 1198
         },
-        "bytes": 25130
+        "bytes": 69092
       },
       {
         "level": 4,
@@ -72,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1451,
-          "h": 1088
+          "w": 2746,
+          "h": 2060
         },
-        "bytes": 36266
+        "bytes": 83752
       },
       {
         "level": 5,
@@ -83,23 +78,23 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2507,
-          "h": 1880
+          "w": 4742,
+          "h": 3557
         },
-        "bytes": 52482
+        "bytes": 86026
       }
     ],
     "full": {
       "src": "img/0076/full.webp",
       "w": 1400,
-      "h": 751,
-      "bytes": 93814
+      "h": 933,
+      "bytes": 173314
     }
   },
   "credit": {
-    "fileTitle": "File:Hochgurgl-Top Mountain Motorcycle Museum-NSU Sportmax-1955-250ccm-06NTD.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hochgurgl-Top_Mountain_Motorcycle_Museum-NSU_Sportmax-1955-250ccm-06NTD.jpg",
-    "author": "Nici Troppe",
+    "fileTitle": "File:Harley Davidson Fat Boy 2018 FLFBS.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_Fat_Boy_2018_FLFBS.jpg",
+    "author": "Nitot",
     "license": {
       "id": "CC-BY-SA-4.0",
       "name": "CC BY-SA 4.0",
@@ -113,7 +108,7 @@
   "yearEvidence": {
     "confidence": "medium",
     "source": "title+description",
-    "note": "Fetcher-proposed 1955 from the description 'Year of construction 1955' (a build year), repeated in the title. It is inside the blind range 1953-1955 and the claimed family's catalog range 1952-1963. Not an override. | blind: NSU Sportmax 250 (dustbin-faired racer) 1953-1955 (high) | nsu-sportmax has years: null in the catalog. Sportmax production is usually given as 1953-1955, so 1955 sits at the edge of that range (±1). It is a racing machine, which is covered by its own catalog entry. Bicycles",
+    "note": "Fetcher-proposed 2018, from the title and description 'Fat Boy 2018 FLFBS 114 ci'. It is inside the blind range (2018-2024) and the catalog range (1990-present). The Sept 2017 capture date fits a 2018 model-year launch. Not an override. | blind: Harley-Davidson Softail Fat Boy 114 (FLFBS, Milwaukee-Eight) 2018-2024 (high) | The '114' air-cleaner badge sits just left of the focus and may appear at level 2. The tank bar-and-shield appears at level 3 or above, which is fine.",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

@@ -612,15 +612,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** https://www.flickr.com/photos/119886413@N05/16002300494/
 
-## Puzzle #76 — 2026-11-16 — NSU Sportmax (1955)
-
-- **Source:** [File:Hochgurgl-Top Mountain Motorcycle Museum-NSU Sportmax-1955-250ccm-06NTD.jpg](https://commons.wikimedia.org/wiki/File:Hochgurgl-Top_Mountain_Motorcycle_Museum-NSU_Sportmax-1955-250ccm-06NTD.jpg)
-- **Author:** Nici Troppe
-- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
-- **Modified:** cropped, resized, re-encoded to WebP
-- **Credit note:** Own work
-
-## Puzzle #77 — 2026-11-17 — Harley-Davidson Fat Boy (2018)
+## Puzzle #76 — 2026-11-16 — Harley-Davidson Fat Boy (2018)
 
 - **Source:** [File:Harley Davidson Fat Boy 2018 FLFBS.jpg](https://commons.wikimedia.org/wiki/File:Harley_Davidson_Fat_Boy_2018_FLFBS.jpg)
 - **Author:** Nitot
@@ -628,7 +620,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #78 — 2026-11-18 — Honda CB350 (1971)
+## Puzzle #77 — 2026-11-17 — Honda CB350 (1971)
 
 - **Source:** [File:1971 Honda CB350K4.jpeg](https://commons.wikimedia.org/wiki/File:1971_Honda_CB350K4.jpeg)
 - **Author:** Chrisjapan
@@ -636,7 +628,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #79 — 2026-11-19 — Triumph Speed Triple (1994)
+## Puzzle #78 — 2026-11-18 — Triumph Speed Triple (1994)
 
 - **Source:** [File:Triumph Speed Triple T300b 1994 sideview left.jpg](https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_T300b_1994_sideview_left.jpg)
 - **Author:** EVT300b
@@ -644,7 +636,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #80 — 2026-11-20 — Harley-Davidson Road King (2005)
+## Puzzle #79 — 2026-11-19 — Harley-Davidson Road King (2005)
 
 - **Source:** [File:2005 Harley-Davidson Road King "In Honor of You" Petersen Automotive Museum.jpg](https://commons.wikimedia.org/wiki/File:2005_Harley-Davidson_Road_King_"In_Honor_of_You"_Petersen_Automotive_Museum.jpg)
 - **Author:** TaurusEmerald
@@ -652,7 +644,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #81 — 2026-11-21 — Triumph Trident T150 (1972)
+## Puzzle #80 — 2026-11-20 — Triumph Trident T150 (1972)
 
 - **Source:** [File:1972 Triumph Trident 750 (3701747486).jpg](https://commons.wikimedia.org/wiki/File:1972_Triumph_Trident_750_(3701747486).jpg)
 - **Author:** Phil Sangwell from United Kingdom
@@ -660,7 +652,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** 1972 Triumph Trident 750
 
-## Puzzle #82 — 2026-11-22 — Yamaha XT500 (1986)
+## Puzzle #81 — 2026-11-21 — Yamaha XT500 (1986)
 
 - **Source:** [File:Yamaha XT500 1U6 1986.jpg](https://commons.wikimedia.org/wiki/File:Yamaha_XT500_1U6_1986.jpg)
 - **Author:** JokielGram
@@ -668,7 +660,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #83 — 2026-11-23 — Harley-Davidson Road Glide (2023)
+## Puzzle #82 — 2026-11-22 — Harley-Davidson Road Glide (2023)
 
 - **Source:** [File:Moscow, 2023 Harley-Davidson Road Glide Special (Milwaukee-Eight 107) on sale 01.jpg](https://commons.wikimedia.org/wiki/File:Moscow,_2023_Harley-Davidson_Road_Glide_Special_(Milwaukee-Eight_107)_on_sale_01.jpg)
 - **Author:** Retired electrician
@@ -676,7 +668,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #84 — 2026-11-24 — Yamaha FZR600 (1991)
+## Puzzle #83 — 2026-11-23 — Yamaha FZR600 (1991)
 
 - **Source:** [File:1991 Yamaha FZR600.jpg](https://commons.wikimedia.org/wiki/File:1991_Yamaha_FZR600.jpg)
 - **Author:** Mr.choppers
@@ -684,7 +676,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #85 — 2026-11-25 — Harley-Davidson Street Glide (2015)
+## Puzzle #84 — 2026-11-24 — Harley-Davidson Street Glide (2015)
 
 - **Source:** [File:Harley-Davidson Street Glide (2015).jpg](https://commons.wikimedia.org/wiki/File:Harley-Davidson_Street_Glide_(2015).jpg)
 - **Author:** Olinone
@@ -692,7 +684,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #86 — 2026-11-26 — Yamaha Royal Star (1996)
+## Puzzle #85 — 2026-11-25 — Yamaha Royal Star (1996)
 
 - **Source:** [File:Yamaha XVZ 1300 Royal Star.jpg](https://commons.wikimedia.org/wiki/File:Yamaha_XVZ_1300_Royal_Star.jpg)
 - **Author:** Reisecruiser
@@ -700,7 +692,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #87 — 2026-11-27 — Honda VFR800 (2000)
+## Puzzle #86 — 2026-11-26 — Honda VFR800 (2000)
 
 - **Source:** [File:2000 Honda VFR800Fi.jpg](https://commons.wikimedia.org/wiki/File:2000_Honda_VFR800Fi.jpg)
 - **Author:** Raoufhakam
@@ -708,7 +700,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #88 — 2026-11-28 — Kawasaki Ninja ZX-9R (2003)
+## Puzzle #87 — 2026-11-27 — Kawasaki Ninja ZX-9R (2003)
 
 - **Source:** [File:ZX-9R 2003 Crotch Rocket.jpg](https://commons.wikimedia.org/wiki/File:ZX-9R_2003_Crotch_Rocket.jpg)
 - **Author:** Stephen Durham
@@ -716,7 +708,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** originally posted to Flickr as ZX-9R Crotch Rocket
 
-## Puzzle #89 — 2026-11-29 — Honda CB1300 (2007)
+## Puzzle #88 — 2026-11-28 — Honda CB1300 (2007)
 
 - **Source:** [File:HONDA CB1300 2007 BLEU.JPG](https://commons.wikimedia.org/wiki/File:HONDA_CB1300_2007_BLEU.JPG)
 - **Author:** Brezh
@@ -724,7 +716,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #90 — 2026-11-30 — Kawasaki Z900 (2019)
+## Puzzle #89 — 2026-11-29 — Kawasaki Z900 (2019)
 
 - **Source:** [File:Z900 2019 color model.jpg](https://commons.wikimedia.org/wiki/File:Z900_2019_color_model.jpg)
 - **Author:** Tokyorider23o
@@ -732,7 +724,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #91 — 2026-12-01 — Honda NC750X (2018)
+## Puzzle #90 — 2026-11-30 — Honda NC750X (2018)
 
 - **Source:** [File:2018 Honda NC750X (DSC 0785).jpg](https://commons.wikimedia.org/wiki/File:2018_Honda_NC750X_(DSC_0785).jpg)
 - **Author:** Trougnouf (Benoit Brummer)
@@ -740,7 +732,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #92 — 2026-12-02 — Kawasaki W800 (2013)
+## Puzzle #91 — 2026-12-01 — Kawasaki W800 (2013)
 
 - **Source:** [File:W800 FIBAG IMG 1048.JPG](https://commons.wikimedia.org/wiki/File:W800_FIBAG_IMG_1048.JPG)
 - **Author:** Centovalli
@@ -748,7 +740,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #93 — 2026-12-03 — Moto Guzzi Griso (2011)
+## Puzzle #92 — 2026-12-02 — Moto Guzzi Griso (2011)
 
 - **Source:** [File:2011 Moto Guzzi Griso 9V SE Tenni green.JPG](https://commons.wikimedia.org/wiki/File:2011_Moto_Guzzi_Griso_9V_SE_Tenni_green.JPG)
 - **Author:** Xabi Rome-Hérault
@@ -756,7 +748,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #94 — 2026-12-04 — Kawasaki W650 (2000)
+## Puzzle #93 — 2026-12-03 — Kawasaki W650 (2000)
 
 - **Source:** [File:Kawasaki W650 (1).JPG](https://commons.wikimedia.org/wiki/File:Kawasaki_W650_(1).JPG)
 - **Author:** Michael1952
@@ -764,7 +756,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Michael
 
-## Puzzle #95 — 2026-12-05 — Yamaha YZF-R1 (2015)
+## Puzzle #94 — 2026-12-04 — Yamaha YZF-R1 (2015)
 
 - **Source:** [File:2015 Yamaha YZF-R1 crop.JPG](https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1_crop.JPG)
 - **Author:** Rainmaker47
@@ -772,7 +764,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #96 — 2026-12-06 — Kawasaki Z750 (2012)
+## Puzzle #95 — 2026-12-05 — Kawasaki Z750 (2012)
 
 - **Source:** [File:Kawasaki Z750R ABS right-side 2011 Tokyo Motor Show.jpg](https://commons.wikimedia.org/wiki/File:Kawasaki_Z750R_ABS_right-side_2011_Tokyo_Motor_Show.jpg)
 - **Author:** PekePON
@@ -780,7 +772,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #97 — 2026-12-07 — Yamaha YZF-R6 (2018)
+## Puzzle #96 — 2026-12-06 — Yamaha YZF-R6 (2018)
 
 - **Source:** [File:2018 Yamaha YZF-R6-0.jpg](https://commons.wikimedia.org/wiki/File:2018_Yamaha_YZF-R6-0.jpg)
 - **Author:** Kuro202
@@ -788,7 +780,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #98 — 2026-12-08 — Kawasaki Versys 1000 (2012)
+## Puzzle #97 — 2026-12-07 — Kawasaki Versys 1000 (2012)
 
 - **Source:** [File:Kawasaki Versys1000 Pearl Stardust White right-side 2011 Tokyo Motor Show.jpg](https://commons.wikimedia.org/wiki/File:Kawasaki_Versys1000_Pearl_Stardust_White_right-side_2011_Tokyo_Motor_Show.jpg)
 - **Author:** PekePON
@@ -796,7 +788,7 @@ obligation.
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
 
-## Puzzle #99 — 2026-12-09 — Yamaha MT-07 (2015)
+## Puzzle #98 — 2026-12-08 — Yamaha MT-07 (2015)
 
 - **Source:** [File:Yamaha MT-07 Moto Cage.jpg](https://commons.wikimedia.org/wiki/File:Yamaha_MT-07_Moto_Cage.jpg)
 - **Author:** Cjp24

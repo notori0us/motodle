@@ -4,20 +4,20 @@
   "number": 86,
   "date": "2026-11-26",
   "answer": {
-    "makeId": "yamaha",
-    "make": "Yamaha",
-    "modelId": "yamaha-royal-star",
-    "model": "Royal Star",
-    "year": 1996,
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-vfr800",
+    "model": "VFR800",
+    "year": 2000,
     "acceptModelIds": [
-      "yamaha-royal-star"
+      "honda-vfr800"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.5,
-      "y": 0.62
+      "x": 0.38,
+      "y": 0.7
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,24 +31,24 @@
       {
         "level": 1,
         "src": "img/0086/l1.webp",
-        "w": 533,
-        "h": 400,
+        "w": 359,
+        "h": 269,
         "rect": {
-          "w": 533,
-          "h": 400
+          "w": 359,
+          "h": 269
         },
-        "bytes": 20920
+        "bytes": 11968
       },
       {
         "level": 2,
         "src": "img/0086/l2.webp",
-        "w": 900,
-        "h": 675,
+        "w": 620,
+        "h": 465,
         "rect": {
-          "w": 920,
-          "h": 690
+          "w": 620,
+          "h": 465
         },
-        "bytes": 58552
+        "bytes": 28454
       },
       {
         "level": 3,
@@ -56,10 +56,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1550,
-          "h": 1163
+          "w": 1044,
+          "h": 783
         },
-        "bytes": 90202
+        "bytes": 56330
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2664,
-          "h": 1998
+          "w": 1795,
+          "h": 1346
         },
-        "bytes": 96110
+        "bytes": 68150
       },
       {
         "level": 5,
@@ -78,23 +78,23 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 4601,
-          "h": 3451
+          "w": 3101,
+          "h": 2326
         },
-        "bytes": 93176
+        "bytes": 102768
       }
     ],
     "full": {
       "src": "img/0086/full.webp",
       "w": 1400,
-      "h": 932,
-      "bytes": 204206
+      "h": 1050,
+      "bytes": 231030
     }
   },
   "credit": {
-    "fileTitle": "File:Yamaha XVZ 1300 Royal Star.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Yamaha_XVZ_1300_Royal_Star.jpg",
-    "author": "Reisecruiser",
+    "fileTitle": "File:2000 Honda VFR800Fi.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2000_Honda_VFR800Fi.jpg",
+    "author": "Raoufhakam",
     "license": {
       "id": "CC-BY-SA-4.0",
       "name": "CC BY-SA 4.0",
@@ -106,9 +106,9 @@
     "creditNote": "Own work"
   },
   "yearEvidence": {
-    "confidence": "medium",
-    "source": "description",
-    "note": "Fetcher-proposed 1996 from the description 'Bj. 1996' (Baujahr = build year). That is inside the blind range 1996-2001 and the catalog range 1996-2013. Not an override. | blind: Yamaha Royal Star Tour Classic (XVZ1300) 1996-2001 (high) | The bike carries Tour Classic-style screen and bags. The catalog only has the family entry yamaha-royal-star, so that is fine. Background water ripples are mild texture.",
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2000, high confidence, from the leading title token '2000 Honda VFR800Fi' and the description ('green 2000 VFR800Fi'). It falls inside the blind 5th-gen RC46 range 1998-2001 and inside catalog 1998-2021. 2016 is only the capture date. | blind: Honda VFR800FI Interceptor (5th gen, RC46) 1998-2001 (high) | The 'VFR Interceptor' fairing badge shows from level 3 or 4 (allowed). In North America the bike is marketed as 'Interceptor', but the catalog name VFR800 covers it.",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

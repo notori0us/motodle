@@ -4,20 +4,20 @@
   "number": 91,
   "date": "2026-12-01",
   "answer": {
-    "makeId": "honda",
-    "make": "Honda",
-    "modelId": "honda-nc750x",
-    "model": "NC750X",
-    "year": 2018,
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-w800",
+    "model": "W800",
+    "year": 2013,
     "acceptModelIds": [
-      "honda-nc750x"
+      "kawasaki-w800"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.63,
-      "y": 0.78
+      "x": 0.4,
+      "y": 0.48
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -37,7 +37,7 @@
           "w": 359,
           "h": 269
         },
-        "bytes": 12302
+        "bytes": 9250
       },
       {
         "level": 2,
@@ -48,7 +48,7 @@
           "w": 620,
           "h": 465
         },
-        "bytes": 39764
+        "bytes": 24870
       },
       {
         "level": 3,
@@ -59,7 +59,7 @@
           "w": 1044,
           "h": 783
         },
-        "bytes": 82650
+        "bytes": 47412
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1794,
+          "w": 1795,
           "h": 1346
         },
-        "bytes": 102438
+        "bytes": 60244
       },
       {
         "level": 5,
@@ -78,27 +78,27 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 3099,
-          "h": 2324
+          "w": 3101,
+          "h": 2326
         },
-        "bytes": 109468
+        "bytes": 68548
       }
     ],
     "full": {
       "src": "img/0091/full.webp",
       "w": 1400,
-      "h": 1518,
-      "bytes": 243912
+      "h": 1050,
+      "bytes": 123876
     }
   },
   "credit": {
-    "fileTitle": "File:2018 Honda NC750X (DSC 0785).jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2018_Honda_NC750X_(DSC_0785).jpg",
-    "author": "Trougnouf (Benoit Brummer)",
+    "fileTitle": "File:W800 FIBAG IMG 1048.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:W800_FIBAG_IMG_1048.JPG",
+    "author": "Centovalli",
     "license": {
-      "id": "CC-BY-4.0",
-      "name": "CC BY 4.0",
-      "url": "https://creativecommons.org/licenses/by/4.0",
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
       "jurisdiction": null
     },
     "attributionRequired": true,
@@ -106,9 +106,9 @@
     "creditNote": "Own work"
   },
   "yearEvidence": {
-    "confidence": "high",
-    "source": "title+description",
-    "note": "Fetcher-proposed 2018 (high confidence) from the title '2018 Honda NC750X' and the description 'Red 2018 Honda NC750X'. The capture date is 2020, so 2018 is not the photo date. 2018 is inside the blind range 2016-2020 and catalog 2014-present. No operator override. | blind: Honda NC750X (2016-2020 RC90 generation) 2016-2020 (high) | The grass and soil field fills much of the lower frame, so the image may be heavy on bytes. The year is from the uploader (±1 within the RC90 generation). The portra",
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2013 from the description 'Kawasaki W800 2013'. The capture date is 2012-11-25, so 2013 is not the photo year; it reads as a new-model showroom display. 2013 falls inside the blind range of 2011-2016 and inside the catalog range of 2011-present. No override. | blind: Kawasaki W800 (first generation) 2011-2016 (high) | Tank styling and tuck-roll seat suggest the W800 'Special Edition' trim, though the model id is still kawasaki-w800. The year could be off by one, since the photo ",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

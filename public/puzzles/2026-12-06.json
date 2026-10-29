@@ -4,20 +4,20 @@
   "number": 96,
   "date": "2026-12-06",
   "answer": {
-    "makeId": "kawasaki",
-    "make": "Kawasaki",
-    "modelId": "kawasaki-z750",
-    "model": "Z750",
-    "year": 2012,
+    "makeId": "yamaha",
+    "make": "Yamaha",
+    "modelId": "yamaha-yzfr6",
+    "model": "YZF-R6",
+    "year": 2018,
     "acceptModelIds": [
-      "kawasaki-z750"
+      "yamaha-yzfr6"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.49,
-      "y": 0.69
+      "x": 0.61,
+      "y": 0.51
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,35 +31,35 @@
       {
         "level": 1,
         "src": "img/0096/l1.webp",
-        "w": 293,
-        "h": 220,
+        "w": 246,
+        "h": 185,
         "rect": {
-          "w": 293,
-          "h": 220
+          "w": 246,
+          "h": 185
         },
-        "bytes": 9166
+        "bytes": 4206
       },
       {
         "level": 2,
         "src": "img/0096/l2.webp",
-        "w": 507,
-        "h": 380,
+        "w": 426,
+        "h": 320,
         "rect": {
-          "w": 507,
-          "h": 380
+          "w": 426,
+          "h": 320
         },
-        "bytes": 25970
+        "bytes": 10186
       },
       {
         "level": 3,
         "src": "img/0096/l3.webp",
-        "w": 853,
-        "h": 640,
+        "w": 717,
+        "h": 538,
         "rect": {
-          "w": 853,
-          "h": 640
+          "w": 717,
+          "h": 538
         },
-        "bytes": 72086
+        "bytes": 28046
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1467,
-          "h": 1100
+          "w": 1232,
+          "h": 924
         },
-        "bytes": 86836
+        "bytes": 64108
       },
       {
         "level": 5,
@@ -78,27 +78,27 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2534,
-          "h": 1901
+          "w": 2128,
+          "h": 1596
         },
-        "bytes": 80470
+        "bytes": 110024
       }
     ],
     "full": {
       "src": "img/0096/full.webp",
       "w": 1400,
-      "h": 933,
-      "bytes": 150966
+      "h": 923,
+      "bytes": 198974
     }
   },
   "credit": {
-    "fileTitle": "File:Kawasaki Z750R ABS right-side 2011 Tokyo Motor Show.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z750R_ABS_right-side_2011_Tokyo_Motor_Show.jpg",
-    "author": "PekePON",
+    "fileTitle": "File:2018 Yamaha YZF-R6-0.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2018_Yamaha_YZF-R6-0.jpg",
+    "author": "Kuro202",
     "license": {
-      "id": "CC-BY-SA-3.0",
-      "name": "CC BY-SA 3.0",
-      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
       "jurisdiction": null
     },
     "attributionRequired": true,
@@ -106,9 +106,9 @@
     "creditNote": "Own work"
   },
   "yearEvidence": {
-    "confidence": "medium",
-    "source": "description",
-    "note": "Fetcher-proposed 2012 from the description 'Z750R 2012' (a model-year label shown at Tokyo Motor Show 2011). Not an operator override. | blind: Kawasaki Z750 (2nd gen, ABS) 2007-2012 (medium) | Variant naming: the source calls it a Z750R; the published answer is the family Z750. 2012 is the last catalog year (edge of range). Low-contrast black-on-black engine at level 1.",
+    "confidence": "high",
+    "source": "title+description",
+    "note": "crop-check 2026-10-29 fix applied; Fetcher-proposed 2018, taken from the title/description '2018 Yamaha YZF-R6'. It is inside the blind RJ27 range of 2017-2020 and inside catalogYears 1999-2020. The capture year is 2022, so this is not a capture date. | blind: Yamaha YZF-R6 (RJ27 generation, R1-style front) 2017-2020 (high) | A large Kawasaki dealer sign with Japanese text sits top centre-right (x0.55-0.92, y0.03-0.28) and could misdirect at levels 4-5 and the reveal. The R6 Race (2021+) is unli",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

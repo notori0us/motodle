@@ -4,27 +4,22 @@
   "number": 79,
   "date": "2026-11-19",
   "answer": {
-    "makeId": "triumph",
-    "make": "Triumph",
-    "modelId": "triumph-speed-triple",
-    "model": "Speed Triple",
-    "year": 1994,
+    "makeId": "harley-davidson",
+    "make": "Harley-Davidson",
+    "modelId": "harley-davidson-road-king",
+    "model": "Road King",
+    "year": 2005,
     "acceptModelIds": [
-      "triumph-speed-triple"
+      "harley-davidson-road-king"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.375,
-      "y": 0.5
+      "x": 0.4,
+      "y": 0.63
     },
-    "sourceCrop": {
-      "x": 0.12,
-      "y": 0.12,
-      "w": 0.76,
-      "h": 0.68
-    },
+    "sourceCrop": null,
     "cropFractions": [
       0.11,
       0.19,
@@ -36,35 +31,35 @@
       {
         "level": 1,
         "src": "img/0079/l1.webp",
-        "w": 302,
-        "h": 227,
+        "w": 400,
+        "h": 300,
         "rect": {
-          "w": 302,
-          "h": 227
+          "w": 400,
+          "h": 300
         },
-        "bytes": 4400
+        "bytes": 20566
       },
       {
         "level": 2,
         "src": "img/0079/l2.webp",
-        "w": 521,
-        "h": 391,
+        "w": 691,
+        "h": 518,
         "rect": {
-          "w": 521,
-          "h": 391
+          "w": 691,
+          "h": 518
         },
-        "bytes": 15276
+        "bytes": 50482
       },
       {
         "level": 3,
         "src": "img/0079/l3.webp",
-        "w": 877,
-        "h": 658,
+        "w": 900,
+        "h": 675,
         "rect": {
-          "w": 877,
-          "h": 658
+          "w": 1164,
+          "h": 873
         },
-        "bytes": 41474
+        "bytes": 90742
       },
       {
         "level": 4,
@@ -72,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1508,
-          "h": 1131
+          "w": 2001,
+          "h": 1501
         },
-        "bytes": 102672
+        "bytes": 104154
       },
       {
         "level": 5,
@@ -83,23 +78,23 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2604,
-          "h": 1953
+          "w": 3456,
+          "h": 2592
         },
-        "bytes": 154790
+        "bytes": 93174
       }
     ],
     "full": {
       "src": "img/0079/full.webp",
       "w": 1400,
-      "h": 939,
-      "bytes": 249874
+      "h": 1163,
+      "bytes": 246660
     }
   },
   "credit": {
-    "fileTitle": "File:Triumph Speed Triple T300b 1994 sideview left.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_T300b_1994_sideview_left.jpg",
-    "author": "EVT300b",
+    "fileTitle": "File:2005 Harley-Davidson Road King \"In Honor of You\" Petersen Automotive Museum.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2005_Harley-Davidson_Road_King_\"In_Honor_of_You\"_Petersen_Automotive_Museum.jpg",
+    "author": "TaurusEmerald",
     "license": {
       "id": "CC-BY-SA-4.0",
       "name": "CC BY-SA 4.0",
@@ -111,9 +106,9 @@
     "creditNote": "Own work"
   },
   "yearEvidence": {
-    "confidence": "medium",
+    "confidence": "high",
     "source": "title+description",
-    "note": "crop-check 2026-10-29 fix applied; Fetcher-proposed 1994 from the title and description 'Triumph Speed Triple T300b 1994'. It is inside the blind range 1994-1996 (T309, carb, same decade) and the catalog range 1994-present. The capture year is 2022, so there is no conflict. | blind: Triumph Speed Triple (T309, 885cc carb) 1994-1996 (high) | Uploader's 'T300b' label is nonstandard (factory code T309); year from owner title only. Asphalt texture fills much of the frame.",
+    "note": "Fetcher-proposed 2005 from the Commons title and description ('A 2005 Harley-Davidson Road King'). It falls inside the blind Twin Cam range 1999-2016 and the catalog range 1994-present. No override. | blind: Harley-Davidson Road King (Twin Cam, heavily customised 'bagger/cholo' style with ape hangers, fat-spoke 21in+ front wheel, Tour-Pak) 1999-2016 (medium) | Heavy custom (engraved chrome, ape hangers, 26in-style front wheel) may make the base model harder to read. The Harley script on the tank",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

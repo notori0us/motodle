@@ -4,20 +4,20 @@
   "number": 89,
   "date": "2026-11-29",
   "answer": {
-    "makeId": "honda",
-    "make": "Honda",
-    "modelId": "honda-cb1300",
-    "model": "CB1300",
-    "year": 2007,
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-z900",
+    "model": "Z900",
+    "year": 2019,
     "acceptModelIds": [
-      "honda-cb1300"
+      "kawasaki-z900"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.47,
-      "y": 0.6
+      "x": 0.44,
+      "y": 0.66
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,24 +31,24 @@
       {
         "level": 1,
         "src": "img/0089/l1.webp",
-        "w": 399,
-        "h": 299,
+        "w": 444,
+        "h": 333,
         "rect": {
-          "w": 399,
-          "h": 299
+          "w": 444,
+          "h": 333
         },
-        "bytes": 8904
+        "bytes": 7354
       },
       {
         "level": 2,
         "src": "img/0089/l2.webp",
-        "w": 690,
-        "h": 518,
+        "w": 766,
+        "h": 575,
         "rect": {
-          "w": 690,
-          "h": 518
+          "w": 766,
+          "h": 575
         },
-        "bytes": 26664
+        "bytes": 26558
       },
       {
         "level": 3,
@@ -56,10 +56,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1162,
-          "h": 872
+          "w": 1290,
+          "h": 968
         },
-        "bytes": 56922
+        "bytes": 52724
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1997,
-          "h": 1498
+          "w": 2218,
+          "h": 1664
         },
-        "bytes": 95952
+        "bytes": 62852
       },
       {
         "level": 5,
@@ -78,27 +78,27 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 3449,
-          "h": 2587
+          "w": 3830,
+          "h": 2873
         },
-        "bytes": 134570
+        "bytes": 70488
       }
     ],
     "full": {
       "src": "img/0089/full.webp",
       "w": 1400,
-      "h": 930,
-      "bytes": 233984
+      "h": 1050,
+      "bytes": 131080
     }
   },
   "credit": {
-    "fileTitle": "File:HONDA CB1300 2007 BLEU.JPG",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:HONDA_CB1300_2007_BLEU.JPG",
-    "author": "Brezh",
+    "fileTitle": "File:Z900 2019 color model.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Z900_2019_color_model.jpg",
+    "author": "Tokyorider23o",
     "license": {
-      "id": "CC-BY-SA-3.0",
-      "name": "CC BY-SA 3.0",
-      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
       "jurisdiction": null
     },
     "attributionRequired": true,
@@ -108,7 +108,7 @@
   "yearEvidence": {
     "confidence": "medium",
     "source": "title+description",
-    "note": "Fetcher-proposed 2007 from the title and description. It is inside the blind SC54 range 2003-2013 and catalog 1997-2013. Not an override. | blind: Honda CB1300 (SC54) 2003-2013 (high) | The hedges, trees and gravel give the background a lot of fine texture, which may strain the byte budget. Engine-cover lettering sits just left of the level-1 window.",
+    "note": "Fetcher-proposed 2019, from the title and description ('2019 color model'), which is a model-year colourway. It is not the capture date (2018-11). | blind: Kawasaki Z900 (first generation, pre-2020 facelift) 2017-2019 (high) | Aftermarket red/black camo shroud decal with a 'Z' logo; the model is still clearly recognisable. 'Color model' year: the 2018 and 2019 Z900s are mechanically identical, so year \u00b11 depends only on the paint scheme.",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

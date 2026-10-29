@@ -4,20 +4,20 @@
   "number": 92,
   "date": "2026-12-02",
   "answer": {
-    "makeId": "kawasaki",
-    "make": "Kawasaki",
-    "modelId": "kawasaki-w800",
-    "model": "W800",
-    "year": 2013,
+    "makeId": "moto-guzzi",
+    "make": "Moto Guzzi",
+    "modelId": "moto-guzzi-griso",
+    "model": "Griso",
+    "year": 2011,
     "acceptModelIds": [
-      "kawasaki-w800"
+      "moto-guzzi-griso"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
       "x": 0.4,
-      "y": 0.48
+      "y": 0.6
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,35 +31,35 @@
       {
         "level": 1,
         "src": "img/0092/l1.webp",
-        "w": 359,
-        "h": 269,
+        "w": 259,
+        "h": 194,
         "rect": {
-          "w": 359,
-          "h": 269
+          "w": 259,
+          "h": 194
         },
-        "bytes": 9250
+        "bytes": 6396
       },
       {
         "level": 2,
         "src": "img/0092/l2.webp",
-        "w": 620,
-        "h": 465,
+        "w": 448,
+        "h": 336,
         "rect": {
-          "w": 620,
-          "h": 465
+          "w": 448,
+          "h": 336
         },
-        "bytes": 24870
+        "bytes": 17334
       },
       {
         "level": 3,
         "src": "img/0092/l3.webp",
-        "w": 900,
-        "h": 675,
+        "w": 754,
+        "h": 566,
         "rect": {
-          "w": 1044,
-          "h": 783
+          "w": 754,
+          "h": 566
         },
-        "bytes": 47412
+        "bytes": 61954
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1795,
-          "h": 1346
+          "w": 1296,
+          "h": 972
         },
-        "bytes": 60244
+        "bytes": 112702
       },
       {
         "level": 5,
@@ -78,27 +78,27 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 3101,
-          "h": 2326
+          "w": 2239,
+          "h": 1679
         },
-        "bytes": 68548
+        "bytes": 150962
       }
     ],
     "full": {
       "src": "img/0092/full.webp",
       "w": 1400,
-      "h": 1050,
-      "bytes": 123876
+      "h": 985,
+      "bytes": 245368
     }
   },
   "credit": {
-    "fileTitle": "File:W800 FIBAG IMG 1048.JPG",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:W800_FIBAG_IMG_1048.JPG",
-    "author": "Centovalli",
+    "fileTitle": "File:2011 Moto Guzzi Griso 9V SE Tenni green.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2011_Moto_Guzzi_Griso_9V_SE_Tenni_green.JPG",
+    "author": "Xabi Rome-H\u00e9rault",
     "license": {
-      "id": "CC-BY-SA-3.0",
-      "name": "CC BY-SA 3.0",
-      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "id": "CC-BY-3.0",
+      "name": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0",
       "jurisdiction": null
     },
     "attributionRequired": true,
@@ -106,9 +106,9 @@
     "creditNote": "Own work"
   },
   "yearEvidence": {
-    "confidence": "medium",
-    "source": "description",
-    "note": "Fetcher-proposed 2013 from the description 'Kawasaki W800 2013'. The capture date is 2012-11-25, so 2013 is not the photo year; it reads as a new-model showroom display. 2013 falls inside the blind range of 2011-2016 and inside the catalog range of 2011-present. No override. | blind: Kawasaki W800 (first generation) 2011-2016 (high) | Tank styling and tuck-roll seat suggest the W800 'Special Edition' trim, though the model id is still kawasaki-w800. The year could be off by one, since the photo ",
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2011 from the title and the description '2011 Moto Guzzi Griso 8V SE Tenni green'. It is inside the blind 2007-2016 range (Tenni-green SE about 2009+) and catalog 2005-2016. The capture date is 2014, so it differs. | blind: Moto Guzzi Griso 1200 8V SE (green/brown-seat Special Edition) 2007-2016 (high) | The railing partly hides the front wheel and fork. A helmet fragment sits at bottom-left and the mirror is cut at the left edge. The wet gravel and asphalt are heavily textured.",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

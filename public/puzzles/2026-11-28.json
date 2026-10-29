@@ -4,20 +4,20 @@
   "number": 88,
   "date": "2026-11-28",
   "answer": {
-    "makeId": "kawasaki",
-    "make": "Kawasaki",
-    "modelId": "kawasaki-ninja-zx9r",
-    "model": "Ninja ZX-9R",
-    "year": 2003,
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-cb1300",
+    "model": "CB1300",
+    "year": 2007,
     "acceptModelIds": [
-      "kawasaki-ninja-zx9r"
+      "honda-cb1300"
     ]
   },
   "image": {
     "aspect": "4:3",
     "focus": {
-      "x": 0.64,
-      "y": 0.72
+      "x": 0.47,
+      "y": 0.6
     },
     "sourceCrop": null,
     "cropFractions": [
@@ -31,24 +31,24 @@
       {
         "level": 1,
         "src": "img/0088/l1.webp",
-        "w": 338,
-        "h": 254,
+        "w": 399,
+        "h": 299,
         "rect": {
-          "w": 338,
-          "h": 254
+          "w": 399,
+          "h": 299
         },
-        "bytes": 6878
+        "bytes": 8904
       },
       {
         "level": 2,
         "src": "img/0088/l2.webp",
-        "w": 584,
-        "h": 438,
+        "w": 690,
+        "h": 518,
         "rect": {
-          "w": 584,
-          "h": 438
+          "w": 690,
+          "h": 518
         },
-        "bytes": 19584
+        "bytes": 26664
       },
       {
         "level": 3,
@@ -56,10 +56,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 983,
-          "h": 737
+          "w": 1162,
+          "h": 872
         },
-        "bytes": 52110
+        "bytes": 56922
       },
       {
         "level": 4,
@@ -67,10 +67,10 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 1690,
-          "h": 1268
+          "w": 1997,
+          "h": 1498
         },
-        "bytes": 81158
+        "bytes": 95952
       },
       {
         "level": 5,
@@ -78,37 +78,37 @@
         "w": 900,
         "h": 675,
         "rect": {
-          "w": 2918,
-          "h": 2189
+          "w": 3449,
+          "h": 2587
         },
-        "bytes": 116516
+        "bytes": 134570
       }
     ],
     "full": {
       "src": "img/0088/full.webp",
       "w": 1400,
-      "h": 1050,
-      "bytes": 237150
+      "h": 930,
+      "bytes": 233984
     }
   },
   "credit": {
-    "fileTitle": "File:ZX-9R 2003 Crotch Rocket.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:ZX-9R_2003_Crotch_Rocket.jpg",
-    "author": "Stephen Durham",
+    "fileTitle": "File:HONDA CB1300 2007 BLEU.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:HONDA_CB1300_2007_BLEU.JPG",
+    "author": "Brezh",
     "license": {
-      "id": "CC-BY-2.0",
-      "name": "CC BY 2.0",
-      "url": "https://creativecommons.org/licenses/by/2.0",
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
       "jurisdiction": null
     },
     "attributionRequired": true,
     "modified": "cropped, resized, re-encoded to WebP",
-    "creditNote": "originally posted to Flickr as ZX-9R Crotch Rocket"
+    "creditNote": "Own work"
   },
   "yearEvidence": {
     "confidence": "medium",
     "source": "title+description",
-    "note": "Fetcher-proposed 2003. It is in the title ('ZX-9R 2003') and the owner's description ('My 2003 Kawasaki ZX-9R'). Capture date is 2006, so this is not the photo year. 2003 is inside the blind range 2000-2003 and catalog 1994-2003. | blind: Kawasaki Ninja ZX-9R (E/F, 2000-2003) 2000-2003 (high) | The amber fork-mounted indicator sits just above the focus. The year rests on the owner's word: 2003 versus 2002 F-model is indistinguishable by eye.",
+    "note": "Fetcher-proposed 2007 from the title and description. It is inside the blind SC54 range 2003-2013 and catalog 1997-2013. Not an override. | blind: Honda CB1300 (SC54) 2003-2013 (high) | The hedges, trees and gravel give the background a lot of fine texture, which may strain the byte budget. Engine-cover lettering sits just left of the level-1 window.",
     "approvedBy": "operator",
     "approvedOn": "2026-10-29"
   }

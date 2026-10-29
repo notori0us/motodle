@@ -2,8 +2,8 @@
   "schema": 1,
   "launchDate": "2026-09-02",
   "latest": {
-    "date": "2026-12-09",
-    "number": 99
+    "date": "2026-12-08",
+    "number": 98
   },
   "puzzles": [
     {
@@ -495,11 +495,6 @@
       "date": "2026-12-08",
       "number": 98,
       "id": "mtd-0098"
-    },
-    {
-      "date": "2026-12-09",
-      "number": 99,
-      "id": "mtd-0099"
     }
   ]
 }
