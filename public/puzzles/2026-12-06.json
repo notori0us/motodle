@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0096",
+  "number": 96,
+  "date": "2026-12-06",
+  "answer": {
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-z750",
+    "model": "Z750",
+    "year": 2012,
+    "acceptModelIds": [
+      "kawasaki-z750"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.49,
+      "y": 0.69
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0096/l1.webp",
+        "w": 293,
+        "h": 220,
+        "rect": {
+          "w": 293,
+          "h": 220
+        },
+        "bytes": 9166
+      },
+      {
+        "level": 2,
+        "src": "img/0096/l2.webp",
+        "w": 507,
+        "h": 380,
+        "rect": {
+          "w": 507,
+          "h": 380
+        },
+        "bytes": 25970
+      },
+      {
+        "level": 3,
+        "src": "img/0096/l3.webp",
+        "w": 853,
+        "h": 640,
+        "rect": {
+          "w": 853,
+          "h": 640
+        },
+        "bytes": 72086
+      },
+      {
+        "level": 4,
+        "src": "img/0096/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1467,
+          "h": 1100
+        },
+        "bytes": 86836
+      },
+      {
+        "level": 5,
+        "src": "img/0096/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2534,
+          "h": 1901
+        },
+        "bytes": 80470
+      }
+    ],
+    "full": {
+      "src": "img/0096/full.webp",
+      "w": 1400,
+      "h": 933,
+      "bytes": 150966
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Kawasaki Z750R ABS right-side 2011 Tokyo Motor Show.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kawasaki_Z750R_ABS_right-side_2011_Tokyo_Motor_Show.jpg",
+    "author": "PekePON",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2012 from the description 'Z750R 2012' (a model-year label shown at Tokyo Motor Show 2011). Not an operator override. | blind: Kawasaki Z750 (2nd gen, ABS) 2007-2012 (medium) | Variant naming: the source calls it a Z750R; the published answer is the family Z750. 2012 is the last catalog year (edge of range). Low-contrast black-on-black engine at level 1.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

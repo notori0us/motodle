@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0088",
+  "number": 88,
+  "date": "2026-11-28",
+  "answer": {
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-ninja-zx9r",
+    "model": "Ninja ZX-9R",
+    "year": 2003,
+    "acceptModelIds": [
+      "kawasaki-ninja-zx9r"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.64,
+      "y": 0.72
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0088/l1.webp",
+        "w": 338,
+        "h": 254,
+        "rect": {
+          "w": 338,
+          "h": 254
+        },
+        "bytes": 6878
+      },
+      {
+        "level": 2,
+        "src": "img/0088/l2.webp",
+        "w": 584,
+        "h": 438,
+        "rect": {
+          "w": 584,
+          "h": 438
+        },
+        "bytes": 19584
+      },
+      {
+        "level": 3,
+        "src": "img/0088/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 983,
+          "h": 737
+        },
+        "bytes": 52110
+      },
+      {
+        "level": 4,
+        "src": "img/0088/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1690,
+          "h": 1268
+        },
+        "bytes": 81158
+      },
+      {
+        "level": 5,
+        "src": "img/0088/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2918,
+          "h": 2189
+        },
+        "bytes": 116516
+      }
+    ],
+    "full": {
+      "src": "img/0088/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 237150
+    }
+  },
+  "credit": {
+    "fileTitle": "File:ZX-9R 2003 Crotch Rocket.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:ZX-9R_2003_Crotch_Rocket.jpg",
+    "author": "Stephen Durham",
+    "license": {
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "originally posted to Flickr as ZX-9R Crotch Rocket"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2003. It is in the title ('ZX-9R 2003') and the owner's description ('My 2003 Kawasaki ZX-9R'). Capture date is 2006, so this is not the photo year. 2003 is inside the blind range 2000-2003 and catalog 1994-2003. | blind: Kawasaki Ninja ZX-9R (E/F, 2000-2003) 2000-2003 (high) | The amber fork-mounted indicator sits just above the focus. The year rests on the owner's word: 2003 versus 2002 F-model is indistinguishable by eye.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

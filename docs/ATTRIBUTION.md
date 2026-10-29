@@ -522,3 +522,284 @@ obligation.
 - **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
+
+## Puzzle #65 — 2026-11-05 — Aprilia Tuono V4 (2014)
+
+- **Source:** [File:2014Tuono.JPG](https://commons.wikimedia.org/wiki/File:2014Tuono.JPG)
+- **Author:** Howzerdonedat?
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #66 — 2026-11-06 — Bultaco Alpina (1974)
+
+- **Source:** [File:Bultaco Alpina 250 mod 115 1974.JPG](https://commons.wikimedia.org/wiki/File:Bultaco_Alpina_250_mod_115_1974.JPG)
+- **Author:** Peprovira
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #67 — 2026-11-07 — BMW R100RS (1982)
+
+- **Source:** [File:1982 BMW R 100 RS.jpg](https://commons.wikimedia.org/wiki/File:1982_BMW_R_100_RS.jpg)
+- **Author:** Joost J. Bakker IJmuiden
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #68 — 2026-11-08 — DKW NZ350 (1939)
+
+- **Source:** [File:DKW NZ 350, Bj. 1939 (museum mobile 2013-09-03).JPG](https://commons.wikimedia.org/wiki/File:DKW_NZ_350,_Bj._1939_(museum_mobile_2013-09-03).JPG)
+- **Author:** Lothar Spurzem
+- **Licence:** [CC BY-SA 2.0 de](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en)
+- **Jurisdiction:** de
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #69 — 2026-11-09 — Bimota Tesi H2 (2020)
+
+- **Source:** [File:Bimota Tesi H2 (2020).jpg](https://commons.wikimedia.org/wiki/File:Bimota_Tesi_H2_(2020).jpg)
+- **Author:** Matthb1395
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #70 — 2026-11-10 — Harley-Davidson Electra Glide (1968)
+
+- **Source:** [File:Harley-Davidson Museum April 2024 33 (1968 FLHFB Electra Glide--OHV V-Twin).jpg](https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_April_2024_33_(1968_FLHFB_Electra_Glide--OHV_V-Twin).jpg)
+- **Author:** Michael Barera
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #71 — 2026-11-11 — BMW K1 (1991)
+
+- **Source:** [File:Bike K1 1991.jpg](https://commons.wikimedia.org/wiki/File:Bike_K1_1991.jpg)
+- **Author:** Jill Frechie
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #72 — 2026-11-12 — Indian Four (1938)
+
+- **Source:** [File:1938 Indian Four 438.jpg](https://commons.wikimedia.org/wiki/File:1938_Indian_Four_438.jpg)
+- **Author:** Qflieger
+- **Licence:** [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #73 — 2026-11-13 — BMW F650GS (2004)
+
+- **Source:** [File:BMW F 650 GS Dakar 2004 (14558100221).jpg](https://commons.wikimedia.org/wiki/File:BMW_F_650_GS_Dakar_2004_(14558100221).jpg)
+- **Author:** order_242 from Chile
+- **Licence:** [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** BMW F 650 GS Dakar 2004
+
+## Puzzle #74 — 2026-11-14 — Honda Super Cub (1965)
+
+- **Source:** [File:1965 Honda Cub 50 Lane Motor Museum.jpg](https://commons.wikimedia.org/wiki/File:1965_Honda_Cub_50_Lane_Motor_Museum.jpg)
+- **Author:** TaurusEmerald
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #75 — 2026-11-15 — Harley-Davidson Softail (1994)
+
+- **Source:** [File:1994 Harley Davidson Heritage Softail.jpg](https://commons.wikimedia.org/wiki/File:1994_Harley_Davidson_Heritage_Softail.jpg)
+- **Author:** Michel Curi
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** https://www.flickr.com/photos/119886413@N05/16002300494/
+
+## Puzzle #76 — 2026-11-16 — NSU Sportmax (1955)
+
+- **Source:** [File:Hochgurgl-Top Mountain Motorcycle Museum-NSU Sportmax-1955-250ccm-06NTD.jpg](https://commons.wikimedia.org/wiki/File:Hochgurgl-Top_Mountain_Motorcycle_Museum-NSU_Sportmax-1955-250ccm-06NTD.jpg)
+- **Author:** Nici Troppe
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #77 — 2026-11-17 — Harley-Davidson Fat Boy (2018)
+
+- **Source:** [File:Harley Davidson Fat Boy 2018 FLFBS.jpg](https://commons.wikimedia.org/wiki/File:Harley_Davidson_Fat_Boy_2018_FLFBS.jpg)
+- **Author:** Nitot
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #78 — 2026-11-18 — Honda CB350 (1971)
+
+- **Source:** [File:1971 Honda CB350K4.jpeg](https://commons.wikimedia.org/wiki/File:1971_Honda_CB350K4.jpeg)
+- **Author:** Chrisjapan
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #79 — 2026-11-19 — Triumph Speed Triple (1994)
+
+- **Source:** [File:Triumph Speed Triple T300b 1994 sideview left.jpg](https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_T300b_1994_sideview_left.jpg)
+- **Author:** EVT300b
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #80 — 2026-11-20 — Harley-Davidson Road King (2005)
+
+- **Source:** [File:2005 Harley-Davidson Road King "In Honor of You" Petersen Automotive Museum.jpg](https://commons.wikimedia.org/wiki/File:2005_Harley-Davidson_Road_King_"In_Honor_of_You"_Petersen_Automotive_Museum.jpg)
+- **Author:** TaurusEmerald
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #81 — 2026-11-21 — Triumph Trident T150 (1972)
+
+- **Source:** [File:1972 Triumph Trident 750 (3701747486).jpg](https://commons.wikimedia.org/wiki/File:1972_Triumph_Trident_750_(3701747486).jpg)
+- **Author:** Phil Sangwell from United Kingdom
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** 1972 Triumph Trident 750
+
+## Puzzle #82 — 2026-11-22 — Yamaha XT500 (1986)
+
+- **Source:** [File:Yamaha XT500 1U6 1986.jpg](https://commons.wikimedia.org/wiki/File:Yamaha_XT500_1U6_1986.jpg)
+- **Author:** JokielGram
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #83 — 2026-11-23 — Harley-Davidson Road Glide (2023)
+
+- **Source:** [File:Moscow, 2023 Harley-Davidson Road Glide Special (Milwaukee-Eight 107) on sale 01.jpg](https://commons.wikimedia.org/wiki/File:Moscow,_2023_Harley-Davidson_Road_Glide_Special_(Milwaukee-Eight_107)_on_sale_01.jpg)
+- **Author:** Retired electrician
+- **Licence:** [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #84 — 2026-11-24 — Yamaha FZR600 (1991)
+
+- **Source:** [File:1991 Yamaha FZR600.jpg](https://commons.wikimedia.org/wiki/File:1991_Yamaha_FZR600.jpg)
+- **Author:** Mr.choppers
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #85 — 2026-11-25 — Harley-Davidson Street Glide (2015)
+
+- **Source:** [File:Harley-Davidson Street Glide (2015).jpg](https://commons.wikimedia.org/wiki/File:Harley-Davidson_Street_Glide_(2015).jpg)
+- **Author:** Olinone
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #86 — 2026-11-26 — Yamaha Royal Star (1996)
+
+- **Source:** [File:Yamaha XVZ 1300 Royal Star.jpg](https://commons.wikimedia.org/wiki/File:Yamaha_XVZ_1300_Royal_Star.jpg)
+- **Author:** Reisecruiser
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #87 — 2026-11-27 — Honda VFR800 (2000)
+
+- **Source:** [File:2000 Honda VFR800Fi.jpg](https://commons.wikimedia.org/wiki/File:2000_Honda_VFR800Fi.jpg)
+- **Author:** Raoufhakam
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #88 — 2026-11-28 — Kawasaki Ninja ZX-9R (2003)
+
+- **Source:** [File:ZX-9R 2003 Crotch Rocket.jpg](https://commons.wikimedia.org/wiki/File:ZX-9R_2003_Crotch_Rocket.jpg)
+- **Author:** Stephen Durham
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** originally posted to Flickr as ZX-9R Crotch Rocket
+
+## Puzzle #89 — 2026-11-29 — Honda CB1300 (2007)
+
+- **Source:** [File:HONDA CB1300 2007 BLEU.JPG](https://commons.wikimedia.org/wiki/File:HONDA_CB1300_2007_BLEU.JPG)
+- **Author:** Brezh
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #90 — 2026-11-30 — Kawasaki Z900 (2019)
+
+- **Source:** [File:Z900 2019 color model.jpg](https://commons.wikimedia.org/wiki/File:Z900_2019_color_model.jpg)
+- **Author:** Tokyorider23o
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #91 — 2026-12-01 — Honda NC750X (2018)
+
+- **Source:** [File:2018 Honda NC750X (DSC 0785).jpg](https://commons.wikimedia.org/wiki/File:2018_Honda_NC750X_(DSC_0785).jpg)
+- **Author:** Trougnouf (Benoit Brummer)
+- **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #92 — 2026-12-02 — Kawasaki W800 (2013)
+
+- **Source:** [File:W800 FIBAG IMG 1048.JPG](https://commons.wikimedia.org/wiki/File:W800_FIBAG_IMG_1048.JPG)
+- **Author:** Centovalli
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #93 — 2026-12-03 — Moto Guzzi Griso (2011)
+
+- **Source:** [File:2011 Moto Guzzi Griso 9V SE Tenni green.JPG](https://commons.wikimedia.org/wiki/File:2011_Moto_Guzzi_Griso_9V_SE_Tenni_green.JPG)
+- **Author:** Xabi Rome-Hérault
+- **Licence:** [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #94 — 2026-12-04 — Kawasaki W650 (2000)
+
+- **Source:** [File:Kawasaki W650 (1).JPG](https://commons.wikimedia.org/wiki/File:Kawasaki_W650_(1).JPG)
+- **Author:** Michael1952
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Michael
+
+## Puzzle #95 — 2026-12-05 — Yamaha YZF-R1 (2015)
+
+- **Source:** [File:2015 Yamaha YZF-R1 crop.JPG](https://commons.wikimedia.org/wiki/File:2015_Yamaha_YZF-R1_crop.JPG)
+- **Author:** Rainmaker47
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #96 — 2026-12-06 — Kawasaki Z750 (2012)
+
+- **Source:** [File:Kawasaki Z750R ABS right-side 2011 Tokyo Motor Show.jpg](https://commons.wikimedia.org/wiki/File:Kawasaki_Z750R_ABS_right-side_2011_Tokyo_Motor_Show.jpg)
+- **Author:** PekePON
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #97 — 2026-12-07 — Yamaha YZF-R6 (2018)
+
+- **Source:** [File:2018 Yamaha YZF-R6-0.jpg](https://commons.wikimedia.org/wiki/File:2018_Yamaha_YZF-R6-0.jpg)
+- **Author:** Kuro202
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #98 — 2026-12-08 — Kawasaki Versys 1000 (2012)
+
+- **Source:** [File:Kawasaki Versys1000 Pearl Stardust White right-side 2011 Tokyo Motor Show.jpg](https://commons.wikimedia.org/wiki/File:Kawasaki_Versys1000_Pearl_Stardust_White_right-side_2011_Tokyo_Motor_Show.jpg)
+- **Author:** PekePON
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #99 — 2026-12-09 — Yamaha MT-07 (2015)
+
+- **Source:** [File:Yamaha MT-07 Moto Cage.jpg](https://commons.wikimedia.org/wiki/File:Yamaha_MT-07_Moto_Cage.jpg)
+- **Author:** Cjp24
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work

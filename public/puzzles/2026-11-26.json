@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0086",
+  "number": 86,
+  "date": "2026-11-26",
+  "answer": {
+    "makeId": "yamaha",
+    "make": "Yamaha",
+    "modelId": "yamaha-royal-star",
+    "model": "Royal Star",
+    "year": 1996,
+    "acceptModelIds": [
+      "yamaha-royal-star"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.5,
+      "y": 0.62
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0086/l1.webp",
+        "w": 533,
+        "h": 400,
+        "rect": {
+          "w": 533,
+          "h": 400
+        },
+        "bytes": 20920
+      },
+      {
+        "level": 2,
+        "src": "img/0086/l2.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 920,
+          "h": 690
+        },
+        "bytes": 58552
+      },
+      {
+        "level": 3,
+        "src": "img/0086/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1550,
+          "h": 1163
+        },
+        "bytes": 90202
+      },
+      {
+        "level": 4,
+        "src": "img/0086/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2664,
+          "h": 1998
+        },
+        "bytes": 96110
+      },
+      {
+        "level": 5,
+        "src": "img/0086/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4601,
+          "h": 3451
+        },
+        "bytes": 93176
+      }
+    ],
+    "full": {
+      "src": "img/0086/full.webp",
+      "w": 1400,
+      "h": 932,
+      "bytes": 204206
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Yamaha XVZ 1300 Royal Star.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Yamaha_XVZ_1300_Royal_Star.jpg",
+    "author": "Reisecruiser",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 1996 from the description 'Bj. 1996' (Baujahr = build year). That is inside the blind range 1996-2001 and the catalog range 1996-2013. Not an override. | blind: Yamaha Royal Star Tour Classic (XVZ1300) 1996-2001 (high) | The bike carries Tour Classic-style screen and bags. The catalog only has the family entry yamaha-royal-star, so that is fine. Background water ripples are mild texture.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

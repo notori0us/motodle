@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0067",
+  "number": 67,
+  "date": "2026-11-07",
+  "answer": {
+    "makeId": "bmw",
+    "make": "BMW",
+    "modelId": "bmwr100rs",
+    "model": "R100RS",
+    "year": 1982,
+    "acceptModelIds": [
+      "bmwr100rs"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.39,
+      "y": 0.61
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0067/l1.webp",
+        "w": 549,
+        "h": 412,
+        "rect": {
+          "w": 549,
+          "h": 412
+        },
+        "bytes": 17400
+      },
+      {
+        "level": 2,
+        "src": "img/0067/l2.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 948,
+          "h": 711
+        },
+        "bytes": 35648
+      },
+      {
+        "level": 3,
+        "src": "img/0067/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1597,
+          "h": 1198
+        },
+        "bytes": 45214
+      },
+      {
+        "level": 4,
+        "src": "img/0067/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2746,
+          "h": 2060
+        },
+        "bytes": 78642
+      },
+      {
+        "level": 5,
+        "src": "img/0067/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4742,
+          "h": 3557
+        },
+        "bytes": 106824
+      }
+    ],
+    "full": {
+      "src": "img/0067/full.webp",
+      "w": 1400,
+      "h": 933,
+      "bytes": 193474
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1982 BMW R 100 RS.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1982_BMW_R_100_RS.jpg",
+    "author": "Joost J. Bakker IJmuiden",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "The fetcher proposed 1982 from the Commons title and description ('1982 BMW R 100 RS'). It is not an operator override. It sits inside the blind range 1976-1984 (the rear disc points to 1981-84) and inside catalogYears 1976-1984. | blind: BMW R100RS (twin-shock /7-era, full RS fairing) 1976-1984 (high) | The bike is weathered, with faded paint and non-standard spoked wheels (the stock RS had cast wheels), but it is still clearly an R100RS. Brick paving and bare branches are mild fine texture.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

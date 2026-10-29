@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0072",
+  "number": 72,
+  "date": "2026-11-12",
+  "answer": {
+    "makeId": "indian",
+    "make": "Indian",
+    "modelId": "indian-four",
+    "model": "Four",
+    "year": 1938,
+    "acceptModelIds": [
+      "indian-four"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.52,
+      "y": 0.57
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0072/l1.webp",
+        "w": 300,
+        "h": 225,
+        "rect": {
+          "w": 300,
+          "h": 225
+        },
+        "bytes": 7164
+      },
+      {
+        "level": 2,
+        "src": "img/0072/l2.webp",
+        "w": 519,
+        "h": 389,
+        "rect": {
+          "w": 519,
+          "h": 389
+        },
+        "bytes": 20692
+      },
+      {
+        "level": 3,
+        "src": "img/0072/l3.webp",
+        "w": 873,
+        "h": 655,
+        "rect": {
+          "w": 873,
+          "h": 655
+        },
+        "bytes": 59964
+      },
+      {
+        "level": 4,
+        "src": "img/0072/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1501,
+          "h": 1126
+        },
+        "bytes": 93964
+      },
+      {
+        "level": 5,
+        "src": "img/0072/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2593,
+          "h": 1945
+        },
+        "bytes": 134942
+      }
+    ],
+    "full": {
+      "src": "img/0072/full.webp",
+      "w": 1400,
+      "h": 933,
+      "bytes": 248716
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1938 Indian Four 438.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1938_Indian_Four_438.jpg",
+    "author": "Qflieger",
+    "license": {
+      "id": "CC-BY-3.0",
+      "name": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1938 from the title '1938 Indian Four 438' and the description 'Baujahr 1938', which is a build year. It falls inside the blind range 1938-39 and catalog 1928-1942. | blind: Indian Four (Model 438/439, F-head inline four) 1938-1939 (high) | Lush grass fills much of the frame (texture and byte budget). The 1938 build year is from Commons text and a 1939 build cannot be ruled out visually.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

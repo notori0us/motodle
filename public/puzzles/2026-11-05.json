@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0065",
+  "number": 65,
+  "date": "2026-11-05",
+  "answer": {
+    "makeId": "aprilia",
+    "make": "Aprilia",
+    "modelId": "aprilia-tuono-v4",
+    "model": "Tuono V4",
+    "year": 2014,
+    "acceptModelIds": [
+      "aprilia-tuono-v4"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.38,
+      "y": 0.5
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0065/l1.webp",
+        "w": 284,
+        "h": 213,
+        "rect": {
+          "w": 284,
+          "h": 213
+        },
+        "bytes": 7714
+      },
+      {
+        "level": 2,
+        "src": "img/0065/l2.webp",
+        "w": 490,
+        "h": 368,
+        "rect": {
+          "w": 490,
+          "h": 368
+        },
+        "bytes": 21258
+      },
+      {
+        "level": 3,
+        "src": "img/0065/l3.webp",
+        "w": 826,
+        "h": 620,
+        "rect": {
+          "w": 826,
+          "h": 620
+        },
+        "bytes": 49002
+      },
+      {
+        "level": 4,
+        "src": "img/0065/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1420,
+          "h": 1065
+        },
+        "bytes": 69242
+      },
+      {
+        "level": 5,
+        "src": "img/0065/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2452,
+          "h": 1839
+        },
+        "bytes": 113326
+      }
+    ],
+    "full": {
+      "src": "img/0065/full.webp",
+      "w": 1400,
+      "h": 1046,
+      "bytes": 220564
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2014Tuono.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014Tuono.JPG",
+    "author": "Howzerdonedat?",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2014, from the description 'a 2014 Aprilia Tuono V4R APRC' and the title '2014Tuono'. It is inside the blind 2011-2014 range and the catalog 2011-present range. | blind: Aprilia Tuono V4 R (APRC), first generation 2011-2014 (high) | A partial second bike is visible at the top right at levels 4-5. The 2014 year comes from the uploader's description (end of the first generation, so ±1 is possible).",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

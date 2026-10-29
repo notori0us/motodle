@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0091",
+  "number": 91,
+  "date": "2026-12-01",
+  "answer": {
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-nc750x",
+    "model": "NC750X",
+    "year": 2018,
+    "acceptModelIds": [
+      "honda-nc750x"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.63,
+      "y": 0.78
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0091/l1.webp",
+        "w": 359,
+        "h": 269,
+        "rect": {
+          "w": 359,
+          "h": 269
+        },
+        "bytes": 12302
+      },
+      {
+        "level": 2,
+        "src": "img/0091/l2.webp",
+        "w": 620,
+        "h": 465,
+        "rect": {
+          "w": 620,
+          "h": 465
+        },
+        "bytes": 39764
+      },
+      {
+        "level": 3,
+        "src": "img/0091/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1044,
+          "h": 783
+        },
+        "bytes": 82650
+      },
+      {
+        "level": 4,
+        "src": "img/0091/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1794,
+          "h": 1346
+        },
+        "bytes": 102438
+      },
+      {
+        "level": 5,
+        "src": "img/0091/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3099,
+          "h": 2324
+        },
+        "bytes": 109468
+      }
+    ],
+    "full": {
+      "src": "img/0091/full.webp",
+      "w": 1400,
+      "h": 1518,
+      "bytes": 243912
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2018 Honda NC750X (DSC 0785).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2018_Honda_NC750X_(DSC_0785).jpg",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": {
+      "id": "CC-BY-4.0",
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2018 (high confidence) from the title '2018 Honda NC750X' and the description 'Red 2018 Honda NC750X'. The capture date is 2020, so 2018 is not the photo date. 2018 is inside the blind range 2016-2020 and catalog 2014-present. No operator override. | blind: Honda NC750X (2016-2020 RC90 generation) 2016-2020 (high) | The grass and soil field fills much of the lower frame, so the image may be heavy on bytes. The year is from the uploader (±1 within the RC90 generation). The portra",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

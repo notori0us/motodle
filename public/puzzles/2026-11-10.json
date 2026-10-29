@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0070",
+  "number": 70,
+  "date": "2026-11-10",
+  "answer": {
+    "makeId": "harley-davidson",
+    "make": "Harley-Davidson",
+    "modelId": "harley-davidson-electra-glide",
+    "model": "Electra Glide",
+    "year": 1968,
+    "acceptModelIds": [
+      "harley-davidson-electra-glide"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.54,
+      "y": 0.65
+    },
+    "sourceCrop": {
+      "x": 0.16,
+      "y": 0,
+      "w": 0.74,
+      "h": 1
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0070/l1.webp",
+        "w": 488,
+        "h": 366,
+        "rect": {
+          "w": 488,
+          "h": 366
+        },
+        "bytes": 10212
+      },
+      {
+        "level": 2,
+        "src": "img/0070/l2.webp",
+        "w": 844,
+        "h": 633,
+        "rect": {
+          "w": 844,
+          "h": 633
+        },
+        "bytes": 28766
+      },
+      {
+        "level": 3,
+        "src": "img/0070/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1421,
+          "h": 1066
+        },
+        "bytes": 42048
+      },
+      {
+        "level": 4,
+        "src": "img/0070/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2442,
+          "h": 1832
+        },
+        "bytes": 60376
+      },
+      {
+        "level": 5,
+        "src": "img/0070/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4218,
+          "h": 3164
+        },
+        "bytes": 72252
+      }
+    ],
+    "full": {
+      "src": "img/0070/full.webp",
+      "w": 1400,
+      "h": 1261,
+      "bytes": 164420
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Harley-Davidson Museum April 2024 33 (1968 FLHFB Electra Glide--OHV V-Twin).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_April_2024_33_(1968_FLHFB_Electra_Glide--OHV_V-Twin).jpg",
+    "author": "Michael Barera",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1968 from the title and description (museum-labelled model year '1968 FLHFB'). Not an operator override. 'April 2024' in the title is the capture/visit date and was ignored. | blind: Harley-Davidson FLH Electra Glide (Shovelhead) 1966-1972 (medium) | Background still holds a partial red bike behind the front wheel and small museum bikes at the top right. The orange sign at the top centre and the wall of small photos are illegible at thumbnail size; check at full resolution for a",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

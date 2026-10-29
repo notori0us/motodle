@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0075",
+  "number": 75,
+  "date": "2026-11-15",
+  "answer": {
+    "makeId": "harley-davidson",
+    "make": "Harley-Davidson",
+    "modelId": "harley-davidson-softail",
+    "model": "Softail",
+    "year": 1994,
+    "acceptModelIds": [
+      "harley-davidson-softail"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.56,
+      "y": 0.67
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0075/l1.webp",
+        "w": 438,
+        "h": 329,
+        "rect": {
+          "w": 438,
+          "h": 329
+        },
+        "bytes": 13858
+      },
+      {
+        "level": 2,
+        "src": "img/0075/l2.webp",
+        "w": 757,
+        "h": 568,
+        "rect": {
+          "w": 757,
+          "h": 568
+        },
+        "bytes": 44024
+      },
+      {
+        "level": 3,
+        "src": "img/0075/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1275,
+          "h": 956
+        },
+        "bytes": 81774
+      },
+      {
+        "level": 4,
+        "src": "img/0075/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2191,
+          "h": 1643
+        },
+        "bytes": 89612
+      },
+      {
+        "level": 5,
+        "src": "img/0075/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3785,
+          "h": 2839
+        },
+        "bytes": 119068
+      }
+    ],
+    "full": {
+      "src": "img/0075/full.webp",
+      "w": 1400,
+      "h": 788,
+      "bytes": 237706
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1994 Harley Davidson Heritage Softail.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1994_Harley_Davidson_Heritage_Softail.jpg",
+    "author": "Michel Curi",
+    "license": {
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "https://www.flickr.com/photos/119886413@N05/16002300494/"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title",
+    "note": "Fetcher-proposed 1994 from the Commons title ('1994 Harley Davidson Heritage Softail'). It is inside the blind Evolution Heritage range 1986-1999 and the Softail catalog range 1984-present. Not an override. | blind: Harley-Davidson Heritage Softail Classic (Evolution, FLSTC) 1986-1999 (high) | There is a paper sale/show flyer on the bike behind (about x 0.60-0.67, y 0.12-0.23 of the original). I zoomed the thumbnail and it shows a red/blue headline and a spec table that I can't read. At full res",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

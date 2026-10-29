@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0079",
+  "number": 79,
+  "date": "2026-11-19",
+  "answer": {
+    "makeId": "triumph",
+    "make": "Triumph",
+    "modelId": "triumph-speed-triple",
+    "model": "Speed Triple",
+    "year": 1994,
+    "acceptModelIds": [
+      "triumph-speed-triple"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.375,
+      "y": 0.5
+    },
+    "sourceCrop": {
+      "x": 0.12,
+      "y": 0.12,
+      "w": 0.76,
+      "h": 0.68
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0079/l1.webp",
+        "w": 302,
+        "h": 227,
+        "rect": {
+          "w": 302,
+          "h": 227
+        },
+        "bytes": 4400
+      },
+      {
+        "level": 2,
+        "src": "img/0079/l2.webp",
+        "w": 521,
+        "h": 391,
+        "rect": {
+          "w": 521,
+          "h": 391
+        },
+        "bytes": 15276
+      },
+      {
+        "level": 3,
+        "src": "img/0079/l3.webp",
+        "w": 877,
+        "h": 658,
+        "rect": {
+          "w": 877,
+          "h": 658
+        },
+        "bytes": 41474
+      },
+      {
+        "level": 4,
+        "src": "img/0079/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1508,
+          "h": 1131
+        },
+        "bytes": 102672
+      },
+      {
+        "level": 5,
+        "src": "img/0079/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2604,
+          "h": 1953
+        },
+        "bytes": 154790
+      }
+    ],
+    "full": {
+      "src": "img/0079/full.webp",
+      "w": 1400,
+      "h": 939,
+      "bytes": 249874
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Triumph Speed Triple T300b 1994 sideview left.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Triumph_Speed_Triple_T300b_1994_sideview_left.jpg",
+    "author": "EVT300b",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "crop-check 2026-10-29 fix applied; Fetcher-proposed 1994 from the title and description 'Triumph Speed Triple T300b 1994'. It is inside the blind range 1994-1996 (T309, carb, same decade) and the catalog range 1994-present. The capture year is 2022, so there is no conflict. | blind: Triumph Speed Triple (T309, 885cc carb) 1994-1996 (high) | Uploader's 'T300b' label is nonstandard (factory code T309); year from owner title only. Asphalt texture fills much of the frame.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}

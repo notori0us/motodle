@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0066",
+  "number": 66,
+  "date": "2026-11-06",
+  "answer": {
+    "makeId": "bultaco",
+    "make": "Bultaco",
+    "modelId": "bultaco-alpina",
+    "model": "Alpina",
+    "year": 1974,
+    "acceptModelIds": [
+      "bultaco-alpina"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.48,
+      "y": 0.5
+    },
+    "sourceCrop": {
+      "x": 0.02,
+      "y": 0,
+      "w": 0.9,
+      "h": 0.92
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0066/l1.webp",
+        "w": 424,
+        "h": 318,
+        "rect": {
+          "w": 424,
+          "h": 318
+        },
+        "bytes": 14476
+      },
+      {
+        "level": 2,
+        "src": "img/0066/l2.webp",
+        "w": 733,
+        "h": 550,
+        "rect": {
+          "w": 733,
+          "h": 550
+        },
+        "bytes": 38818
+      },
+      {
+        "level": 3,
+        "src": "img/0066/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1235,
+          "h": 926
+        },
+        "bytes": 67278
+      },
+      {
+        "level": 4,
+        "src": "img/0066/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2122,
+          "h": 1592
+        },
+        "bytes": 89408
+      },
+      {
+        "level": 5,
+        "src": "img/0066/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3666,
+          "h": 2750
+        },
+        "bytes": 107396
+      }
+    ],
+    "full": {
+      "src": "img/0066/full.webp",
+      "w": 1400,
+      "h": 1073,
+      "bytes": 217848
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Bultaco Alpina 250 mod 115 1974.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bultaco_Alpina_250_mod_115_1974.JPG",
+    "author": "Peprovira",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1974 from the title and description ('Bultaco Alpina 250 mod 115 1974'). It is inside the blind 1972-1977 range. Not an override. | blind: Bultaco Alpina (250/350 trials-enduro) 1972-1977 (high) | Background Bultaco/trials bikes become visible from level 4. A partial red sign at the left edge overlaps the front tyre and can't be cropped. Mod 115 is the 250 Alpina; year ±1 depending on model-year vs build.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-10-29"
+  }
+}
