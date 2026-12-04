@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0111",
+  "number": 111,
+  "date": "2026-12-21",
+  "answer": {
+    "makeId": "ducati",
+    "make": "Ducati",
+    "modelId": "ducati-1098",
+    "model": "1098",
+    "year": 2007,
+    "acceptModelIds": [
+      "ducati-1098"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.33,
+      "y": 0.4
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0111/l1.webp",
+        "w": 359,
+        "h": 269,
+        "rect": {
+          "w": 359,
+          "h": 269
+        },
+        "bytes": 10614
+      },
+      {
+        "level": 2,
+        "src": "img/0111/l2.webp",
+        "w": 620,
+        "h": 465,
+        "rect": {
+          "w": 620,
+          "h": 465
+        },
+        "bytes": 25404
+      },
+      {
+        "level": 3,
+        "src": "img/0111/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1044,
+          "h": 783
+        },
+        "bytes": 50196
+      },
+      {
+        "level": 4,
+        "src": "img/0111/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1795,
+          "h": 1346
+        },
+        "bytes": 63348
+      },
+      {
+        "level": 5,
+        "src": "img/0111/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3101,
+          "h": 2326
+        },
+        "bytes": 89468
+      }
+    ],
+    "full": {
+      "src": "img/0111/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 161200
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2007Ducati1098-002.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2007Ducati1098-002.jpg",
+    "author": "Rich Niewiroski Jr.",
+    "license": {
+      "id": "CC-BY-2.5",
+      "name": "CC BY 2.5",
+      "url": "https://creativecommons.org/licenses/by/2.5",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "http://www.projectrich.com/gallery"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2007 from the Commons description ('2007 Ducati 1098 S'). The 2006 show date is the event. No override. | blind: Ducati 1098 S 2007-2008 (high) | Show-stand photo: at the full reveal, part of a second bike and some people's torsos are visible. The large 'DUCATI' plinth wordmark at bottom-left shows from level 4. The fetcher flagged warning unknown-p275.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

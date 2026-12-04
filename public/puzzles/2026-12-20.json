@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0110",
+  "number": 110,
+  "date": "2026-12-20",
+  "answer": {
+    "makeId": "zundapp",
+    "make": "Zündapp",
+    "modelId": "zundapp-k800",
+    "model": "K800",
+    "year": 1938,
+    "acceptModelIds": [
+      "zundapp-k800"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.42,
+      "y": 0.65
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0110/l1.webp",
+        "w": 495,
+        "h": 371,
+        "rect": {
+          "w": 495,
+          "h": 371
+        },
+        "bytes": 17706
+      },
+      {
+        "level": 2,
+        "src": "img/0110/l2.webp",
+        "w": 855,
+        "h": 641,
+        "rect": {
+          "w": 855,
+          "h": 641
+        },
+        "bytes": 46242
+      },
+      {
+        "level": 3,
+        "src": "img/0110/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1440,
+          "h": 1080
+        },
+        "bytes": 47328
+      },
+      {
+        "level": 4,
+        "src": "img/0110/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2476,
+          "h": 1857
+        },
+        "bytes": 66678
+      },
+      {
+        "level": 5,
+        "src": "img/0110/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4276,
+          "h": 3207
+        },
+        "bytes": 71344
+      }
+    ],
+    "full": {
+      "src": "img/0110/full.webp",
+      "w": 1400,
+      "h": 790,
+      "bytes": 108822
+    }
+  },
+  "credit": {
+    "fileTitle": "File:W6835 Zundapp K800 1938 LeclercPoleSud 27501XA2.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:W6835_Zundapp_K800_1938_LeclercPoleSud_27501XA2.jpg",
+    "author": "Llann Wé²",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1938, from both the Commons title and description ('Zundapp K800 1938, Galerie Pôle Sud'). It is the last year of the K800 catalog range (1933-1938) and inside the blind range (1933-1938). | blind: Zündapp K 800 (flat-four, pressed-steel frame) 1933-1938 (medium) | The front plate shows the digits '1497' (a registration, not a year). Year 1938 is the K800's last production year, so the bike may really be ±1.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

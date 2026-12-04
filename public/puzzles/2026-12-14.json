@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0104",
+  "number": 104,
+  "date": "2026-12-14",
+  "answer": {
+    "makeId": "bultaco",
+    "make": "Bultaco",
+    "modelId": "bultaco-sherpa-t",
+    "model": "Sherpa T",
+    "year": 1975,
+    "acceptModelIds": [
+      "bultaco-sherpa-t"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.49,
+      "y": 0.59
+    },
+    "sourceCrop": {
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 0.93
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0104/l1.webp",
+        "w": 439,
+        "h": 329,
+        "rect": {
+          "w": 439,
+          "h": 329
+        },
+        "bytes": 13844
+      },
+      {
+        "level": 2,
+        "src": "img/0104/l2.webp",
+        "w": 758,
+        "h": 569,
+        "rect": {
+          "w": 758,
+          "h": 569
+        },
+        "bytes": 38212
+      },
+      {
+        "level": 3,
+        "src": "img/0104/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1276,
+          "h": 957
+        },
+        "bytes": 53836
+      },
+      {
+        "level": 4,
+        "src": "img/0104/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2193,
+          "h": 1645
+        },
+        "bytes": 71844
+      },
+      {
+        "level": 5,
+        "src": "img/0104/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3789,
+          "h": 2842
+        },
+        "bytes": 86110
+      }
+    ],
+    "full": {
+      "src": "img/0104/full.webp",
+      "w": 1400,
+      "h": 977,
+      "bytes": 148178
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Bultaco Sherpa 250 158 1975.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bultaco_Sherpa_250_158_1975.JPG",
+    "author": "Peprovira",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1975 from the title and description 'Bultaco Sherpa T 250, Model 158, 1975'. It falls inside the blind range 1974-1979 and the catalog range 1965-1979. Not an operator override. | blind: Bultaco Sherpa T 250 1974-1979 (high) | A second Bultaco is visible behind at top left. Leaf litter on the floor is fine texture (byte budget). The '250' side-panel decal is about 0.1 above the focus, so it may enter the frame at level 2 or 3. 'Classic Cover' sponsor van in the background.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0124",
+  "number": 124,
+  "date": "2027-01-03",
+  "answer": {
+    "makeId": "ducati",
+    "make": "Ducati",
+    "modelId": "ducati-darmah-900sd",
+    "model": "Darmah (900SD)",
+    "year": 1977,
+    "acceptModelIds": [
+      "ducati-darmah-900sd"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.44,
+      "y": 0.56
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0124/l1.webp",
+        "w": 440,
+        "h": 330,
+        "rect": {
+          "w": 440,
+          "h": 330
+        },
+        "bytes": 18438
+      },
+      {
+        "level": 2,
+        "src": "img/0124/l2.webp",
+        "w": 760,
+        "h": 570,
+        "rect": {
+          "w": 760,
+          "h": 570
+        },
+        "bytes": 42528
+      },
+      {
+        "level": 3,
+        "src": "img/0124/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1280,
+          "h": 960
+        },
+        "bytes": 63962
+      },
+      {
+        "level": 4,
+        "src": "img/0124/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2200,
+          "h": 1650
+        },
+        "bytes": 87388
+      },
+      {
+        "level": 5,
+        "src": "img/0124/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3800,
+          "h": 2850
+        },
+        "bytes": 114404
+      }
+    ],
+    "full": {
+      "src": "img/0124/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 217166
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Ducati 900 Darmah SD 1977.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ducati_900_Darmah_SD_1977.jpg",
+    "author": "Craig Howell from San Carlos, CA, USA",
+    "license": {
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Ducati Darmah"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1977 from the Commons title and description ('Ducati 900 Darmah SD del 1977'). It falls inside the blind range 1977-1983 and catalogYears 1977-1983. The capture date is 2009, so it is not the source of the year. | blind: Ducati 900 SD Darmah (bevel-drive 900 L-twin, black livery) 1977-1983 (high) | Wire-spoke wheels where Darmahs normally had cast wheels, so the wheels are probably not original. Parts of two other bikes (one modern) sit at the top left and stay visible at levels",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

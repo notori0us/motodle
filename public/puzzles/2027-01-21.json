@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0142",
+  "number": 142,
+  "date": "2027-01-21",
+  "answer": {
+    "makeId": "moto-guzzi",
+    "make": "Moto Guzzi",
+    "modelId": "moto-guzzi-le-mans-8501000",
+    "model": "Le Mans (850/1000)",
+    "year": 1978,
+    "acceptModelIds": [
+      "moto-guzzi-le-mans-8501000"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.41,
+      "y": 0.55
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0142/l1.webp",
+        "w": 490,
+        "h": 368,
+        "rect": {
+          "w": 490,
+          "h": 368
+        },
+        "bytes": 10984
+      },
+      {
+        "level": 2,
+        "src": "img/0142/l2.webp",
+        "w": 846,
+        "h": 635,
+        "rect": {
+          "w": 846,
+          "h": 635
+        },
+        "bytes": 29484
+      },
+      {
+        "level": 3,
+        "src": "img/0142/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1425,
+          "h": 1069
+        },
+        "bytes": 53354
+      },
+      {
+        "level": 4,
+        "src": "img/0142/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2449,
+          "h": 1837
+        },
+        "bytes": 97714
+      },
+      {
+        "level": 5,
+        "src": "img/0142/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4229,
+          "h": 3172
+        },
+        "bytes": 129198
+      }
+    ],
+    "full": {
+      "src": "img/0142/full.webp",
+      "w": 1400,
+      "h": 1108,
+      "bytes": 235960
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1978 Moto Guzzi 850 Le Mans Series 1, front right.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1978_Moto_Guzzi_850_Le_Mans_Series_1,_front_right.jpg",
+    "author": "Mr.choppers",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1978 from the title and description ('1978 ... 850 Le Mans Series 1'). It falls inside the blind range 1976-1978 and catalog 1976-1993. The event year 2023 is ignored. No override. | blind: Moto Guzzi 850 Le Mans (Series I) 1976-1978 (high) | A 'Norton' wordmark on the background bike is visible at the wider zoom levels and could distract players. The valve cover carries small Moto Guzzi lettering just above the focus window.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

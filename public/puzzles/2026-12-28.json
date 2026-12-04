@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0118",
+  "number": 118,
+  "date": "2026-12-28",
+  "answer": {
+    "makeId": "ducati",
+    "make": "Ducati",
+    "modelId": "ducati-mach-1",
+    "model": "Mach 1",
+    "year": 1964,
+    "acceptModelIds": [
+      "ducati-mach-1"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.52,
+      "y": 0.44
+    },
+    "sourceCrop": {
+      "x": 0,
+      "y": 0.2,
+      "w": 1,
+      "h": 0.8
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0118/l1.webp",
+        "w": 352,
+        "h": 264,
+        "rect": {
+          "w": 352,
+          "h": 264
+        },
+        "bytes": 13874
+      },
+      {
+        "level": 2,
+        "src": "img/0118/l2.webp",
+        "w": 608,
+        "h": 456,
+        "rect": {
+          "w": 608,
+          "h": 456
+        },
+        "bytes": 32880
+      },
+      {
+        "level": 3,
+        "src": "img/0118/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1024,
+          "h": 768
+        },
+        "bytes": 69964
+      },
+      {
+        "level": 4,
+        "src": "img/0118/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1760,
+          "h": 1320
+        },
+        "bytes": 82370
+      },
+      {
+        "level": 5,
+        "src": "img/0118/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3040,
+          "h": 2280
+        },
+        "bytes": 102504
+      }
+    ],
+    "full": {
+      "src": "img/0118/full.webp",
+      "w": 1400,
+      "h": 840,
+      "bytes": 164302
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Ducati 250 Mach1 1964.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ducati_250_Mach1_1964.jpg",
+    "author": "El Caganer",
+    "license": {
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "https://www.flickr.com/photos/seat850/4384354522/sizes/o/in/set-72157623420042881/"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "The Commons title 'Ducati 250 Mach1 1964' and the description '...with friction steering damper, 1964' fix it (fetcher-proposed, medium). 1964 falls inside the blind range 1964-1966 and the catalog range 1964-1966. | blind: Ducati Mach 1 250 (bevel single) 1964-1966 (high) | The right-edge placard is partly hidden behind a fork. At full resolution, glance that no year text is legible there. Background people's torsos remain after the crop.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

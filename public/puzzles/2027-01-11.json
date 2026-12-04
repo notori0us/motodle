@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0132",
+  "number": 132,
+  "date": "2027-01-11",
+  "answer": {
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-cbr600rr",
+    "model": "CBR600RR",
+    "year": 2006,
+    "acceptModelIds": [
+      "honda-cbr600rr"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.53,
+      "y": 0.66
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0132/l1.webp",
+        "w": 479,
+        "h": 359,
+        "rect": {
+          "w": 479,
+          "h": 359
+        },
+        "bytes": 15720
+      },
+      {
+        "level": 2,
+        "src": "img/0132/l2.webp",
+        "w": 827,
+        "h": 620,
+        "rect": {
+          "w": 827,
+          "h": 620
+        },
+        "bytes": 46076
+      },
+      {
+        "level": 3,
+        "src": "img/0132/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1393,
+          "h": 1045
+        },
+        "bytes": 67920
+      },
+      {
+        "level": 4,
+        "src": "img/0132/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2394,
+          "h": 1796
+        },
+        "bytes": 92954
+      },
+      {
+        "level": 5,
+        "src": "img/0132/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4134,
+          "h": 3101
+        },
+        "bytes": 112162
+      }
+    ],
+    "full": {
+      "src": "img/0132/full.webp",
+      "w": 1400,
+      "h": 927,
+      "bytes": 202520
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2006 Honda CBR 600RR Racing Bike (13337367265).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2006_Honda_CBR_600RR_Racing_Bike_(13337367265).jpg",
+    "author": "Brett Levin from Parkland, USA",
+    "license": {
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "2006 Honda CBR 600RR Racing Bike"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2006 from the Commons title and description ('2006 Honda CBR 600RR'). It falls inside the blind range of 2005-06 (PC37 with USD fork and radial calipers) and inside the catalog range of 2003-present. Not an operator override. | blind: Honda CBR600RR (PC37, 2005-06 USD-fork version) 2005-2006 (high) | The photographer watermark at the bottom-right shows in the late levels. Foliage background, so the image may be heavy for the byte budget. Year is 2006 vs 2005 (the same PC37 USD-f",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

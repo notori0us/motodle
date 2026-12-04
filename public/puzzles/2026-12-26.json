@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0116",
+  "number": 116,
+  "date": "2026-12-26",
+  "answer": {
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-cbr900rr-fireblade",
+    "model": "CBR900RR Fireblade",
+    "year": 1997,
+    "acceptModelIds": [
+      "honda-cbr900rr-fireblade"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.63,
+      "y": 0.74
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0116/l1.webp",
+        "w": 285,
+        "h": 214,
+        "rect": {
+          "w": 285,
+          "h": 214
+        },
+        "bytes": 11024
+      },
+      {
+        "level": 2,
+        "src": "img/0116/l2.webp",
+        "w": 492,
+        "h": 369,
+        "rect": {
+          "w": 492,
+          "h": 369
+        },
+        "bytes": 25836
+      },
+      {
+        "level": 3,
+        "src": "img/0116/l3.webp",
+        "w": 829,
+        "h": 622,
+        "rect": {
+          "w": 829,
+          "h": 622
+        },
+        "bytes": 53924
+      },
+      {
+        "level": 4,
+        "src": "img/0116/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1426,
+          "h": 1070
+        },
+        "bytes": 102812
+      },
+      {
+        "level": 5,
+        "src": "img/0116/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2462,
+          "h": 1847
+        },
+        "bytes": 161052
+      }
+    ],
+    "full": {
+      "src": "img/0116/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 245718
+    }
+  },
+  "credit": {
+    "fileTitle": "File:CBR900RR.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:CBR900RR.jpg",
+    "author": "No machine-readable author provided. Seanstar12 assumed (based on copyright claims).",
+    "license": {
+      "id": "PD",
+      "name": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:CBR900RR.jpg",
+      "jurisdiction": null
+    },
+    "attributionRequired": false,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "No machine-readable source provided. Own work assumed (based on copyright claims)."
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 1997 from the owner's own description ('My Bike, 1997 Honda CBR 900 RR'). It falls inside the blind range 1996-1999 (fox-eye 918cc generation) and catalogYears 1992-2003. The Commons category 'Honda CBR919RR' covers the 918cc 1996-99 bikes, so it does not contradict this. | blind: Honda CBR900RR Fireblade (fox-eye headlight, 918/919cc gen) 1996-1999 (medium) | The year could be off by one between 1997 (RR-V) and 1998 (RR-W). The livery could be either. The owner's text says 1997",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

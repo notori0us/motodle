@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0133",
+  "number": 133,
+  "date": "2027-01-12",
+  "answer": {
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-h2-mach-iv",
+    "model": "H2 Mach IV",
+    "year": 1974,
+    "acceptModelIds": [
+      "kawasaki-h2-mach-iv"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.54,
+      "y": 0.57
+    },
+    "sourceCrop": {
+      "x": 0.26,
+      "y": 0,
+      "w": 0.74,
+      "h": 1
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0133/l1.webp",
+        "w": 316,
+        "h": 237,
+        "rect": {
+          "w": 316,
+          "h": 237
+        },
+        "bytes": 9080
+      },
+      {
+        "level": 2,
+        "src": "img/0133/l2.webp",
+        "w": 547,
+        "h": 410,
+        "rect": {
+          "w": 547,
+          "h": 410
+        },
+        "bytes": 20470
+      },
+      {
+        "level": 3,
+        "src": "img/0133/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 921,
+          "h": 691
+        },
+        "bytes": 48216
+      },
+      {
+        "level": 4,
+        "src": "img/0133/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1582,
+          "h": 1187
+        },
+        "bytes": 66028
+      },
+      {
+        "level": 5,
+        "src": "img/0133/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2733,
+          "h": 2050
+        },
+        "bytes": 94566
+      }
+    ],
+    "full": {
+      "src": "img/0133/full.webp",
+      "w": 1400,
+      "h": 1261,
+      "bytes": 223566
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1974 Kawasaki H2 Mach IV.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1974_Kawasaki_H2_Mach_IV.jpg",
+    "author": "davocano",
+    "license": {
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Flickr"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "The Commons title and description both say '1974 Kawasaki H2 (750) Mach IV' (fetcher-proposed, high confidence). 1974 falls inside the blind range 1972-1975 and the catalog range 1972-1975. The plate was not used as evidence. | blind: Kawasaki H2 750 Mach IV (triple two-stroke) 1972-1975 (high) | The 'M' plate suffix encodes a 1973-74 registration; it is consistent with the answer but is a soft hint. A white helmet hangs over the side cover. Model year 1974 would be the H2B, so allow +/-1.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0120",
+  "number": 120,
+  "date": "2026-12-30",
+  "answer": {
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-zrx11001200",
+    "model": "ZRX1100/1200",
+    "year": 2005,
+    "acceptModelIds": [
+      "kawasaki-zrx11001200"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.52,
+      "y": 0.52
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0120/l1.webp",
+        "w": 359,
+        "h": 269,
+        "rect": {
+          "w": 359,
+          "h": 269
+        },
+        "bytes": 9942
+      },
+      {
+        "level": 2,
+        "src": "img/0120/l2.webp",
+        "w": 620,
+        "h": 465,
+        "rect": {
+          "w": 620,
+          "h": 465
+        },
+        "bytes": 21362
+      },
+      {
+        "level": 3,
+        "src": "img/0120/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1044,
+          "h": 783
+        },
+        "bytes": 48812
+      },
+      {
+        "level": 4,
+        "src": "img/0120/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1795,
+          "h": 1346
+        },
+        "bytes": 67350
+      },
+      {
+        "level": 5,
+        "src": "img/0120/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3101,
+          "h": 2326
+        },
+        "bytes": 73490
+      }
+    ],
+    "full": {
+      "src": "img/0120/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 146324
+    }
+  },
+  "credit": {
+    "fileTitle": "File:ZRX1200R.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:ZRX1200R.JPG",
+    "author": "Aaryana8",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2005, from the description '2005 ZRX1200R' (title 'ZRX1200R'). Inside the blind range 2001-2008 and the catalog range 1997-2008. Capture date 2012 is unrelated. | blind: Kawasaki ZRX1200R (Eddie Lawson replica livery) 2001-2008 (medium) | Blind confidence is medium (1100 vs 1200 not fully settled visually, but the title says 1200R). The year has one source (description). Night lighting under the canopy.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

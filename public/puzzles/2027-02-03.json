@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0155",
+  "number": 155,
+  "date": "2027-02-03",
+  "answer": {
+    "makeId": "suzuki",
+    "make": "Suzuki",
+    "modelId": "suzuki-drz400",
+    "model": "DR-Z400",
+    "year": 2007,
+    "acceptModelIds": [
+      "suzuki-drz400"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.55,
+      "y": 0.73
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0155/l1.webp",
+        "w": 444,
+        "h": 333,
+        "rect": {
+          "w": 444,
+          "h": 333
+        },
+        "bytes": 28572
+      },
+      {
+        "level": 2,
+        "src": "img/0155/l2.webp",
+        "w": 768,
+        "h": 576,
+        "rect": {
+          "w": 768,
+          "h": 576
+        },
+        "bytes": 77234
+      },
+      {
+        "level": 3,
+        "src": "img/0155/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1293,
+          "h": 970
+        },
+        "bytes": 88024
+      },
+      {
+        "level": 4,
+        "src": "img/0155/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2222,
+          "h": 1667
+        },
+        "bytes": 89412
+      },
+      {
+        "level": 5,
+        "src": "img/0155/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3838,
+          "h": 2879
+        },
+        "bytes": 55110
+      }
+    ],
+    "full": {
+      "src": "img/0155/full.webp",
+      "w": 1400,
+      "h": 908,
+      "bytes": 121820
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2007 Suzuki DRZ-400SM.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2007_Suzuki_DRZ-400SM.jpg",
+    "author": "Yitzachmmeyer",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Self-photographed (Original text: I took this photo with my Canon Rebel T3i) Previously published: Uploaded to my private Facebook photos"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Proposed by the fetcher: 2007 leads the Commons title and is repeated in the description ('A modified 2007 Suzuki DRZ-400SM'). It is inside the blind range 2005-2024 and inside catalogYears 2000-present. The 2012 capture date is unrelated. | blind: Suzuki DR-Z400SM (supermoto) 2005-2024 (high) | The description says 'modified' (aftermarket tail tidy, handguards), but the bike is still clearly a DR-Z400SM. The answer is the family name DR-Z400, not DR-Z400SM. At level 2 the window's right edge co",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

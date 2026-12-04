@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0146",
+  "number": 146,
+  "date": "2027-01-25",
+  "answer": {
+    "makeId": "yamaha",
+    "make": "Yamaha",
+    "modelId": "yamaha-serow-xt225",
+    "model": "Serow (XT225)",
+    "year": 1985,
+    "acceptModelIds": [
+      "yamaha-serow-xt225"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.48,
+      "y": 0.58
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0146/l1.webp",
+        "w": 253,
+        "h": 190,
+        "rect": {
+          "w": 253,
+          "h": 190
+        },
+        "bytes": 3196
+      },
+      {
+        "level": 2,
+        "src": "img/0146/l2.webp",
+        "w": 438,
+        "h": 329,
+        "rect": {
+          "w": 438,
+          "h": 329
+        },
+        "bytes": 10582
+      },
+      {
+        "level": 3,
+        "src": "img/0146/l3.webp",
+        "w": 737,
+        "h": 553,
+        "rect": {
+          "w": 737,
+          "h": 553
+        },
+        "bytes": 33240
+      },
+      {
+        "level": 4,
+        "src": "img/0146/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1267,
+          "h": 950
+        },
+        "bytes": 80112
+      },
+      {
+        "level": 5,
+        "src": "img/0146/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2189,
+          "h": 1642
+        },
+        "bytes": 109298
+      }
+    ],
+    "full": {
+      "src": "img/0146/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 232952
+    }
+  },
+  "credit": {
+    "fileTitle": "File:YAMAHA XT225 SEROW '85.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:YAMAHA_XT225_SEROW_'85.jpg",
+    "author": "Kuro8124",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 1985, no override. The title says \"YAMAHA XT225 SEROW '85\" and the description says \"1985年モデル、初期型\" (1985 model, first type, 1KH). catalogYears is unknown, so the stricter rule applies: the year is in the title and the blind range 1985-1988 is 4 years wide (6 or fewer). 1985 falls inside it. | blind: Yamaha Serow 225 (XT225, first-generation 1KH, red/white Mono Cross livery) 1985-1988 (high) | The conifer-forest background has a lot of fine texture, which could strain the byte bu",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

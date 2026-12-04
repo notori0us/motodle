@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0126",
+  "number": 126,
+  "date": "2027-01-05",
+  "answer": {
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-cbr1000rr-fireblade",
+    "model": "CBR1000RR Fireblade",
+    "year": 2006,
+    "acceptModelIds": [
+      "honda-cbr1000rr-fireblade"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.26,
+      "y": 0.53
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0126/l1.webp",
+        "w": 257,
+        "h": 193,
+        "rect": {
+          "w": 257,
+          "h": 193
+        },
+        "bytes": 4636
+      },
+      {
+        "level": 2,
+        "src": "img/0126/l2.webp",
+        "w": 445,
+        "h": 334,
+        "rect": {
+          "w": 445,
+          "h": 334
+        },
+        "bytes": 11560
+      },
+      {
+        "level": 3,
+        "src": "img/0126/l3.webp",
+        "w": 749,
+        "h": 562,
+        "rect": {
+          "w": 749,
+          "h": 562
+        },
+        "bytes": 29246
+      },
+      {
+        "level": 4,
+        "src": "img/0126/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1287,
+          "h": 965
+        },
+        "bytes": 63314
+      },
+      {
+        "level": 5,
+        "src": "img/0126/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2223,
+          "h": 1667
+        },
+        "bytes": 114092
+      }
+    ],
+    "full": {
+      "src": "img/0126/full.webp",
+      "w": 1400,
+      "h": 1465,
+      "bytes": 247764
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2006 Honda CBR1000RR Fireblade.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2006_Honda_CBR1000RR_Fireblade.jpg",
+    "author": "Sierra Odonohue",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Wikipedia:Contact us/Photo submission"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2006, which is in both the Commons title and the description ('2006 Honda CBR1000RR Fireblade'); inside the blind SC57 range 2004-2007 and the catalog range 2004-present. Capture date 2009-11 is unrelated. | blind: Honda CBR1000RR Fireblade (SC57) 2004-2007 (high) | The 2006 vs 2004/05 SC57 split rests on the uploader's text; styling matches the 2006-07 revision.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

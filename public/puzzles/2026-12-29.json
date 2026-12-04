@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0119",
+  "number": 119,
+  "date": "2026-12-29",
+  "answer": {
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-africa-twin",
+    "model": "Africa Twin",
+    "year": 1993,
+    "acceptModelIds": [
+      "honda-africa-twin"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.42,
+      "y": 0.62
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0119/l1.webp",
+        "w": 387,
+        "h": 290,
+        "rect": {
+          "w": 387,
+          "h": 290
+        },
+        "bytes": 7562
+      },
+      {
+        "level": 2,
+        "src": "img/0119/l2.webp",
+        "w": 668,
+        "h": 501,
+        "rect": {
+          "w": 668,
+          "h": 501
+        },
+        "bytes": 20802
+      },
+      {
+        "level": 3,
+        "src": "img/0119/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1124,
+          "h": 843
+        },
+        "bytes": 42196
+      },
+      {
+        "level": 4,
+        "src": "img/0119/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1933,
+          "h": 1450
+        },
+        "bytes": 62170
+      },
+      {
+        "level": 5,
+        "src": "img/0119/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3338,
+          "h": 2504
+        },
+        "bytes": 89632
+      }
+    ],
+    "full": {
+      "src": "img/0119/full.webp",
+      "w": 1400,
+      "h": 1406,
+      "bytes": 202366
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1993 Honda XRV750 Africa Twin RD07 with packbox.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1993_Honda_XRV750_Africa_Twin_RD07_with_packbox.jpg",
+    "author": "Mr.choppers",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1993, from the Commons title and description ('1993 Honda XRV750 Africa Twin RD07'). It is inside the blind RD07 range of 1993-1995 and the catalog's 1989-present. Not an override. | blind: Honda XRV750 Africa Twin (RD07) 1993-1995 (high) | The Portuguese car plate '93-PP-..' in the background (about x0.40-0.45, y0.19) is not a year, but its '93' happens to match the answer. It cannot be cropped without cutting the top box or mirror, so the operator should glance at it. The park",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

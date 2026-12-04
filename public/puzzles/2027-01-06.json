@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0127",
+  "number": 127,
+  "date": "2027-01-06",
+  "answer": {
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-h1-mach-iii",
+    "model": "H1 Mach III",
+    "year": 1969,
+    "acceptModelIds": [
+      "kawasaki-h1-mach-iii"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.44,
+      "y": 0.4
+    },
+    "sourceCrop": {
+      "x": 0.05,
+      "y": 0.12,
+      "w": 0.91,
+      "h": 0.88
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0127/l1.webp",
+        "w": 249,
+        "h": 187,
+        "rect": {
+          "w": 249,
+          "h": 187
+        },
+        "bytes": 7038
+      },
+      {
+        "level": 2,
+        "src": "img/0127/l2.webp",
+        "w": 431,
+        "h": 323,
+        "rect": {
+          "w": 431,
+          "h": 323
+        },
+        "bytes": 19070
+      },
+      {
+        "level": 3,
+        "src": "img/0127/l3.webp",
+        "w": 725,
+        "h": 544,
+        "rect": {
+          "w": 725,
+          "h": 544
+        },
+        "bytes": 42580
+      },
+      {
+        "level": 4,
+        "src": "img/0127/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1247,
+          "h": 935
+        },
+        "bytes": 74654
+      },
+      {
+        "level": 5,
+        "src": "img/0127/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2154,
+          "h": 1616
+        },
+        "bytes": 72048
+      }
+    ],
+    "full": {
+      "src": "img/0127/full.webp",
+      "w": 1400,
+      "h": 1015,
+      "bytes": 125292
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1969 Kawasaki 500 H1 MachIII.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1969_Kawasaki_500_H1_MachIII.jpg",
+    "author": "Mike Schinkel",
+    "license": {
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "originally posted to Flickr as Barber Motorcycle Museum - Oct 22 2006 (642)"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1969, from the Commons title '1969 Kawasaki 500 H1 MachIII' (Barber Museum exhibit label). It is inside catalogYears 1969-1975 and the blind range 1969-1970, which is based on the early peacock-white paint with a blue stripe. | blind: Kawasaki H1 Mach III 500 (early, white/blue) 1969-1970 (high) | The torso of the left man (no face) and part of a neighbouring bike at the top right stay in frame after the crop. Check that the crop's top edge clears both faces at full resolution. ",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

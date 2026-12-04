@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0167",
+  "number": 167,
+  "date": "2027-02-15",
+  "answer": {
+    "makeId": "suzuki",
+    "make": "Suzuki",
+    "modelId": "suzuki-gsx1400",
+    "model": "GSX1400",
+    "year": 2004,
+    "acceptModelIds": [
+      "suzuki-gsx1400"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.58,
+      "y": 0.5
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0167/l1.webp",
+        "w": 250,
+        "h": 188,
+        "rect": {
+          "w": 250,
+          "h": 188
+        },
+        "bytes": 9340
+      },
+      {
+        "level": 2,
+        "src": "img/0167/l2.webp",
+        "w": 432,
+        "h": 324,
+        "rect": {
+          "w": 432,
+          "h": 324
+        },
+        "bytes": 21428
+      },
+      {
+        "level": 3,
+        "src": "img/0167/l3.webp",
+        "w": 727,
+        "h": 545,
+        "rect": {
+          "w": 727,
+          "h": 545
+        },
+        "bytes": 54642
+      },
+      {
+        "level": 4,
+        "src": "img/0167/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1250,
+          "h": 938
+        },
+        "bytes": 100970
+      },
+      {
+        "level": 5,
+        "src": "img/0167/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2158,
+          "h": 1619
+        },
+        "bytes": 135104
+      }
+    ],
+    "full": {
+      "src": "img/0167/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 227056
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Suzuki GSX 1400.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX_1400.jpg",
+    "author": "BKLuis",
+    "license": {
+      "id": "CC-BY-3.0",
+      "name": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2004, from the Commons description 'Suzuki GSX 1400, Baujahr 2004' (Baujahr = build year, accepted). Inside the blind range 2001-2008 and catalog 2001-2008. | blind: Suzuki GSX1400 2001-2008 (high) | Background bikes stay visible at levels 4-5 and the full reveal. The helmet on the seat hides part of it. The SUZUKI wordmark on the generator cover lies just below the focus window and will show by level 2.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

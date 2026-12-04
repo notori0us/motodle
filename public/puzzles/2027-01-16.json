@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0137",
+  "number": 137,
+  "date": "2027-01-16",
+  "answer": {
+    "makeId": "triumph",
+    "make": "Triumph",
+    "modelId": "triumph-sprint-st",
+    "model": "Sprint ST",
+    "year": 1999,
+    "acceptModelIds": [
+      "triumph-sprint-st"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.74,
+      "y": 0.7
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0137/l1.webp",
+        "w": 401,
+        "h": 301,
+        "rect": {
+          "w": 401,
+          "h": 301
+        },
+        "bytes": 9354
+      },
+      {
+        "level": 2,
+        "src": "img/0137/l2.webp",
+        "w": 693,
+        "h": 520,
+        "rect": {
+          "w": 693,
+          "h": 520
+        },
+        "bytes": 30428
+      },
+      {
+        "level": 3,
+        "src": "img/0137/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1167,
+          "h": 875
+        },
+        "bytes": 60286
+      },
+      {
+        "level": 4,
+        "src": "img/0137/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2006,
+          "h": 1505
+        },
+        "bytes": 96500
+      },
+      {
+        "level": 5,
+        "src": "img/0137/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3466,
+          "h": 2600
+        },
+        "bytes": 125022
+      }
+    ],
+    "full": {
+      "src": "img/0137/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 221200
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Triumph Sprint ST 955i Baujahr 1999.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Triumph_Sprint_ST_955i_Baujahr_1999.JPG",
+    "author": "Fotograf Axel Hesse",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": null
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1999 from the title and description 'Baujahr 1999'. Baujahr is a build year, not a registration year. It is inside the blind first-generation range 1999-2004 and the catalog's 1999-2010. | blind: Triumph Sprint ST 955i (first generation) 1999-2004 (high) | Foliage and cobblestone background (fine texture). The censored plate is at the right edge.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

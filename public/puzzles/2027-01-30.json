@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0151",
+  "number": 151,
+  "date": "2027-01-30",
+  "answer": {
+    "makeId": "yamaha",
+    "make": "Yamaha",
+    "modelId": "yamaha-xs650",
+    "model": "XS650",
+    "year": 1970,
+    "acceptModelIds": [
+      "yamaha-xs650"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.51,
+      "y": 0.53
+    },
+    "sourceCrop": {
+      "x": 0.11,
+      "y": 0,
+      "w": 0.86,
+      "h": 1
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0151/l1.webp",
+        "w": 366,
+        "h": 275,
+        "rect": {
+          "w": 366,
+          "h": 275
+        },
+        "bytes": 12372
+      },
+      {
+        "level": 2,
+        "src": "img/0151/l2.webp",
+        "w": 633,
+        "h": 475,
+        "rect": {
+          "w": 633,
+          "h": 475
+        },
+        "bytes": 32614
+      },
+      {
+        "level": 3,
+        "src": "img/0151/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1066,
+          "h": 800
+        },
+        "bytes": 61484
+      },
+      {
+        "level": 4,
+        "src": "img/0151/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1832,
+          "h": 1374
+        },
+        "bytes": 91302
+      },
+      {
+        "level": 5,
+        "src": "img/0151/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3164,
+          "h": 2373
+        },
+        "bytes": 96968
+      }
+    ],
+    "full": {
+      "src": "img/0151/full.webp",
+      "w": 1400,
+      "h": 1090,
+      "bytes": 188684
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1970 Yamaha XS-1.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1970_Yamaha_XS-1.JPG",
+    "author": "Rainmaker47",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1970 from Commons title and description ('1970 Yamaha XS-1'). This falls inside the blind XS-1/XS-1B range of 1970-1971 and inside catalog 1970-1985. Not an override. | blind: Yamaha XS650 (XS-1 / XS-1B, early drum-brake, Japanese-market tank badge) 1970-1971 (high) | Part of the red Yamaha two-stroke (tank with YAMAHA wordmark, engine) stays visible behind the green bike's front wheel at levels 4-5, so the operator should glance at it. 1970 XS-1 vs 1971 XS-1B is a ±1 question.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

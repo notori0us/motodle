@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0108",
+  "number": 108,
+  "date": "2026-12-18",
+  "answer": {
+    "makeId": "harley-davidson",
+    "make": "Harley-Davidson",
+    "modelId": "harley-davidson-sportster",
+    "model": "Sportster",
+    "year": 1977,
+    "acceptModelIds": [
+      "harley-davidson-sportster"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.55,
+      "y": 0.53
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0108/l1.webp",
+        "w": 312,
+        "h": 234,
+        "rect": {
+          "w": 312,
+          "h": 234
+        },
+        "bytes": 12910
+      },
+      {
+        "level": 2,
+        "src": "img/0108/l2.webp",
+        "w": 538,
+        "h": 404,
+        "rect": {
+          "w": 538,
+          "h": 404
+        },
+        "bytes": 38420
+      },
+      {
+        "level": 3,
+        "src": "img/0108/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 906,
+          "h": 680
+        },
+        "bytes": 93124
+      },
+      {
+        "level": 4,
+        "src": "img/0108/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1558,
+          "h": 1169
+        },
+        "bytes": 105742
+      },
+      {
+        "level": 5,
+        "src": "img/0108/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2690,
+          "h": 2018
+        },
+        "bytes": 90774
+      }
+    ],
+    "full": {
+      "src": "img/0108/full.webp",
+      "w": 1400,
+      "h": 1052,
+      "bytes": 217608
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1977 Harley Davidson XLCR 02.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1977_Harley_Davidson_XLCR_02.jpg",
+    "author": "Chuck Schultz",
+    "license": {
+      "id": "CC-BY-SA-2.0",
+      "name": "CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "originally posted to Flickr as Barber Vintage Museum_83"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1977 from the Commons title and description ('1977 Harley Davidson XLCR', Barber Museum). This falls inside the blind XLCR range of 1977-1978 and inside catalog Sportster 1957-present. Not an override. | blind: Harley-Davidson XLCR 1000 Cafe Racer 1977-1978 (high) | Variant naming: players may not think of the XLCR as a 'Sportster', though it is an XL-family model. Out-of-focus blue and red sport bikes behind at left.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

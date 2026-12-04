@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0136",
+  "number": 136,
+  "date": "2027-01-15",
+  "answer": {
+    "makeId": "laverda",
+    "make": "Laverda",
+    "modelId": "laverda-jota-1000",
+    "model": "Jota 1000",
+    "year": 1976,
+    "acceptModelIds": [
+      "laverda-jota-1000"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.45,
+      "y": 0.45
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0136/l1.webp",
+        "w": 517,
+        "h": 388,
+        "rect": {
+          "w": 517,
+          "h": 388
+        },
+        "bytes": 23274
+      },
+      {
+        "level": 2,
+        "src": "img/0136/l2.webp",
+        "w": 893,
+        "h": 670,
+        "rect": {
+          "w": 893,
+          "h": 670
+        },
+        "bytes": 58876
+      },
+      {
+        "level": 3,
+        "src": "img/0136/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1504,
+          "h": 1128
+        },
+        "bytes": 79190
+      },
+      {
+        "level": 4,
+        "src": "img/0136/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2585,
+          "h": 1939
+        },
+        "bytes": 95398
+      },
+      {
+        "level": 5,
+        "src": "img/0136/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4465,
+          "h": 3349
+        },
+        "bytes": 64430
+      }
+    ],
+    "full": {
+      "src": "img/0136/full.webp",
+      "w": 1400,
+      "h": 1102,
+      "bytes": 113592
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1976 Laverda 1000 Jota noBG.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1976_Laverda_1000_Jota_noBG.jpg",
+    "author": "Quelle: User:Mr.choppers / Freisteller, Bildbearbeitung & Retusche von Auge=mit",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1976 from the title ('1976 Laverda 1000 Jota') and the description 'Bj. 1976' (Baujahr = build year, allowed). It is the first year of the blind range 1976-1982 and of catalog 1976-1982. | blind: Laverda Jota 1000 (3C triple) 1976-1982 (high) | The blind agent said cast-wheel examples lean toward ~1977-1981; 1976 is at the edge of that, but within ±1 and supported by 'Bj. 1976'. A background-removed (cut-out) edit, so the edges may be retouched.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

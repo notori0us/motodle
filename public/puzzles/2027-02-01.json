@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0153",
+  "number": 153,
+  "date": "2027-02-01",
+  "answer": {
+    "makeId": "piaggio",
+    "make": "Piaggio",
+    "modelId": "piaggio-vespa-primavera",
+    "model": "Vespa Primavera",
+    "year": 2021,
+    "acceptModelIds": [
+      "piaggio-vespa-primavera"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.2,
+      "y": 0.78
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0153/l1.webp",
+        "w": 482,
+        "h": 362,
+        "rect": {
+          "w": 482,
+          "h": 362
+        },
+        "bytes": 11342
+      },
+      {
+        "level": 2,
+        "src": "img/0153/l2.webp",
+        "w": 832,
+        "h": 624,
+        "rect": {
+          "w": 832,
+          "h": 624
+        },
+        "bytes": 28264
+      },
+      {
+        "level": 3,
+        "src": "img/0153/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1401,
+          "h": 1051
+        },
+        "bytes": 43534
+      },
+      {
+        "level": 4,
+        "src": "img/0153/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2408,
+          "h": 1806
+        },
+        "bytes": 78606
+      },
+      {
+        "level": 5,
+        "src": "img/0153/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4160,
+          "h": 3120
+        },
+        "bytes": 88490
+      }
+    ],
+    "full": {
+      "src": "img/0153/full.webp",
+      "w": 1400,
+      "h": 1127,
+      "bytes": 173412
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2021 Vespa Primavera 75th, front left.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2021_Vespa_Primavera_75th,_front_left.jpg",
+    "author": "Mr.choppers",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2021 from the title and description '2021 Vespa Primavera 75th'. The 75th Anniversary edition fixes 2021, inside the blind range 2021-2022. No override. | blind: Piaggio (Vespa) Vespa Primavera 75th Anniversary (Primavera 75) 2021-2022 (medium) | Variant naming: the 75th edition also existed on the GTS (piaggio-vespa-gts300), but the Commons text and the i-get badge say Primavera. The description calls the paint 'Giallo' but it looks beige/gold in the photo. The '75' graphic giv",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

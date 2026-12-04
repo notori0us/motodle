@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0125",
+  "number": 125,
+  "date": "2027-01-04",
+  "answer": {
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-gpz750-turbo",
+    "model": "GPz750 Turbo",
+    "year": 1985,
+    "acceptModelIds": [
+      "kawasaki-gpz750-turbo"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.42,
+      "y": 0.58
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0125/l1.webp",
+        "w": 517,
+        "h": 388,
+        "rect": {
+          "w": 517,
+          "h": 388
+        },
+        "bytes": 10718
+      },
+      {
+        "level": 2,
+        "src": "img/0125/l2.webp",
+        "w": 893,
+        "h": 670,
+        "rect": {
+          "w": 893,
+          "h": 670
+        },
+        "bytes": 34168
+      },
+      {
+        "level": 3,
+        "src": "img/0125/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1504,
+          "h": 1128
+        },
+        "bytes": 56896
+      },
+      {
+        "level": 4,
+        "src": "img/0125/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2585,
+          "h": 1939
+        },
+        "bytes": 89164
+      },
+      {
+        "level": 5,
+        "src": "img/0125/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4465,
+          "h": 3349
+        },
+        "bytes": 123404
+      }
+    ],
+    "full": {
+      "src": "img/0125/full.webp",
+      "w": 1400,
+      "h": 1017,
+      "bytes": 225656
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1985 Kawasaki ZX750-E2 Turbo, front left.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1985_Kawasaki_ZX750-E2_Turbo,_front_left.jpg",
+    "author": "Mr.choppers",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1985 from the title/description ('1985 Kawasaki ZX750-E2 Turbo'; E2 = the 1985 model code). Inside the blind range 1984-1985 and catalog 1984-1985. The '2023 Greenwich Concours' event year was ignored. | blind: Kawasaki GPz750 Turbo (ZX750E) 1984-1985 (high) | Background Honda sportbikes, some with legible Honda wordmarks, are partly visible behind the subject at the later levels; the operator should confirm this is acceptable. 'TURBO' on the helmet on the seat is model text, no",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

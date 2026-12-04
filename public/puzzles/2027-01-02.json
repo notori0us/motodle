@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0123",
+  "number": 123,
+  "date": "2027-01-02",
+  "answer": {
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-concours-zg10001400",
+    "model": "Concours (ZG1000/1400)",
+    "year": 2010,
+    "acceptModelIds": [
+      "kawasaki-concours-zg10001400"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.47,
+      "y": 0.69
+    },
+    "sourceCrop": {
+      "x": 0.1,
+      "y": 0,
+      "w": 0.9,
+      "h": 1
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0123/l1.webp",
+        "w": 380,
+        "h": 285,
+        "rect": {
+          "w": 380,
+          "h": 285
+        },
+        "bytes": 6690
+      },
+      {
+        "level": 2,
+        "src": "img/0123/l2.webp",
+        "w": 657,
+        "h": 493,
+        "rect": {
+          "w": 657,
+          "h": 493
+        },
+        "bytes": 17202
+      },
+      {
+        "level": 3,
+        "src": "img/0123/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1106,
+          "h": 830
+        },
+        "bytes": 39946
+      },
+      {
+        "level": 4,
+        "src": "img/0123/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1901,
+          "h": 1426
+        },
+        "bytes": 55014
+      },
+      {
+        "level": 5,
+        "src": "img/0123/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3283,
+          "h": 2462
+        },
+        "bytes": 97206
+      }
+    ],
+    "full": {
+      "src": "img/0123/full.webp",
+      "w": 1400,
+      "h": 1041,
+      "bytes": 177640
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2010 Kawasaki Concours 14 at the 2009 Seattle International Motorcycle Show 3.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2010_Kawasaki_Concours_14_at_the_2009_Seattle_International_Motorcycle_Show_3.jpg",
+    "author": "Dbratland",
+    "license": {
+      "id": "CC-BY-3.0",
+      "name": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2010 from the Commons title and description ('2010 Kawasaki Concours 14 at the 2009 Seattle International Motorcycle Show'). 2009 is the event year, not the model year. 2010 is inside the blind range 2008-2009 (+1) and the catalog range 1986-2022. | blind: Kawasaki Concours 14 (1400GTR / ZG1400), first generation 2008-2009 (high) | Show-floor background with people and other bikes (none identifiable). There is a small decal on the frame spar at original (0.52,0.58), near the edg",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

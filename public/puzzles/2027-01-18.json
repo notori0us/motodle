@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0139",
+  "number": 139,
+  "date": "2027-01-18",
+  "answer": {
+    "makeId": "montesa",
+    "make": "Montesa",
+    "modelId": "montesa-impala-175",
+    "model": "Impala 175",
+    "year": 1962,
+    "acceptModelIds": [
+      "montesa-impala-175"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.53,
+      "y": 0.5
+    },
+    "sourceCrop": {
+      "x": 0.105,
+      "y": 0,
+      "w": 0.725,
+      "h": 1
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0139/l1.webp",
+        "w": 342,
+        "h": 257,
+        "rect": {
+          "w": 342,
+          "h": 257
+        },
+        "bytes": 10334
+      },
+      {
+        "level": 2,
+        "src": "img/0139/l2.webp",
+        "w": 591,
+        "h": 443,
+        "rect": {
+          "w": 591,
+          "h": 443
+        },
+        "bytes": 25896
+      },
+      {
+        "level": 3,
+        "src": "img/0139/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 995,
+          "h": 746
+        },
+        "bytes": 55136
+      },
+      {
+        "level": 4,
+        "src": "img/0139/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1710,
+          "h": 1283
+        },
+        "bytes": 78244
+      },
+      {
+        "level": 5,
+        "src": "img/0139/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2954,
+          "h": 2216
+        },
+        "bytes": 103370
+      }
+    ],
+    "full": {
+      "src": "img/0139/full.webp",
+      "w": 1400,
+      "h": 1448,
+      "bytes": 212202
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Montesa Impala Turismo 175 4M b.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Montesa_Impala_Turismo_175_4M_b.JPG",
+    "author": "Peprovira",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 1962, from the Commons description 'Montesa Impala Turismo 175, 1962' (I checked the file page; it is the only year given, and the 2015 date is the upload/inception). 1962 is inside catalogYears 1962-1975 and the blind range 1962-1970. | blind: Montesa Impala 175 1962-1970 (medium) | The crop's left edge leaves only about 1% of the original width before the front tire, so check it. The Commons category is 'Impala 175 4M' while the description says 1962. If the 4M is a later 4-sp",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

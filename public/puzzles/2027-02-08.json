@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0160",
+  "number": 160,
+  "date": "2027-02-08",
+  "answer": {
+    "makeId": "triumph",
+    "make": "Triumph",
+    "modelId": "triumph-tiger-1200-explorer",
+    "model": "Tiger 1200 (Explorer)",
+    "year": 2018,
+    "acceptModelIds": [
+      "triumph-tiger-1200-explorer"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.37,
+      "y": 0.68
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0160/l1.webp",
+        "w": 480,
+        "h": 360,
+        "rect": {
+          "w": 480,
+          "h": 360
+        },
+        "bytes": 11476
+      },
+      {
+        "level": 2,
+        "src": "img/0160/l2.webp",
+        "w": 830,
+        "h": 623,
+        "rect": {
+          "w": 830,
+          "h": 623
+        },
+        "bytes": 37790
+      },
+      {
+        "level": 3,
+        "src": "img/0160/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1397,
+          "h": 1048
+        },
+        "bytes": 68490
+      },
+      {
+        "level": 4,
+        "src": "img/0160/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2402,
+          "h": 1802
+        },
+        "bytes": 89444
+      },
+      {
+        "level": 5,
+        "src": "img/0160/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4149,
+          "h": 3112
+        },
+        "bytes": 92272
+      }
+    ],
+    "full": {
+      "src": "img/0160/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 183248
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2018 Triumph Tiger 1200 XRt (2).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2018_Triumph_Tiger_1200_XRt_(2).jpg",
+    "author": "Cjp24",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2018 from the title '2018 Triumph Tiger 1200 XRt' and the description 'Tiger 1200 XRt de 2018'. It falls inside the blind facelift range 2018-21 and the catalog range 2012-present. The capture date is 2022. | blind: Triumph Tiger 1200 XR/XC (Explorer-based, 2018 facelift) 2018-2021 (high) | A paper notice on the glass door at the right (about x0.92-0.97, y0.26-0.34) has fine print, possibly a date. It is illegible in the thumbnail but worth a glance in the original; it cannot be",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

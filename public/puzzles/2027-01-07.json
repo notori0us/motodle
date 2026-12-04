@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0128",
+  "number": 128,
+  "date": "2027-01-07",
+  "answer": {
+    "makeId": "moto-guzzi",
+    "make": "Moto Guzzi",
+    "modelId": "moto-guzzi-california",
+    "model": "California",
+    "year": 1986,
+    "acceptModelIds": [
+      "moto-guzzi-california"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.55,
+      "y": 0.58
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0128/l1.webp",
+        "w": 472,
+        "h": 354,
+        "rect": {
+          "w": 472,
+          "h": 354
+        },
+        "bytes": 14650
+      },
+      {
+        "level": 2,
+        "src": "img/0128/l2.webp",
+        "w": 815,
+        "h": 611,
+        "rect": {
+          "w": 815,
+          "h": 611
+        },
+        "bytes": 41254
+      },
+      {
+        "level": 3,
+        "src": "img/0128/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1372,
+          "h": 1029
+        },
+        "bytes": 68402
+      },
+      {
+        "level": 4,
+        "src": "img/0128/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2358,
+          "h": 1769
+        },
+        "bytes": 108880
+      },
+      {
+        "level": 5,
+        "src": "img/0128/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 4074,
+          "h": 3056
+        },
+        "bytes": 114124
+      }
+    ],
+    "full": {
+      "src": "img/0128/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 243910
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Moto Guzzi California II (1986) in Finland.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Moto_Guzzi_California_II_(1986)_in_Finland.JPG",
+    "author": "Tutkamestari",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1986 from the title and description 'California II (1986)'. It is inside the blind California II range 1981-1987 and the catalog's 1971-present. Both are in the 1980s, and the California family has run continuously. | blind: Moto Guzzi California II 1981-1987 (medium) | II vs III: the blind ID gave medium confidence. The answer id is the generic California family, so this doesn't matter for the answer. Grass and trees fill much of the frame (tex",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

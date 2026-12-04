@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0150",
+  "number": 150,
+  "date": "2027-01-29",
+  "answer": {
+    "makeId": "mv-agusta",
+    "make": "MV Agusta",
+    "modelId": "mv-agusta-superveloce-800",
+    "model": "Superveloce 800",
+    "year": 2020,
+    "acceptModelIds": [
+      "mv-agusta-superveloce-800"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.42,
+      "y": 0.47
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0150/l1.webp",
+        "w": 444,
+        "h": 333,
+        "rect": {
+          "w": 444,
+          "h": 333
+        },
+        "bytes": 15670
+      },
+      {
+        "level": 2,
+        "src": "img/0150/l2.webp",
+        "w": 766,
+        "h": 575,
+        "rect": {
+          "w": 766,
+          "h": 575
+        },
+        "bytes": 46452
+      },
+      {
+        "level": 3,
+        "src": "img/0150/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1290,
+          "h": 968
+        },
+        "bytes": 62588
+      },
+      {
+        "level": 4,
+        "src": "img/0150/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2218,
+          "h": 1664
+        },
+        "bytes": 90042
+      },
+      {
+        "level": 5,
+        "src": "img/0150/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3830,
+          "h": 2873
+        },
+        "bytes": 120254
+      }
+    ],
+    "full": {
+      "src": "img/0150/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 217282
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2020 MV Agusta Superveloce.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2020_MV_Agusta_Superveloce.jpg",
+    "author": "Peter Campbell",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2020, stated in the Commons title ('2020 MV Agusta Superveloce') and description ('2020 model'). It falls inside the blind range 2020-2026 and the catalog range 2020-present. The capture date of 2021-01 is not used. | blind: MV Agusta Superveloce 800 (Superveloce S-style red/silver, gold wheels and frame) 2020-2026 (high) | Year +-1: the Serie Oro was the 2020 launch edition and the standard Superveloce followed for 2021. The photo is from Jan 2021, though the text says a 2020 m",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

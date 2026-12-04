@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0122",
+  "number": 122,
+  "date": "2027-01-01",
+  "answer": {
+    "makeId": "honda",
+    "make": "Honda",
+    "modelId": "honda-pacific-coast-pc800",
+    "model": "Pacific Coast (PC800)",
+    "year": 1996,
+    "acceptModelIds": [
+      "honda-pacific-coast-pc800"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.3,
+      "y": 0.74
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0122/l1.webp",
+        "w": 250,
+        "h": 188,
+        "rect": {
+          "w": 250,
+          "h": 188
+        },
+        "bytes": 7252
+      },
+      {
+        "level": 2,
+        "src": "img/0122/l2.webp",
+        "w": 432,
+        "h": 324,
+        "rect": {
+          "w": 432,
+          "h": 324
+        },
+        "bytes": 17416
+      },
+      {
+        "level": 3,
+        "src": "img/0122/l3.webp",
+        "w": 727,
+        "h": 545,
+        "rect": {
+          "w": 727,
+          "h": 545
+        },
+        "bytes": 39076
+      },
+      {
+        "level": 4,
+        "src": "img/0122/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1250,
+          "h": 938
+        },
+        "bytes": 77216
+      },
+      {
+        "level": 5,
+        "src": "img/0122/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2158,
+          "h": 1619
+        },
+        "bytes": 78380
+      }
+    ],
+    "full": {
+      "src": "img/0122/full.webp",
+      "w": 1400,
+      "h": 1055,
+      "bytes": 138400
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Honda Pacific Coast.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Honda_Pacific_Coast.jpg",
+    "author": "Piusg at English Wikipedia",
+    "license": {
+      "id": "PD",
+      "name": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Honda_Pacific_Coast.jpg",
+      "jurisdiction": null
+    },
+    "attributionRequired": false,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Transferred from en.wikipedia to Commons by Off2riorob using CommonsHelper."
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 1996 from the description ('1996 Honda Pacific Coast (with a 1989 in the garage behind)'). In that text 1989 refers to the background bike, not the subject. 1996 falls inside the blind range 1989-1998 and catalogYears 1989-1998. | blind: Honda PC800 Pacific Coast 1989-1998 (high) | A second bike, possibly a 1989 PC800 or a Gold Wing, is partly visible top-right behind the windscreen. The front tyre is slightly clipped at the right edge. The photo is from an old digicam (2006 upl",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

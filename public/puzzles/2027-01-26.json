@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0147",
+  "number": 147,
+  "date": "2027-01-26",
+  "answer": {
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-ninja-300",
+    "model": "Ninja 300",
+    "year": 2014,
+    "acceptModelIds": [
+      "kawasaki-ninja-300"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.28,
+      "y": 0.415
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0147/l1.webp",
+        "w": 304,
+        "h": 228,
+        "rect": {
+          "w": 304,
+          "h": 228
+        },
+        "bytes": 4778
+      },
+      {
+        "level": 2,
+        "src": "img/0147/l2.webp",
+        "w": 526,
+        "h": 395,
+        "rect": {
+          "w": 526,
+          "h": 395
+        },
+        "bytes": 9334
+      },
+      {
+        "level": 3,
+        "src": "img/0147/l3.webp",
+        "w": 885,
+        "h": 664,
+        "rect": {
+          "w": 885,
+          "h": 664
+        },
+        "bytes": 22086
+      },
+      {
+        "level": 4,
+        "src": "img/0147/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1521,
+          "h": 1141
+        },
+        "bytes": 29136
+      },
+      {
+        "level": 5,
+        "src": "img/0147/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2628,
+          "h": 1971
+        },
+        "bytes": 47904
+      }
+    ],
+    "full": {
+      "src": "img/0147/full.webp",
+      "w": 1400,
+      "h": 1253,
+      "bytes": 95698
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2014 Kawasaki Ninja 300.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2014_Kawasaki_Ninja_300.jpg",
+    "author": "DestinationFearFan",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title",
+    "note": "Fetcher-proposed 2014 from the Commons title '2014 Kawasaki Ninja 300' (the capture date 2022 is not used). It is inside the blind range 2013-2017 and the catalog range 2013-2017. | blind: Kawasaki Ninja 300 (EX300) 2013-2017 (medium) | The blind ID was only medium confidence: the same bodywork was the 2013 Ninja 250R (EX250L) in some markets. The Commons text and category both say 300. Strong sun flare at the top left and low contrast on an all-black bike. Aftermarket levers and tank pad. Aspha",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

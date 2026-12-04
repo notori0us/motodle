@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0102",
+  "number": 102,
+  "date": "2026-12-12",
+  "answer": {
+    "makeId": "norton",
+    "make": "Norton",
+    "modelId": "norton-manx",
+    "model": "Manx",
+    "year": 1959,
+    "acceptModelIds": [
+      "norton-manx"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.52,
+      "y": 0.5
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0102/l1.webp",
+        "w": 382,
+        "h": 287,
+        "rect": {
+          "w": 382,
+          "h": 287
+        },
+        "bytes": 7636
+      },
+      {
+        "level": 2,
+        "src": "img/0102/l2.webp",
+        "w": 661,
+        "h": 496,
+        "rect": {
+          "w": 661,
+          "h": 496
+        },
+        "bytes": 23082
+      },
+      {
+        "level": 3,
+        "src": "img/0102/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1113,
+          "h": 835
+        },
+        "bytes": 48118
+      },
+      {
+        "level": 4,
+        "src": "img/0102/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1912,
+          "h": 1434
+        },
+        "bytes": 70984
+      },
+      {
+        "level": 5,
+        "src": "img/0102/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3303,
+          "h": 2477
+        },
+        "bytes": 99850
+      }
+    ],
+    "full": {
+      "src": "img/0102/full.webp",
+      "w": 1400,
+      "h": 920,
+      "bytes": 167672
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1959 30M Manx Norton (8229897330).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1959_30M_Manx_Norton_(8229897330).jpg",
+    "author": "Tony Hisgett from Birmingham, UK",
+    "license": {
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "1959 30M Manx Norton"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1959 from the title and description '1959 30M Manx Norton'. It falls inside the blind range 1951-1962 and catalog 1947-1962. No override. | blind: Norton Manx (featherbed, 30M/40M) 1951-1962 (high) | The bike is a race machine on a show stand. The '21' plate and the banner are fine but visible.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

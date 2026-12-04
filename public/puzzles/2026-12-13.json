@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0103",
+  "number": 103,
+  "date": "2026-12-13",
+  "answer": {
+    "makeId": "ducati",
+    "make": "Ducati",
+    "modelId": "ducati-monster",
+    "model": "Monster",
+    "year": 2002,
+    "acceptModelIds": [
+      "ducati-monster"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.76,
+      "y": 0.7
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0103/l1.webp",
+        "w": 451,
+        "h": 338,
+        "rect": {
+          "w": 451,
+          "h": 338
+        },
+        "bytes": 13246
+      },
+      {
+        "level": 2,
+        "src": "img/0103/l2.webp",
+        "w": 778,
+        "h": 584,
+        "rect": {
+          "w": 778,
+          "h": 584
+        },
+        "bytes": 35522
+      },
+      {
+        "level": 3,
+        "src": "img/0103/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1311,
+          "h": 983
+        },
+        "bytes": 63208
+      },
+      {
+        "level": 4,
+        "src": "img/0103/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2253,
+          "h": 1690
+        },
+        "bytes": 98664
+      },
+      {
+        "level": 5,
+        "src": "img/0103/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3891,
+          "h": 2918
+        },
+        "bytes": 109346
+      }
+    ],
+    "full": {
+      "src": "img/0103/full.webp",
+      "w": 1400,
+      "h": 933,
+      "bytes": 232140
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2002 Foggy Ducati.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2002_Foggy_Ducati.jpg",
+    "author": "GorgeRat",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Photographed with my camera Previously published: https://www.flickr.com/photos/gorgerat/6183908729/in/set-72157627633851837/"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title",
+    "note": "Fetcher-proposed 2002 from the title '2002 Foggy Ducati'. It falls inside the blind 2001-2002 range and the catalog's 1993-present. | blind: Ducati Monster S4 Fogarty (Foggy) edition 2001-2002 (high) | The S4 Fogarty was launched for 2001 and the 300-unit run spanned 2001-02, so 2002 could be off by one. The answer is the family 'Monster', not 'Monster S4'. The Monster S4 has no catalog entry of its own.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

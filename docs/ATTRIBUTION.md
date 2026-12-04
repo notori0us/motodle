@@ -795,3 +795,570 @@ obligation.
 - **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 - **Modified:** cropped, resized, re-encoded to WebP
 - **Credit note:** Own work
+
+## Puzzle #99 — 2026-12-09 — Aprilia RS125 (2008)
+
+- **Source:** [File:2008年モデルのRS125.JPG](https://commons.wikimedia.org/wiki/File:2008年モデルのRS125.JPG)
+- **Author:** アプ海苔
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #100 — 2026-12-10 — Bultaco Metralla 250 (1966)
+
+- **Source:** [File:Bultaco Metralla MK2 250cc 1966.JPG](https://commons.wikimedia.org/wiki/File:Bultaco_Metralla_MK2_250cc_1966.JPG)
+- **Author:** Peprovira
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #101 — 2026-12-11 — Cagiva Elefant 900 (1992)
+
+- **Source:** [File:Cagiva LE 900ie.jpg](https://commons.wikimedia.org/wiki/File:Cagiva_LE_900ie.jpg)
+- **Author:** KlausNahr
+- **Licence:** [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** https://www.flickr.com/photos/klausnahr/5053507181/sizes/o/in/set-72157625099888160/
+
+## Puzzle #102 — 2026-12-12 — Norton Manx (1959)
+
+- **Source:** [File:1959 30M Manx Norton (8229897330).jpg](https://commons.wikimedia.org/wiki/File:1959_30M_Manx_Norton_(8229897330).jpg)
+- **Author:** Tony Hisgett from Birmingham, UK
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** 1959 30M Manx Norton
+
+## Puzzle #103 — 2026-12-13 — Ducati Monster (2002)
+
+- **Source:** [File:2002 Foggy Ducati.jpg](https://commons.wikimedia.org/wiki/File:2002_Foggy_Ducati.jpg)
+- **Author:** GorgeRat
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Photographed with my camera Previously published: https://www.flickr.com/photos/gorgerat/6183908729/in/set-72157627633851837/
+
+## Puzzle #104 — 2026-12-14 — Bultaco Sherpa T (1975)
+
+- **Source:** [File:Bultaco Sherpa 250 158 1975.JPG](https://commons.wikimedia.org/wiki/File:Bultaco_Sherpa_250_158_1975.JPG)
+- **Author:** Peprovira
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #105 — 2026-12-15 — Cagiva Mito 125 (1995)
+
+- **Source:** [File:1995 Cagiva Mito125 02.jpg](https://commons.wikimedia.org/wiki/File:1995_Cagiva_Mito125_02.jpg)
+- **Author:** Chuck Schultz
+- **Licence:** [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** originally posted to Flickr as Barber Vintage Museum_190
+
+## Puzzle #106 — 2026-12-16 — Velocette KTT (1948)
+
+- **Source:** [File:1948 Velocette KTT birdwood cropped.jpg](https://commons.wikimedia.org/wiki/File:1948_Velocette_KTT_birdwood_cropped.jpg)
+- **Author:** Peripitus
+- **Licence:** [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** This image has been extracted from another file
+
+## Puzzle #107 — 2026-12-17 — Ducati Diavel (2021)
+
+- **Source:** [File:2021 Ducati Diavel 1260 Lamborghini.jpg](https://commons.wikimedia.org/wiki/File:2021_Ducati_Diavel_1260_Lamborghini.jpg)
+- **Author:** MrWalkr
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #108 — 2026-12-18 — Harley-Davidson Sportster (1977)
+
+- **Source:** [File:1977 Harley Davidson XLCR 02.jpg](https://commons.wikimedia.org/wiki/File:1977_Harley_Davidson_XLCR_02.jpg)
+- **Author:** Chuck Schultz
+- **Licence:** [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** originally posted to Flickr as Barber Vintage Museum_83
+
+## Puzzle #109 — 2026-12-19 — Ducati 851 (1988)
+
+- **Source:** [File:1988 Ducati 851 Superbike kit - a.k.a. Ducati 851 Tricolore.JPG](https://commons.wikimedia.org/wiki/File:1988_Ducati_851_Superbike_kit_-_a.k.a._Ducati_851_Tricolore.JPG)
+- **Author:** Micap
+- **Licence:** [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #110 — 2026-12-20 — Zündapp K800 (1938)
+
+- **Source:** [File:W6835 Zundapp K800 1938 LeclercPoleSud 27501XA2.jpg](https://commons.wikimedia.org/wiki/File:W6835_Zundapp_K800_1938_LeclercPoleSud_27501XA2.jpg)
+- **Author:** Llann Wé²
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #111 — 2026-12-21 — Ducati 1098 (2007)
+
+- **Source:** [File:2007Ducati1098-002.jpg](https://commons.wikimedia.org/wiki/File:2007Ducati1098-002.jpg)
+- **Author:** Rich Niewiroski Jr.
+- **Licence:** [CC BY 2.5](https://creativecommons.org/licenses/by/2.5)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** http://www.projectrich.com/gallery
+
+## Puzzle #112 — 2026-12-22 — Honda CB450 (Black Bomber) (1973)
+
+- **Source:** [File:1973 Honda CB450 K5.jpg](https://commons.wikimedia.org/wiki/File:1973_Honda_CB450_K5.jpg)
+- **Author:** Castelirac
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #113 — 2026-12-23 — Kawasaki GPZ900R Ninja (1984)
+
+- **Source:** [File:The rearview of Kawasaki GPz900R"Ninja" mid-year 1984.jpg](https://commons.wikimedia.org/wiki/File:The_rearview_of_Kawasaki_GPz900R"Ninja"_mid-year_1984.jpg)
+- **Author:** Tokumeigakarinoaoshima
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #114 — 2026-12-24 — Harley-Davidson Pan America 1250 (2023)
+
+- **Source:** [File:Harley-Davidson Museum May 2024 29 (2023 Pan America 1250 Special).jpg](https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_May_2024_29_(2023_Pan_America_1250_Special).jpg)
+- **Author:** Michael Barera
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #115 — 2026-12-25 — Ducati 750 SS (1974)
+
+- **Source:** [File:1974 Ducati 750 Super Sport ‘Green Frame’.jpg](https://commons.wikimedia.org/wiki/File:1974_Ducati_750_Super_Sport_‘Green_Frame’.jpg)
+- **Author:** Vauxford
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #116 — 2026-12-26 — Honda CBR900RR Fireblade (1997)
+
+- **Source:** [File:CBR900RR.jpg](https://commons.wikimedia.org/wiki/File:CBR900RR.jpg)
+- **Author:** No machine-readable author provided. Seanstar12 assumed (based on copyright claims).
+- **Licence:** [Public domain](https://commons.wikimedia.org/wiki/File:CBR900RR.jpg)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** No machine-readable source provided. Own work assumed (based on copyright claims).
+
+## Puzzle #117 — 2026-12-27 — Kawasaki KLR650 (2009)
+
+- **Source:** [File:2009 black Kawasaki KLR 650.jpg](https://commons.wikimedia.org/wiki/File:2009_black_Kawasaki_KLR_650.jpg)
+- **Author:** Carsamar
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #118 — 2026-12-28 — Ducati Mach 1 (1964)
+
+- **Source:** [File:Ducati 250 Mach1 1964.jpg](https://commons.wikimedia.org/wiki/File:Ducati_250_Mach1_1964.jpg)
+- **Author:** El Caganer
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** https://www.flickr.com/photos/seat850/4384354522/sizes/o/in/set-72157623420042881/
+
+## Puzzle #119 — 2026-12-29 — Honda Africa Twin (1993)
+
+- **Source:** [File:1993 Honda XRV750 Africa Twin RD07 with packbox.jpg](https://commons.wikimedia.org/wiki/File:1993_Honda_XRV750_Africa_Twin_RD07_with_packbox.jpg)
+- **Author:** Mr.choppers
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #120 — 2026-12-30 — Kawasaki ZRX1100/1200 (2005)
+
+- **Source:** [File:ZRX1200R.JPG](https://commons.wikimedia.org/wiki/File:ZRX1200R.JPG)
+- **Author:** Aaryana8
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #121 — 2026-12-31 — Ducati Scrambler (250/350/450) (1975)
+
+- **Source:** [File:Ducati Scrambler 250.jpg](https://commons.wikimedia.org/wiki/File:Ducati_Scrambler_250.jpg)
+- **Author:** Llop Altés
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #122 — 2027-01-01 — Honda Pacific Coast (PC800) (1996)
+
+- **Source:** [File:Honda Pacific Coast.jpg](https://commons.wikimedia.org/wiki/File:Honda_Pacific_Coast.jpg)
+- **Author:** Piusg at English Wikipedia
+- **Licence:** [Public domain](https://commons.wikimedia.org/wiki/File:Honda_Pacific_Coast.jpg)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Transferred from en.wikipedia to Commons by Off2riorob using CommonsHelper.
+
+## Puzzle #123 — 2027-01-02 — Kawasaki Concours (ZG1000/1400) (2010)
+
+- **Source:** [File:2010 Kawasaki Concours 14 at the 2009 Seattle International Motorcycle Show 3.jpg](https://commons.wikimedia.org/wiki/File:2010_Kawasaki_Concours_14_at_the_2009_Seattle_International_Motorcycle_Show_3.jpg)
+- **Author:** Dbratland
+- **Licence:** [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #124 — 2027-01-03 — Ducati Darmah (900SD) (1977)
+
+- **Source:** [File:Ducati 900 Darmah SD 1977.jpg](https://commons.wikimedia.org/wiki/File:Ducati_900_Darmah_SD_1977.jpg)
+- **Author:** Craig Howell from San Carlos, CA, USA
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Ducati Darmah
+
+## Puzzle #125 — 2027-01-04 — Kawasaki GPz750 Turbo (1985)
+
+- **Source:** [File:1985 Kawasaki ZX750-E2 Turbo, front left.jpg](https://commons.wikimedia.org/wiki/File:1985_Kawasaki_ZX750-E2_Turbo,_front_left.jpg)
+- **Author:** Mr.choppers
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #126 — 2027-01-05 — Honda CBR1000RR Fireblade (2006)
+
+- **Source:** [File:2006 Honda CBR1000RR Fireblade.jpg](https://commons.wikimedia.org/wiki/File:2006_Honda_CBR1000RR_Fireblade.jpg)
+- **Author:** Sierra Odonohue
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Wikipedia:Contact us/Photo submission
+
+## Puzzle #127 — 2027-01-06 — Kawasaki H1 Mach III (1969)
+
+- **Source:** [File:1969 Kawasaki 500 H1 MachIII.jpg](https://commons.wikimedia.org/wiki/File:1969_Kawasaki_500_H1_MachIII.jpg)
+- **Author:** Mike Schinkel
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** originally posted to Flickr as Barber Motorcycle Museum - Oct 22 2006 (642)
+
+## Puzzle #128 — 2027-01-07 — Moto Guzzi California (1986)
+
+- **Source:** [File:Moto Guzzi California II (1986) in Finland.JPG](https://commons.wikimedia.org/wiki/File:Moto_Guzzi_California_II_(1986)_in_Finland.JPG)
+- **Author:** Tutkamestari
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #129 — 2027-01-08 — Honda Shadow (VT750) (2012)
+
+- **Source:** [File:2012 Honda VT750S.JPG](https://commons.wikimedia.org/wiki/File:2012_Honda_VT750S.JPG)
+- **Author:** Nevilleg
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #130 — 2027-01-09 — Kawasaki Z1 (1973)
+
+- **Source:** [File:1973 Kawasaki Z1 2013-11-09 18-04.JPG](https://commons.wikimedia.org/wiki/File:1973_Kawasaki_Z1_2013-11-09_18-04.JPG)
+- **Author:** User:Z1ocn
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #131 — 2027-01-10 — Suzuki GSX-R1100 (1990)
+
+- **Source:** [File:GSX-R 1100 1990.jpg](https://commons.wikimedia.org/wiki/File:GSX-R_1100_1990.jpg)
+- **Author:** Jasper
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #132 — 2027-01-11 — Honda CBR600RR (2006)
+
+- **Source:** [File:2006 Honda CBR 600RR Racing Bike (13337367265).jpg](https://commons.wikimedia.org/wiki/File:2006_Honda_CBR_600RR_Racing_Bike_(13337367265).jpg)
+- **Author:** Brett Levin from Parkland, USA
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** 2006 Honda CBR 600RR Racing Bike
+
+## Puzzle #133 — 2027-01-12 — Kawasaki H2 Mach IV (1974)
+
+- **Source:** [File:1974 Kawasaki H2 Mach IV.jpg](https://commons.wikimedia.org/wiki/File:1974_Kawasaki_H2_Mach_IV.jpg)
+- **Author:** davocano
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Flickr
+
+## Puzzle #134 — 2027-01-13 — Suzuki RGV250 Gamma (1991)
+
+- **Source:** [File:Suzuki RGV 250 1991 at Legendy 2019 in Prague.jpg](https://commons.wikimedia.org/wiki/File:Suzuki_RGV_250_1991_at_Legendy_2019_in_Prague.jpg)
+- **Author:** Jiří Sedláček
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #135 — 2027-01-14 — Honda CBR500R (2019)
+
+- **Source:** [File:Honda CBR500R 2019.jpg](https://commons.wikimedia.org/wiki/File:Honda_CBR500R_2019.jpg)
+- **Author:** Lorenz.gw
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #136 — 2027-01-15 — Laverda Jota 1000 (1976)
+
+- **Source:** [File:1976 Laverda 1000 Jota noBG.jpg](https://commons.wikimedia.org/wiki/File:1976_Laverda_1000_Jota_noBG.jpg)
+- **Author:** Quelle: User:Mr.choppers / Freisteller, Bildbearbeitung & Retusche von Auge=mit
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #137 — 2027-01-16 — Triumph Sprint ST (1999)
+
+- **Source:** [File:Triumph Sprint ST 955i Baujahr 1999.JPG](https://commons.wikimedia.org/wiki/File:Triumph_Sprint_ST_955i_Baujahr_1999.JPG)
+- **Author:** Fotograf Axel Hesse
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+
+## Puzzle #138 — 2027-01-17 — Honda Hornet (CB600F) (2000)
+
+- **Source:** [File:Honda Hornet 2000.jpg](https://commons.wikimedia.org/wiki/File:Honda_Hornet_2000.jpg)
+- **Author:** Delta88hf
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #139 — 2027-01-18 — Montesa Impala 175 (1962)
+
+- **Source:** [File:Montesa Impala Turismo 175 4M b.JPG](https://commons.wikimedia.org/wiki/File:Montesa_Impala_Turismo_175_4M_b.JPG)
+- **Author:** Peprovira
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #140 — 2027-01-19 — Yamaha FJ1100/1200 (1991)
+
+- **Source:** [File:1991 Yamaha FJ1200A.JPG](https://commons.wikimedia.org/wiki/File:1991_Yamaha_FJ1200A.JPG)
+- **Author:** Rainmaker47
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #141 — 2027-01-20 — Kawasaki Ninja 500R (EX500) (2009)
+
+- **Source:** [File:2009 Kawasaki Ninja EX-500 Black.jpg](https://commons.wikimedia.org/wiki/File:2009_Kawasaki_Ninja_EX-500_Black.jpg)
+- **Author:** Kunszabo
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #142 — 2027-01-21 — Moto Guzzi Le Mans (850/1000) (1978)
+
+- **Source:** [File:1978 Moto Guzzi 850 Le Mans Series 1, front right.jpg](https://commons.wikimedia.org/wiki/File:1978_Moto_Guzzi_850_Le_Mans_Series_1,_front_right.jpg)
+- **Author:** Mr.choppers
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #143 — 2027-01-22 — Yamaha XJ650 (1980)
+
+- **Source:** [File:1980 Yamaha XJ650 Maxim I.jpg](https://commons.wikimedia.org/wiki/File:1980_Yamaha_XJ650_Maxim_I.jpg)
+- **Author:** Barnstarbob
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #144 — 2027-01-23 — Kawasaki Ninja 650 (ER-6f) (2012)
+
+- **Source:** [File:Kawasaki Ninja 650 right-front2 2011 Tokyo Motor Show.jpg](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_650_right-front2_2011_Tokyo_Motor_Show.jpg)
+- **Author:** PekePON
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #145 — 2027-01-24 — Suzuki GT550 (1976)
+
+- **Source:** [File:H2RICKSGT550A1.JPG](https://commons.wikimedia.org/wiki/File:H2RICKSGT550A1.JPG)
+- **Author:** H2RICK (talk)
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** I created this work entirely by myself.
+
+## Puzzle #146 — 2027-01-25 — Yamaha Serow (XT225) (1985)
+
+- **Source:** [File:YAMAHA XT225 SEROW '85.jpg](https://commons.wikimedia.org/wiki/File:YAMAHA_XT225_SEROW_'85.jpg)
+- **Author:** Kuro8124
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #147 — 2027-01-26 — Kawasaki Ninja 300 (2014)
+
+- **Source:** [File:2014 Kawasaki Ninja 300.jpg](https://commons.wikimedia.org/wiki/File:2014_Kawasaki_Ninja_300.jpg)
+- **Author:** DestinationFearFan
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #148 — 2027-01-27 — Triumph T140 Bonneville (1977)
+
+- **Source:** [File:1977 Triumph Bonneville T140 (32687477377).jpg](https://commons.wikimedia.org/wiki/File:1977_Triumph_Bonneville_T140_(32687477377).jpg)
+- **Author:** David Merrett from Daventry, England
+- **Licence:** [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** 1977 Triumph Bonneville T140
+
+## Puzzle #149 — 2027-01-28 — Yamaha SR400 (1992)
+
+- **Source:** [File:1992 Yamaha SR400S.JPG](https://commons.wikimedia.org/wiki/File:1992_Yamaha_SR400S.JPG)
+- **Author:** Rainmaker47
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #150 — 2027-01-29 — MV Agusta Superveloce 800 (2020)
+
+- **Source:** [File:2020 MV Agusta Superveloce.jpg](https://commons.wikimedia.org/wiki/File:2020_MV_Agusta_Superveloce.jpg)
+- **Author:** Peter Campbell
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #151 — 2027-01-30 — Yamaha XS650 (1970)
+
+- **Source:** [File:1970 Yamaha XS-1.JPG](https://commons.wikimedia.org/wiki/File:1970_Yamaha_XS-1.JPG)
+- **Author:** Rainmaker47
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #152 — 2027-01-31 — Peugeot Motocycles Speedfight (2008)
+
+- **Source:** [File:Peugeot Speedfight scooter.jpg](https://commons.wikimedia.org/wiki/File:Peugeot_Speedfight_scooter.jpg)
+- **Author:** Dbx54
+- **Licence:** [Public domain](https://commons.wikimedia.org/wiki/File:Peugeot_Speedfight_scooter.jpg)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #153 — 2027-02-01 — Piaggio Vespa Primavera (2021)
+
+- **Source:** [File:2021 Vespa Primavera 75th, front left.jpg](https://commons.wikimedia.org/wiki/File:2021_Vespa_Primavera_75th,_front_left.jpg)
+- **Author:** Mr.choppers
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #154 — 2027-02-02 — Royal Enfield Classic 350 (2015)
+
+- **Source:** [File:Royal Enfield 9.jpg](https://commons.wikimedia.org/wiki/File:Royal_Enfield_9.jpg)
+- **Author:** Prabhu_Sukumaran5
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #155 — 2027-02-03 — Suzuki DR-Z400 (2007)
+
+- **Source:** [File:2007 Suzuki DRZ-400SM.jpg](https://commons.wikimedia.org/wiki/File:2007_Suzuki_DRZ-400SM.jpg)
+- **Author:** Yitzachmmeyer
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Self-photographed (Original text: I took this photo with my Canon Rebel T3i) Previously published: Uploaded to my private Facebook photos
+
+## Puzzle #156 — 2027-02-04 — Triumph Tiger 800/900 (2012)
+
+- **Source:** [File:Triumph Tiger 800 MY 2012.jpg](https://commons.wikimedia.org/wiki/File:Triumph_Tiger_800_MY_2012.jpg)
+- **Author:** H005
+- **Licence:** [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #157 — 2027-02-05 — Suzuki Bandit (GSF600/1200) (2003)
+
+- **Source:** [File:2003 Suzuki GSF600K3 02.jpg](https://commons.wikimedia.org/wiki/File:2003_Suzuki_GSF600K3_02.jpg)
+- **Author:** Brett Lees-Smith
+- **Licence:** [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** originally posted to Flickr as Bike Shopping with Mark (13)
+
+## Puzzle #158 — 2027-02-06 — Triumph Daytona 955i (T595) (2002)
+
+- **Source:** [File:Triumph Daytona 955i Modèle 2002.JPG](https://commons.wikimedia.org/wiki/File:Triumph_Daytona_955i_Modèle_2002.JPG)
+- **Author:** Dédélembrouille
+- **Licence:** [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #159 — 2027-02-07 — Suzuki Hayabusa (GSX1300R) (2000)
+
+- **Source:** [File:2000 GSX1300R HAYABUSA Pearl Suzuki Deep Blue×Metallic Sonic Silver.jpg](https://commons.wikimedia.org/wiki/File:2000_GSX1300R_HAYABUSA_Pearl_Suzuki_Deep_Blue×Metallic_Sonic_Silver.jpg)
+- **Author:** Yama kujira
+- **Licence:** [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #160 — 2027-02-08 — Triumph Tiger 1200 (Explorer) (2018)
+
+- **Source:** [File:2018 Triumph Tiger 1200 XRt (2).jpg](https://commons.wikimedia.org/wiki/File:2018_Triumph_Tiger_1200_XRt_(2).jpg)
+- **Author:** Cjp24
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #161 — 2027-02-09 — Suzuki Intruder (VS700/750/800) (2003)
+
+- **Source:** [File:2003 VS800GL.jpg](https://commons.wikimedia.org/wiki/File:2003_VS800GL.jpg)
+- **Author:** Frevilla
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #162 — 2027-02-10 — Yamaha Super Tenere (XT1200Z) (2010)
+
+- **Source:** [File:2010 Yamaha XT1200Z Super Ténéré.JPG](https://commons.wikimedia.org/wiki/File:2010_Yamaha_XT1200Z_Super_Ténéré.JPG)
+- **Author:** Rainmaker47
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #163 — 2027-02-11 — Suzuki V-Strom (DL650/1000) (2003)
+
+- **Source:** [File:2003 V-Strom.jpg](https://commons.wikimedia.org/wiki/File:2003_V-Strom.jpg)
+- **Author:** Firepit1 (talk)Raymond C. Barnes II
+- **Licence:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work (Original text: I created this work entirely by myself.)
+
+## Puzzle #164 — 2027-02-12 — Yamaha XJR1300 (2003)
+
+- **Source:** [File:Yamaha XJR 1300 Jg. 2003.jpg](https://commons.wikimedia.org/wiki/File:Yamaha_XJR_1300_Jg._2003.jpg)
+- **Author:** Hoepfi5 at de.wikipedia
+- **Licence:** [Public domain](https://commons.wikimedia.org/wiki/File:Yamaha_XJR_1300_Jg._2003.jpg)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #165 — 2027-02-13 — Suzuki GSX-R1000 (2017)
+
+- **Source:** [File:GSX-R1000R L7 (2017).jpg](https://commons.wikimedia.org/wiki/File:GSX-R1000R_L7_(2017).jpg)
+- **Author:** Gsxr53coopers
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #166 — 2027-02-14 — Yamaha Tracer 9 (Tracer 900) (2015)
+
+- **Source:** [File:YAMAHA MT-09 Tracer, photographed in Takurazaki, October 2024 - 7956.jpg](https://commons.wikimedia.org/wiki/File:YAMAHA_MT-09_Tracer,_photographed_in_Takurazaki,_October_2024_-_7956.jpg)
+- **Author:** Laitche
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #167 — 2027-02-15 — Suzuki GSX1400 (2004)
+
+- **Source:** [File:Suzuki GSX 1400.jpg](https://commons.wikimedia.org/wiki/File:Suzuki_GSX_1400.jpg)
+- **Author:** BKLuis
+- **Licence:** [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #168 — 2027-02-16 — Suzuki Gladius (SFV650) (2010)
+
+- **Source:** [File:2010 Suzuki Gladius at the 2009 Seattle International Motorcycle Show 3.jpg](https://commons.wikimedia.org/wiki/File:2010_Suzuki_Gladius_at_the_2009_Seattle_International_Motorcycle_Show_3.jpg)
+- **Author:** Dbratland
+- **Licence:** [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work
+
+## Puzzle #169 — 2027-02-17 — Suzuki Katana (GSX-S1000S) (2019)
+
+- **Source:** [File:Suzuki Katana 1000.jpg](https://commons.wikimedia.org/wiki/File:Suzuki_Katana_1000.jpg)
+- **Author:** AlbertoSossella
+- **Licence:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- **Modified:** cropped, resized, re-encoded to WebP
+- **Credit note:** Own work

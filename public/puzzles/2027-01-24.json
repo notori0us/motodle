@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0145",
+  "number": 145,
+  "date": "2027-01-24",
+  "answer": {
+    "makeId": "suzuki",
+    "make": "Suzuki",
+    "modelId": "suzuki-gt550",
+    "model": "GT550",
+    "year": 1976,
+    "acceptModelIds": [
+      "suzuki-gt550"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.77,
+      "y": 0.6
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0145/l1.webp",
+        "w": 253,
+        "h": 190,
+        "rect": {
+          "w": 253,
+          "h": 190
+        },
+        "bytes": 9100
+      },
+      {
+        "level": 2,
+        "src": "img/0145/l2.webp",
+        "w": 438,
+        "h": 329,
+        "rect": {
+          "w": 438,
+          "h": 329
+        },
+        "bytes": 24646
+      },
+      {
+        "level": 3,
+        "src": "img/0145/l3.webp",
+        "w": 737,
+        "h": 553,
+        "rect": {
+          "w": 737,
+          "h": 553
+        },
+        "bytes": 60650
+      },
+      {
+        "level": 4,
+        "src": "img/0145/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1267,
+          "h": 950
+        },
+        "bytes": 96186
+      },
+      {
+        "level": 5,
+        "src": "img/0145/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2189,
+          "h": 1642
+        },
+        "bytes": 140178
+      }
+    ],
+    "full": {
+      "src": "img/0145/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 247548
+    }
+  },
+  "credit": {
+    "fileTitle": "File:H2RICKSGT550A1.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:H2RICKSGT550A1.JPG",
+    "author": "H2RICK (talk)",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "I created this work entirely by myself."
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 1976, from the Commons description '1976 Suzuki GT550' (owner's own vehicle; the file name suffix GT550A matches Suzuki's 'A' = 1976 model code). Falls inside the blind range 1972-1977 and catalog 1972-1977. The capture date of 2005 is not used. | blind: Suzuki GT550 (triple, Ram Air System) 1972-1977 (high) | Year rests only on the uploader's description (an owner photo). 1975 vs 1976 is plausible ±1. Background foliage is mild.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0099",
+  "number": 99,
+  "date": "2026-12-09",
+  "answer": {
+    "makeId": "aprilia",
+    "make": "Aprilia",
+    "modelId": "aprilia-rs125",
+    "model": "RS125",
+    "year": 2008,
+    "acceptModelIds": [
+      "aprilia-rs125"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.6,
+      "y": 0.5
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0099/l1.webp",
+        "w": 359,
+        "h": 269,
+        "rect": {
+          "w": 359,
+          "h": 269
+        },
+        "bytes": 4494
+      },
+      {
+        "level": 2,
+        "src": "img/0099/l2.webp",
+        "w": 620,
+        "h": 465,
+        "rect": {
+          "w": 620,
+          "h": 465
+        },
+        "bytes": 14958
+      },
+      {
+        "level": 3,
+        "src": "img/0099/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1044,
+          "h": 783
+        },
+        "bytes": 52134
+      },
+      {
+        "level": 4,
+        "src": "img/0099/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1795,
+          "h": 1346
+        },
+        "bytes": 83088
+      },
+      {
+        "level": 5,
+        "src": "img/0099/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3101,
+          "h": 2326
+        },
+        "bytes": 106274
+      }
+    ],
+    "full": {
+      "src": "img/0099/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 236348
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2008年モデルのRS125.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2008年モデルのRS125.JPG",
+    "author": "アプ海苔",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 2008 from the title and description '2008年モデルのRS125' ('2008 model RS125'), an explicit model year that is not the 2014 capture date. claim.catalogYears is unknown: the year is in the title and the blind range 2006-2010 is 5 years wide, so both conditions are met. | blind: Aprilia RS 125 (2006-2010 generation) 2006-2010 (high) | A white-pebble beach background with fine texture fills much of the frame (byte budget). There is a small sticker on the rear-set/swingarm area at about ",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

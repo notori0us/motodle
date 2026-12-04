@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0107",
+  "number": 107,
+  "date": "2026-12-17",
+  "answer": {
+    "makeId": "ducati",
+    "make": "Ducati",
+    "modelId": "ducati-diavel",
+    "model": "Diavel",
+    "year": 2021,
+    "acceptModelIds": [
+      "ducati-diavel"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.68,
+      "y": 0.6
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0107/l1.webp",
+        "w": 286,
+        "h": 215,
+        "rect": {
+          "w": 286,
+          "h": 215
+        },
+        "bytes": 4358
+      },
+      {
+        "level": 2,
+        "src": "img/0107/l2.webp",
+        "w": 493,
+        "h": 370,
+        "rect": {
+          "w": 493,
+          "h": 370
+        },
+        "bytes": 14514
+      },
+      {
+        "level": 3,
+        "src": "img/0107/l3.webp",
+        "w": 831,
+        "h": 623,
+        "rect": {
+          "w": 831,
+          "h": 623
+        },
+        "bytes": 36678
+      },
+      {
+        "level": 4,
+        "src": "img/0107/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1428,
+          "h": 1071
+        },
+        "bytes": 66982
+      },
+      {
+        "level": 5,
+        "src": "img/0107/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2466,
+          "h": 1850
+        },
+        "bytes": 116554
+      }
+    ],
+    "full": {
+      "src": "img/0107/full.webp",
+      "w": 1400,
+      "h": 1817,
+      "bytes": 248896
+    }
+  },
+  "credit": {
+    "fileTitle": "File:2021 Ducati Diavel 1260 Lamborghini.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2021_Ducati_Diavel_1260_Lamborghini.jpg",
+    "author": "MrWalkr",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title",
+    "note": "Fetcher-proposed 2021 from the leading title token '2021 Ducati Diavel 1260 Lamborghini'. It matches the edition's launch MY and is within blind 2021-2022 and catalog 2011-present. | blind: Ducati Diavel 1260 Lamborghini 2021-2022 (high) | Check that the man on the phone (top-left, head at the top edge) is not identifiable. The background crowd is small. The gravel foreground is fine-textured. This is a special edition (630 units), so the answer 'Diavel' is right but the bike looks unusual.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

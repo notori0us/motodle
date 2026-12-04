@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0140",
+  "number": 140,
+  "date": "2027-01-19",
+  "answer": {
+    "makeId": "yamaha",
+    "make": "Yamaha",
+    "modelId": "yamaha-fj11001200",
+    "model": "FJ1100/1200",
+    "year": 1991,
+    "acceptModelIds": [
+      "yamaha-fj11001200"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.5,
+      "y": 0.52
+    },
+    "sourceCrop": {
+      "x": 0.15,
+      "y": 0,
+      "w": 0.81,
+      "h": 1
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0140/l1.webp",
+        "w": 345,
+        "h": 259,
+        "rect": {
+          "w": 345,
+          "h": 259
+        },
+        "bytes": 8176
+      },
+      {
+        "level": 2,
+        "src": "img/0140/l2.webp",
+        "w": 596,
+        "h": 447,
+        "rect": {
+          "w": 596,
+          "h": 447
+        },
+        "bytes": 18804
+      },
+      {
+        "level": 3,
+        "src": "img/0140/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1004,
+          "h": 753
+        },
+        "bytes": 42228
+      },
+      {
+        "level": 4,
+        "src": "img/0140/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1725,
+          "h": 1294
+        },
+        "bytes": 69796
+      },
+      {
+        "level": 5,
+        "src": "img/0140/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2979,
+          "h": 2234
+        },
+        "bytes": 90310
+      }
+    ],
+    "full": {
+      "src": "img/0140/full.webp",
+      "w": 1400,
+      "h": 1157,
+      "bytes": 197964
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1991 Yamaha FJ1200A.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1991_Yamaha_FJ1200A.JPG",
+    "author": "Rainmaker47",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "high",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1991, from the leading token in both the title '1991 Yamaha FJ1200A' and the description. 1991 falls inside the blind FJ1200 ABS (3XW) range 1991-1996 and the catalog range 1984-1993. | blind: Yamaha FJ1200 ABS (3XW) 1991-1996 (high) | A small part of the SR's rear frame/shock stays visible behind the FJ's front wheel after the crop. The large scooter photo backdrop at upper right remains. The Yamaha engine-cover logo is about 0.1 to the right of the focus, so it may show at lev",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

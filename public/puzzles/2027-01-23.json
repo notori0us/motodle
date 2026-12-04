@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0144",
+  "number": 144,
+  "date": "2027-01-23",
+  "answer": {
+    "makeId": "kawasaki",
+    "make": "Kawasaki",
+    "modelId": "kawasaki-ninja-650er6f",
+    "model": "Ninja 650 (ER-6f)",
+    "year": 2012,
+    "acceptModelIds": [
+      "kawasaki-ninja-650er6f"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.72,
+      "y": 0.34
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0144/l1.webp",
+        "w": 286,
+        "h": 215,
+        "rect": {
+          "w": 286,
+          "h": 215
+        },
+        "bytes": 9378
+      },
+      {
+        "level": 2,
+        "src": "img/0144/l2.webp",
+        "w": 494,
+        "h": 371,
+        "rect": {
+          "w": 494,
+          "h": 371
+        },
+        "bytes": 23504
+      },
+      {
+        "level": 3,
+        "src": "img/0144/l3.webp",
+        "w": 832,
+        "h": 624,
+        "rect": {
+          "w": 832,
+          "h": 624
+        },
+        "bytes": 48418
+      },
+      {
+        "level": 4,
+        "src": "img/0144/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1430,
+          "h": 1073
+        },
+        "bytes": 61204
+      },
+      {
+        "level": 5,
+        "src": "img/0144/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2470,
+          "h": 1853
+        },
+        "bytes": 74284
+      }
+    ],
+    "full": {
+      "src": "img/0144/full.webp",
+      "w": 1400,
+      "h": 1400,
+      "bytes": 188978
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Kawasaki Ninja 650 right-front2 2011 Tokyo Motor Show.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_650_right-front2_2011_Tokyo_Motor_Show.jpg",
+    "author": "PekePON",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2012 from the Commons description 'カワサキ・Ninja650 2012 東京モーターショー2011にて撮影' (the 2012 model, photographed at the 2011 Tokyo Motor Show). 2011 is the event year and is not used. 2012 is the first year of the blind's EX650E generation (2012-2016) and inside the catalog range 2006-present. | blind: Kawasaki Ninja 650 (ER-6f / EX650E), third generation 2012-2016 (high) | The show placard (model name, no year) is visible from level 3-4 on, so the operator should glance at it in the full",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

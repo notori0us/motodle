@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "id": "mtd-0121",
+  "number": 121,
+  "date": "2026-12-31",
+  "answer": {
+    "makeId": "ducati",
+    "make": "Ducati",
+    "modelId": "ducati-scrambler-250350450",
+    "model": "Scrambler (250/350/450)",
+    "year": 1975,
+    "acceptModelIds": [
+      "ducati-scrambler-250350450"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.56,
+      "y": 0.6
+    },
+    "sourceCrop": {
+      "x": 0,
+      "y": 0,
+      "w": 0.9,
+      "h": 1
+    },
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0121/l1.webp",
+        "w": 393,
+        "h": 295,
+        "rect": {
+          "w": 393,
+          "h": 295
+        },
+        "bytes": 10196
+      },
+      {
+        "level": 2,
+        "src": "img/0121/l2.webp",
+        "w": 678,
+        "h": 509,
+        "rect": {
+          "w": 678,
+          "h": 509
+        },
+        "bytes": 28932
+      },
+      {
+        "level": 3,
+        "src": "img/0121/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1143,
+          "h": 857
+        },
+        "bytes": 56806
+      },
+      {
+        "level": 4,
+        "src": "img/0121/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1964,
+          "h": 1473
+        },
+        "bytes": 87576
+      },
+      {
+        "level": 5,
+        "src": "img/0121/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3392,
+          "h": 2544
+        },
+        "bytes": 94162
+      }
+    ],
+    "full": {
+      "src": "img/0121/full.webp",
+      "w": 1400,
+      "h": 1167,
+      "bytes": 206074
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Ducati Scrambler 250.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ducati_Scrambler_250.jpg",
+    "author": "Llop Altés",
+    "license": {
+      "id": "CC-BY-SA-4.0",
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 1975, from the Commons description 'Model Ducati Scrambler de 1975 restaurada el 2010'. 2010 is the restoration year and is ignored. 1975 is inside the blind range 1968-1975 and catalog 1962-1975. | blind: Ducati Scrambler 250/350/450 (wide-case single) 1968-1975 (high) | 1975 is the last production year; a Spanish Mototrans build is possible (Barcelona). Displacement (250 per the title) is not checkable from the photo, but the catalog entry covers 250/350/450. Paving and foliag",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0100",
+  "number": 100,
+  "date": "2026-12-10",
+  "answer": {
+    "makeId": "bultaco",
+    "make": "Bultaco",
+    "modelId": "bultaco-metralla-250",
+    "model": "Metralla 250",
+    "year": 1966,
+    "acceptModelIds": [
+      "bultaco-metralla-250"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.58,
+      "y": 0.42
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0100/l1.webp",
+        "w": 436,
+        "h": 327,
+        "rect": {
+          "w": 436,
+          "h": 327
+        },
+        "bytes": 11602
+      },
+      {
+        "level": 2,
+        "src": "img/0100/l2.webp",
+        "w": 754,
+        "h": 566,
+        "rect": {
+          "w": 754,
+          "h": 566
+        },
+        "bytes": 26244
+      },
+      {
+        "level": 3,
+        "src": "img/0100/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1270,
+          "h": 953
+        },
+        "bytes": 47798
+      },
+      {
+        "level": 4,
+        "src": "img/0100/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2182,
+          "h": 1637
+        },
+        "bytes": 77284
+      },
+      {
+        "level": 5,
+        "src": "img/0100/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3770,
+          "h": 2828
+        },
+        "bytes": 86488
+      }
+    ],
+    "full": {
+      "src": "img/0100/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 153344
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Bultaco Metralla MK2 250cc 1966.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bultaco_Metralla_MK2_250cc_1966.JPG",
+    "author": "Peprovira",
+    "license": {
+      "id": "CC-BY-SA-3.0",
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title+description",
+    "note": "Fetcher-proposed 1966 from the title 'Bultaco Metralla MK2 250cc 1966' and the description '(1966)'. It is inside the blind range 1962-1966 and catalogYears 1963-1976. The capture date is 2017. | blind: Bultaco Metralla 62 (early round-tank Metralla) 1962-1966 (high) | The blind agent read this as the early Metralla 62, while Commons says Mk2. It is the same catalog id, and 1966 sits at the boundary of both generations, so the year is ±1. Another bike behind and the brand posters (OSSA, DUCATI) ",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

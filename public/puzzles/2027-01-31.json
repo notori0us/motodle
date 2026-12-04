@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0152",
+  "number": 152,
+  "date": "2027-01-31",
+  "answer": {
+    "makeId": "peugeot-motocycles",
+    "make": "Peugeot Motocycles",
+    "modelId": "peugeot-motocycles-speedfight",
+    "model": "Speedfight",
+    "year": 2008,
+    "acceptModelIds": [
+      "peugeot-motocycles-speedfight"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.8,
+      "y": 0.45
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0152/l1.webp",
+        "w": 363,
+        "h": 272,
+        "rect": {
+          "w": 363,
+          "h": 272
+        },
+        "bytes": 8286
+      },
+      {
+        "level": 2,
+        "src": "img/0152/l2.webp",
+        "w": 626,
+        "h": 470,
+        "rect": {
+          "w": 626,
+          "h": 470
+        },
+        "bytes": 27540
+      },
+      {
+        "level": 3,
+        "src": "img/0152/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1055,
+          "h": 791
+        },
+        "bytes": 56272
+      },
+      {
+        "level": 4,
+        "src": "img/0152/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1813,
+          "h": 1360
+        },
+        "bytes": 82910
+      },
+      {
+        "level": 5,
+        "src": "img/0152/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 3131,
+          "h": 2348
+        },
+        "bytes": 116186
+      }
+    ],
+    "full": {
+      "src": "img/0152/full.webp",
+      "w": 1400,
+      "h": 1050,
+      "bytes": 226744
+    }
+  },
+  "credit": {
+    "fileTitle": "File:Peugeot Speedfight scooter.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Peugeot_Speedfight_scooter.jpg",
+    "author": "Dbx54",
+    "license": {
+      "id": "PD",
+      "name": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Peugeot_Speedfight_scooter.jpg",
+      "jurisdiction": null
+    },
+    "attributionRequired": false,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "Own work"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "description",
+    "note": "Fetcher-proposed 2008 from the Commons description 'Pictured is a 2008 Rally Victories 100cc version'. This is an explicit model year, not the capture date (2009-03-17). It is inside the blind range 1999-2009 (Speedfight 2) and the catalog range 1996-present. | blind: Peugeot Speedfight 2 (100cc, Victories/WRC replica graphics) 1999-2009 (high) | The 'NIKKO'/'Victories' tail decals sit just above the level-1 window and appear at level 2. Bins and clutter in the background.",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}

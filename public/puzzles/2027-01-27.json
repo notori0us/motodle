@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "id": "mtd-0148",
+  "number": 148,
+  "date": "2027-01-27",
+  "answer": {
+    "makeId": "triumph",
+    "make": "Triumph",
+    "modelId": "triumph-t140-bonneville",
+    "model": "T140 Bonneville",
+    "year": 1977,
+    "acceptModelIds": [
+      "triumph-t140-bonneville"
+    ]
+  },
+  "image": {
+    "aspect": "4:3",
+    "focus": {
+      "x": 0.55,
+      "y": 0.47
+    },
+    "sourceCrop": null,
+    "cropFractions": [
+      0.11,
+      0.19,
+      0.32,
+      0.55,
+      0.95
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "src": "img/0148/l1.webp",
+        "w": 587,
+        "h": 440,
+        "rect": {
+          "w": 587,
+          "h": 440
+        },
+        "bytes": 28908
+      },
+      {
+        "level": 2,
+        "src": "img/0148/l2.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1013,
+          "h": 760
+        },
+        "bytes": 65456
+      },
+      {
+        "level": 3,
+        "src": "img/0148/l3.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 1707,
+          "h": 1280
+        },
+        "bytes": 74098
+      },
+      {
+        "level": 4,
+        "src": "img/0148/l4.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 2933,
+          "h": 2200
+        },
+        "bytes": 88192
+      },
+      {
+        "level": 5,
+        "src": "img/0148/l5.webp",
+        "w": 900,
+        "h": 675,
+        "rect": {
+          "w": 5066,
+          "h": 3800
+        },
+        "bytes": 80366
+      }
+    ],
+    "full": {
+      "src": "img/0148/full.webp",
+      "w": 1400,
+      "h": 931,
+      "bytes": 151150
+    }
+  },
+  "credit": {
+    "fileTitle": "File:1977 Triumph Bonneville T140 (32687477377).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1977_Triumph_Bonneville_T140_(32687477377).jpg",
+    "author": "David Merrett from Daventry, England",
+    "license": {
+      "id": "CC-BY-2.0",
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0",
+      "jurisdiction": null
+    },
+    "attributionRequired": true,
+    "modified": "cropped, resized, re-encoded to WebP",
+    "creditNote": "1977 Triumph Bonneville T140"
+  },
+  "yearEvidence": {
+    "confidence": "medium",
+    "source": "title",
+    "note": "Fetcher-proposed 1977 from the title '1977 Triumph Bonneville T140'. The description says 'Limited edition to celebrate the Queen's Silver Jubilee', and that edition was built in 1977. This matches the blind range of 1977 and the catalog range of 1973-1988. For the revived-nameplate rule, the blind range and the text year are in the same decade (1970s). Not an operator override. | blind: Triumph T140V Bonneville 750 Silver Jubilee 1977-1977 (high) | The Jubilee crest on the side panel may show t",
+    "approvedBy": "operator",
+    "approvedOn": "2026-12-04"
+  }
+}
