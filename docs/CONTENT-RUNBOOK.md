@@ -26,6 +26,15 @@ candidates → 182 eligible → 125 reviewed → 46 approved → 33 shipped. Bat
 reviewed → 52 approved → 35 shipped (5 byte-budget holds, 12 same-model duplicates). Expect
 about one shipped puzzle per three reviewed, and the unused-model count to bound the batch.
 
+0. **Category discovery (since batch04, 2026-12-04).** `Category:<Make> <Model>` only matches about
+   a third of the catalog. `npx tsx tools/batch/catsearch.ts /tmp/catsearch.json` searches Commons
+   categories for every unused model; split the output into ~30-model chunk files and run the
+   Workflow `tools/batch/workflows/category-discovery.js` (args `{ dir, chunks }`, Sonnet) to pick
+   the real categories; verify each title with `prop=categoryinfo` and write `modelId|Category:Name`
+   lines (repeatable per model) for `--models-file`. Batch04's verified map is
+   `docs/content-review/2026-12-04-batch04-categories.txt` (436 models, 618 categories): 7,256
+   candidates → 741 eligible on 176 unused models → 280 reviewed → 107 approved (83 models) →
+   71 shipped (7 operator holds, 9 byte-budget/decoder holds).
 1. **Fetch.** Pick model ids (all of them is fine; misses are cheap) and run the Commons walk:
    ```sh
    node -e 'const c=require("./public/catalog.json");console.log(c.models.map(m=>m.id).join("\n"))' > /tmp/models.txt

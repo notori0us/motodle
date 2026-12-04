@@ -24,8 +24,8 @@ export interface ShortNameClassification {
   reason?: string;
 }
 
-const CC_BY_RE = /^CC BY (\d\.\d)(?:\s(\w+))?$/;
-const CC_BY_SA_RE = /^CC BY-SA (\d\.\d)(?:\s(\w+))?$/;
+const CC_BY_RE = /^CC BY (2\.0|2\.5|3\.0|4\.0)(?:\s(\w+))?$/; // 1.0 is not in LicenseId
+const CC_BY_SA_RE = /^CC BY-SA (2\.0|2\.5|3\.0|4\.0)(?:\s(\w+))?$/;
 
 /** Explicit deny strings/substrings — checked before falling through to "unrecognised". */
 function isExplicitlyDenied(shortName: string): string | null {

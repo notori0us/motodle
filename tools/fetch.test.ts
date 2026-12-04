@@ -8,6 +8,7 @@ import {
   dateTimeOriginalYear,
   fetchCandidates,
   guessCategory,
+  parseModelsFile,
   licenseFamilyOf,
   parseLicenseFamilies,
   parseRestrictions,
@@ -930,5 +931,14 @@ describe('normalizeQueryPage', () => {
 
   it('a page with no categories at all leaves the field absent, never a crash', () => {
     expect(normalizeQueryPage({ pageid: 6, title: 'File:x.jpg', imageinfo: [page().imageinfo] })?.categories).toBeUndefined();
+  });
+});
+
+describe('parseModelsFile', () => {
+  it('keeps bare ids, collects repeatable category overrides, skips comments', () => {
+    const r = parseModelsFile('# c\nhonda-cb750\nbmw-r80gs|Category:BMW R 80 G/S\nbmw-r80gs|Category:BMW R 80 GS Basic\n\n');
+    expect(r.modelIds).toEqual(['honda-cb750', 'bmw-r80gs']);
+    expect(r.categoryOverrides.get('bmw-r80gs')).toEqual(['Category:BMW R 80 G/S', 'Category:BMW R 80 GS Basic']);
+    expect(r.categoryOverrides.has('honda-cb750')).toBe(false);
   });
 });

@@ -564,6 +564,9 @@ export interface FetchOptions {
   cacheDir?: string;
   catalogPath?: string;
   dryRun?: boolean;
+  /** modelId -> Commons categories to walk instead of the guessed one (`--models-file` lines
+   *  shaped `modelId|Category:Name`, repeatable per model). */
+  categoryOverrides?: Map<string, string[]>;
 }
 
 export interface FetchResult {
@@ -607,8 +610,12 @@ export async function fetchCandidates(opts: FetchOptions): Promise<FetchResult> 
       console.error(`fetch.ts: model "${modelId}" has unknown makeId "${model.makeId}" — skipping`);
       continue;
     }
-    walks.push({ model, make, category: guessCategory(make, model) });
+    const overrides = opts.categoryOverrides?.get(modelId);
+    for (const category of overrides?.length ? overrides : [guessCategory(make, model)]) {
+      walks.push({ model, make, category });
+    }
   }
+  const seenCandidateIds = new Set<string>(); // a file can sit in two walked categories
   const categoryQids = await fetchCategoryQids(client, walks.map((w) => w.category));
 
   for (const { model, make, category } of walks) {
@@ -653,6 +660,9 @@ export async function fetchCandidates(opts: FetchOptions): Promise<FetchResult> 
         filteredFamily++;
         continue;
       }
+      if (built.width < 1 || built.height < 1) continue; // non-image media (audio, some PDFs)
+      if (seenCandidateIds.has(built.candidateId)) continue;
+      seenCandidateIds.add(built.candidateId);
       candidates.push(built);
     }
   }
@@ -702,23 +712,40 @@ function parseArgs(argv: string[]): Record<string, string | boolean> {
   return out;
 }
 
-async function loadModelIds(args: Record<string, string | boolean>): Promise<string[]> {
+/** Parses `--models-file` text: one `modelId` or `modelId|Category:Name` per line; a model may
+ *  repeat with different categories. Returns ids in first-seen order plus the overrides. */
+export function parseModelsFile(raw: string): { modelIds: string[]; categoryOverrides: Map<string, string[]> } {
+  const modelIds: string[] = [];
+  const categoryOverrides = new Map<string, string[]>();
+  for (const line of raw.split('\n')) {
+    const [idPart, ...rest] = line.split('|');
+    const id = idPart.trim();
+    if (id.length === 0 || id.startsWith('#')) continue;
+    if (!modelIds.includes(id)) modelIds.push(id);
+    const category = rest.join('|').trim();
+    if (category.length === 0) continue;
+    const list = categoryOverrides.get(id) ?? [];
+    if (!list.includes(category)) list.push(category);
+    categoryOverrides.set(id, list);
+  }
+  return { modelIds, categoryOverrides };
+}
+
+async function loadModelIds(
+  args: Record<string, string | boolean>,
+): Promise<{ modelIds: string[]; categoryOverrides: Map<string, string[]> }> {
   if (typeof args.models === 'string') {
-    return args.models.split(',').map((s) => s.trim()).filter(Boolean);
+    return { modelIds: args.models.split(',').map((s) => s.trim()).filter(Boolean), categoryOverrides: new Map() };
   }
   if (typeof args['models-file'] === 'string') {
-    const raw = await fs.readFile(args['models-file'], 'utf8');
-    return raw
-      .split('\n')
-      .map((line) => line.split('|')[0].trim())
-      .filter((line) => line.length > 0 && !line.startsWith('#'));
+    return parseModelsFile(await fs.readFile(args['models-file'], 'utf8'));
   }
-  return [];
+  return { modelIds: [], categoryOverrides: new Map() };
 }
 
 async function main(): Promise<void> {
   const args = parseArgs(process.argv.slice(2));
-  const modelIds = await loadModelIds(args);
+  const { modelIds, categoryOverrides } = await loadModelIds(args);
   const outPath = typeof args.out === 'string' ? args.out : undefined;
 
   if (modelIds.length === 0 || !outPath) {
@@ -733,6 +760,7 @@ async function main(): Promise<void> {
   const batch = path.basename(outPath).replace(/\.json$/, '');
   const result = await fetchCandidates({
     modelIds,
+    categoryOverrides,
     outPath: path.resolve(outPath),
     batch,
     perModel: args['per-model'] ? Number(args['per-model']) : undefined,
