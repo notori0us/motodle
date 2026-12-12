@@ -1,0 +1,148 @@
+# infra/ Terraform: plan on pull requests and on merge to main, apply by hand, nightly drift check.
+# Credentials are OIDC only (roles in terraform-aws ci_motodle.tf): pull requests, main pushes and
+# the drift check get the read-only plan role; only the manual apply job, in the main-only
+# environment terraform-apply, assumes the apply role.
+#   gh workflow run terraform.yml --ref main -f apply=true
+name: Terraform
+
+on:
+  pull_request:
+    paths: ["infra/**", ".github/workflows/terraform.yml"]
+  push:
+    branches: [main]
+    paths: ["infra/**", ".github/workflows/terraform.yml"]
+  schedule:
+    - cron: "43 13 * * *"
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Apply main (unchecked = plan only)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  TF_VERSION: "1.16.1"
+  TF_SHA256: 745d33b4b02b7980c62a38ec1beea24ee084ea8caf3f503c200554bd9a0cbe49 # terraform_1.16.1_linux_amd64.zip
+  TF_IN_AUTOMATION: "1"
+  TF_INPUT: "0"
+  AWS_REGION: us-west-2
+  PLAN_ROLE: arn:aws:iam::051946164308:role/motodle-terraform-plan
+  APPLY_ROLE: arn:aws:iam::051946164308:role/motodle-terraform-run
+
+defaults:
+  run:
+    working-directory: infra
+
+jobs:
+  plan:
+    # Fork pull requests get neither an OIDC token nor secrets, so they cannot plan.
+    if: >-
+      !(github.event_name == 'workflow_dispatch' && inputs.apply) &&
+      (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-24.04
+    # Plans take no lock and write nothing, so they never queue behind (or evict) an apply.
+    concurrency:
+      group: terraform-plan-${{ github.ref }}
+      cancel-in-progress: true
+    permissions:
+      contents: read
+      id-token: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install Terraform
+        run: |
+          curl -fsSLo "$RUNNER_TEMP/tf.zip" "https://releases.hashicorp.com/terraform/${TF_VERSION}/terraform_${TF_VERSION}_linux_amd64.zip"
+          echo "${TF_SHA256}  $RUNNER_TEMP/tf.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/tf.zip" terraform -d "$RUNNER_TEMP/bin"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+
+      - run: terraform fmt -check -recursive
+
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+        with:
+          role-to-assume: ${{ env.PLAN_ROLE }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      # Unset secret = null variable = no email subscription (infra/variables.tf).
+      - name: Alert address
+        env:
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+        run: |
+          if [ -n "$ALERT_EMAIL" ]; then echo "TF_VAR_alert_email=$ALERT_EMAIL" >> "$GITHUB_ENV"; fi
+
+      - run: terraform init
+      - run: terraform validate
+
+      # Exit code 2 = the plan has changes: normal for a pull request or a merge, drift on a schedule.
+      - name: Plan
+        id: plan
+        run: |
+          set +e
+          terraform plan -no-color -lock=false -detailed-exitcode > "$RUNNER_TEMP/plan.txt" 2>&1
+          code=$?
+          cat "$RUNNER_TEMP/plan.txt"
+          echo "exitcode=$code" >> "$GITHUB_OUTPUT"
+          [ "$code" -ne 1 ]
+
+      # Also after a failed plan, so the comment never shows a stale green one.
+      - name: Comment the plan on the pull request
+        if: (success() || failure()) && github.event_name == 'pull_request' && steps.plan.outputs.exitcode != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          {
+            echo '### Terraform plan'
+            echo
+            echo '```'
+            grep -vE '^(Acquiring|Releasing) state lock|: Refreshing state\.\.\.|: Reading\.\.\.|: Read complete after|: Preparing import\.\.\.' "$RUNNER_TEMP/plan.txt" | tail -c 60000 | iconv -c -f utf-8 -t utf-8 || true
+            echo '```'
+          } > "$RUNNER_TEMP/comment.md"
+          gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --edit-last --create-if-none --body-file "$RUNNER_TEMP/comment.md"
+
+      - name: Fail on drift
+        if: github.event_name == 'schedule' && steps.plan.outputs.exitcode == '2'
+        run: |
+          echo "::error::main does not match what is live (see the plan above)"
+          exit 1
+
+  apply:
+    if: github.event_name == 'workflow_dispatch' && inputs.apply && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment: terraform-apply # restricted to main + owner approval; the apply role trusts only this
+    # Its own group: GitHub keeps one pending run per group and drops older ones, and a plan
+    # must never be what drops a pending apply. Never cancel one that is running.
+    concurrency:
+      group: terraform-apply
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install Terraform
+        run: |
+          curl -fsSLo "$RUNNER_TEMP/tf.zip" "https://releases.hashicorp.com/terraform/${TF_VERSION}/terraform_${TF_VERSION}_linux_amd64.zip"
+          echo "${TF_SHA256}  $RUNNER_TEMP/tf.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/tf.zip" terraform -d "$RUNNER_TEMP/bin"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
+        with:
+          role-to-assume: ${{ env.APPLY_ROLE }}
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Alert address
+        env:
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+        run: |
+          if [ -n "$ALERT_EMAIL" ]; then echo "TF_VAR_alert_email=$ALERT_EMAIL" >> "$GITHUB_ENV"; fi
+
+      - run: terraform init
+      - run: terraform apply -no-color -lock-timeout=5m -auto-approve

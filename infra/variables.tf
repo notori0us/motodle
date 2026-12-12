@@ -62,7 +62,7 @@ variable "github_transfer_to" {
 }
 
 # Null by default, deliberately: this repo goes public and the tree must carry no email address.
-# Set as a SENSITIVE Terraform variable on the HCP workspace (LAUNCH.md B7); until then the topic
+# Set as the repository secret ALERT_EMAIL (the workflow passes it as TF_VAR_alert_email); until then the topic
 # and alarms exist but nothing is subscribed, and the plan still succeeds.
 variable "alert_email" {
   description = "Address that receives the CloudFront CloudWatch alarm notifications; null = no subscription yet."

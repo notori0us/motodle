@@ -202,9 +202,11 @@ budget valid" (the `schema/*.test.ts` contract suite), not "no diff".
 ## Deploying
 
 The site is S3 + CloudFront at `https://playmotodle.com` (apex canonical; `www` 301s to it).
-Infrastructure is the Terraform root module in `infra/` — state lives in HCP Terraform,
-organization `reenchree`, workspace `motodle`, **execution mode `local`** (plan/apply run on the
-operator's laptop against the AWS SSO `default` profile; no AWS credentials are ever stored in HCP).
+Infrastructure is the Terraform root module in `infra/` — state lives in an S3 bucket, and runs are
+GitHub Actions (`.github/workflows/terraform.yml`) with OIDC roles, no stored AWS credentials: a
+pull request or a merge that touches `infra/` gets a plan, and the apply is a manual
+`gh workflow run terraform.yml --ref main -f apply=true`, approved in the `terraform-apply`
+environment. (HCP Terraform until 2026-12.)
 
 Deploys are automatic: `.github/workflows/deploy.yml` fires on every CI run that succeeds on
 `main`, builds, and syncs `dist/` to the bucket with per-path-class `Cache-Control` headers, then
@@ -217,6 +219,6 @@ invalidates the mutable paths. It reads three repository variables, set once aft
 | `SITE_BUCKET` | `terraform output site_bucket` |
 | `CLOUDFRONT_DISTRIBUTION_ID` | `terraform output distribution_id` |
 
-Full operator runbook (Terraform install, AWS SSO, HCP Terraform login and workspace setup,
+Full operator runbook (Terraform install, AWS SSO, the original HCP Terraform setup, since replaced,
 `init`/`plan`/`apply`, setting the variables above, first deploy, and rollback) and the full
 verification matrix: `docs/PLAN.md` §13.6–§13.7.
