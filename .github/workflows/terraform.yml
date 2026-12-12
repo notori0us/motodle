@@ -1,6 +1,7 @@
 # infra/ Terraform: plan on pull requests and on merge to main, apply by hand, nightly drift check.
 # Credentials are OIDC only (roles in terraform-aws ci_motodle.tf): pull requests, main pushes and
-# the drift check get the read-only plan role; only a manual run on main assumes the apply role.
+# the drift check get the read-only plan role; only the manual apply job, in the main-only
+# environment terraform-apply, assumes the apply role.
 #   gh workflow run terraform.yml --ref main -f apply=true
 name: Terraform
 
@@ -22,11 +23,6 @@ on:
 permissions:
   contents: read
 
-# One run at a time against the state; never cancel a run that may be applying.
-concurrency:
-  group: terraform
-  cancel-in-progress: false
-
 env:
   TF_VERSION: "1.16.1"
   TF_SHA256: 745d33b4b02b7980c62a38ec1beea24ee084ea8caf3f503c200554bd9a0cbe49 # terraform_1.16.1_linux_amd64.zip
@@ -47,6 +43,10 @@ jobs:
       !(github.event_name == 'workflow_dispatch' && inputs.apply) &&
       (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
     runs-on: ubuntu-24.04
+    # Plans take no lock and write nothing, so they never queue behind (or evict) an apply.
+    concurrency:
+      group: terraform-plan-${{ github.ref }}
+      cancel-in-progress: true
     permissions:
       contents: read
       id-token: write
@@ -83,14 +83,15 @@ jobs:
         id: plan
         run: |
           set +e
-          terraform plan -no-color -lock-timeout=5m -detailed-exitcode > "$RUNNER_TEMP/plan.txt" 2>&1
+          terraform plan -no-color -lock=false -detailed-exitcode > "$RUNNER_TEMP/plan.txt" 2>&1
           code=$?
           cat "$RUNNER_TEMP/plan.txt"
           echo "exitcode=$code" >> "$GITHUB_OUTPUT"
           [ "$code" -ne 1 ]
 
+      # Also after a failed plan, so the comment never shows a stale green one.
       - name: Comment the plan on the pull request
-        if: github.event_name == 'pull_request'
+        if: (success() || failure()) && github.event_name == 'pull_request' && steps.plan.outputs.exitcode != ''
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ github.event.pull_request.number }}
@@ -99,7 +100,7 @@ jobs:
             echo '### Terraform plan'
             echo
             echo '```'
-            grep -vE '^(Acquiring|Releasing) state lock|: Refreshing state\.\.\.|: Reading\.\.\.|: Read complete after|: Preparing import\.\.\.' "$RUNNER_TEMP/plan.txt" | tail -c 60000
+            grep -vE '^(Acquiring|Releasing) state lock|: Refreshing state\.\.\.|: Reading\.\.\.|: Read complete after|: Preparing import\.\.\.' "$RUNNER_TEMP/plan.txt" | tail -c 60000 | iconv -c -f utf-8 -t utf-8 || true
             echo '```'
           } > "$RUNNER_TEMP/comment.md"
           gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --edit-last --create-if-none --body-file "$RUNNER_TEMP/comment.md"
@@ -113,6 +114,12 @@ jobs:
   apply:
     if: github.event_name == 'workflow_dispatch' && inputs.apply && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
+    environment: terraform-apply # restricted to main + owner approval; the apply role trusts only this
+    # Its own group: GitHub keeps one pending run per group and drops older ones, and a plan
+    # must never be what drops a pending apply. Never cancel one that is running.
+    concurrency:
+      group: terraform-apply
+      cancel-in-progress: false
     permissions:
       contents: read
       id-token: write

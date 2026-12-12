@@ -205,7 +205,8 @@ The site is S3 + CloudFront at `https://playmotodle.com` (apex canonical; `www` 
 Infrastructure is the Terraform root module in `infra/` — state lives in an S3 bucket, and runs are
 GitHub Actions (`.github/workflows/terraform.yml`) with OIDC roles, no stored AWS credentials: a
 pull request or a merge that touches `infra/` gets a plan, and the apply is a manual
-`gh workflow run terraform.yml --ref main -f apply=true`. (HCP Terraform until 2026-12.)
+`gh workflow run terraform.yml --ref main -f apply=true`, approved in the `terraform-apply`
+environment. (HCP Terraform until 2026-12.)
 
 Deploys are automatic: `.github/workflows/deploy.yml` fires on every CI run that succeeds on
 `main`, builds, and syncs `dist/` to the bucket with per-path-class `Cache-Control` headers, then
