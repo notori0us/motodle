@@ -1,6 +1,5 @@
 terraform {
-  # D9 withdrew use_lockfile, so the cloud{} block only truly needs >= 1.1; pinned to match the
-  # pinned operator/agent install (§13.6 step 1) rather than left as a stale, non-load-bearing floor.
+  # The S3 backend's use_lockfile needs >= 1.11; pinned to match the workflow and operator install.
   required_version = ">= 1.16"
 
   required_providers {
