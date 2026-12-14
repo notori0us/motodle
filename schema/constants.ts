@@ -29,9 +29,9 @@ export const MIN_SOURCE_WIDTH = Math.ceil(MIN_LEVEL1_PX / DEFAULT_CROP_FRACTIONS
 export const DEFAULT_FOCUS = { x: 0.5, y: 0.5 } as const;
 
 // ---------------------------------------------------------------------------------------------
-// CSP (§13.2.3 / §13.2.6 D4) — served in production by infra/variables.tf's
-// content_security_policy default, and here so vite.config.ts's `preview.headers` (§13.5.2) and
-// the app can share one string. schema/csp-contract.test.ts asserts the two never drift.
+// CSP (§13.2.3 / §13.2.6 D4) — served in production by CloudFront, whose copy of this string
+// lives with the infrastructure code outside this repo; change both together. Here so
+// vite.config.ts's `preview.headers` (§13.5.2) and the app share one string.
 // ---------------------------------------------------------------------------------------------
 
 export const CONTENT_SECURITY_POLICY =
