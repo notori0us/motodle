@@ -1,5 +1,7 @@
 # Motodle launch plan
 
+> **2026-12: `infra/` no longer lives in this repo.** The Terraform described here moved, unchanged, to the operator's private infrastructure repo after HCP Terraform was dropped (HCSEC-2026-64). Every `infra/` path and every HCP Terraform step below is kept as the design record only.
+
 **Repo:** `the repo root` · **Live:** https://playmotodle.com · **Date:** 2026-09-03
 
 Produced by a recon → plan → critique workflow: four recon reports, one consolidated plan, then two

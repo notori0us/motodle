@@ -202,21 +202,22 @@ budget valid" (the `schema/*.test.ts` contract suite), not "no diff".
 ## Deploying
 
 The site is S3 + CloudFront at `https://playmotodle.com` (apex canonical; `www` 301s to it).
-Infrastructure is the Terraform root module in `infra/` — state lives in HCP Terraform,
-organization `reenchree`, workspace `motodle`, **execution mode `local`** (plan/apply run on the
-operator's laptop against the AWS SSO `default` profile; no AWS credentials are ever stored in HCP).
+The infrastructure (bucket, distribution, certificate, DNS records, access logs, alarms and the
+deploy role) is Terraform kept outside this repository since 2026-12, in the operator's private
+infrastructure repo, so that nothing here but the deploy workflow below holds AWS access. It was
+`infra/` in this repo before that; the design record is `docs/PLAN.md` §13 and `docs/LAUNCH.md`.
 
 Deploys are automatic: `.github/workflows/deploy.yml` fires on every CI run that succeeds on
 `main`, builds, and syncs `dist/` to the bucket with per-path-class `Cache-Control` headers, then
-invalidates the mutable paths. It reads three repository variables, set once after the first
-`terraform apply` from that run's `terraform output`:
+invalidates the mutable paths. It reads three repository variables, set from that Terraform's
+outputs:
 
 | Variable | Source |
 |---|---|
-| `AWS_DEPLOY_ROLE_ARN` | `terraform output deploy_role_arn` |
-| `SITE_BUCKET` | `terraform output site_bucket` |
-| `CLOUDFRONT_DISTRIBUTION_ID` | `terraform output distribution_id` |
+| `AWS_DEPLOY_ROLE_ARN` | output `motodle_deploy_role_arn` |
+| `SITE_BUCKET` | output `motodle_site_bucket` |
+| `CLOUDFRONT_DISTRIBUTION_ID` | output `motodle_distribution_id` |
 
-Full operator runbook (Terraform install, AWS SSO, HCP Terraform login and workspace setup,
+Original operator runbook, now historical for the Terraform parts (Terraform install, AWS SSO, HCP Terraform setup,
 `init`/`plan`/`apply`, setting the variables above, first deploy, and rollback) and the full
 verification matrix: `docs/PLAN.md` §13.6–§13.7.

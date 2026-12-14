@@ -1,5 +1,7 @@
 # Motodle — Implementation Plan
 
+> **2026-12: `infra/` no longer lives in this repo.** The Terraform described here moved, unchanged, to the operator's private infrastructure repo after HCP Terraform was dropped (HCSEC-2026-64). Every `infra/` path and every HCP Terraform step below is kept as the design record only.
+
 A daily motorbike guessing game (Cardle-style, Wordle-shaped). Fully static. One puzzle per day, the
 same for everyone.
 

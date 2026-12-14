@@ -1,5 +1,7 @@
 # Migrating `motodle` Terraform to HCP remote, VCS-driven runs with dynamic AWS credentials
 
+> **SUPERSEDED 2026-12.** HCP Terraform was dropped after HCSEC-2026-64 (unauthorized access; the service was suspended and the state never came back), and `infra/` moved, unchanged, to the operator's private infrastructure repo, where it is planned and applied with everything else. Kept as the design record only.
+
 > **Status 2026-09-04: COMPLETE.** Role `motodle-terraform-run` applied via terraform-core PRs #1 and #2 (two data-source read permissions added after the first remote plan hit AccessDenied). Varset de-globalized and pinned to terraform-core, vars `env`. Workspace `motodle`: remote execution, VCS `notori0us/motodle`, working directory `infra`, trigger `infra/**`, auto-apply off. First clean plan-only: `run-rQM8zZXwhgToi566`, 0 changes, assumed role `motodle-terraform-run`. From here, `infra/` changes are plan-on-push with a manual Confirm & Apply in HCP; `terraform apply` from a laptop is refused.
 
 *Researched 2026-09-04 against the live HCP API, the live AWS account `051946164308`, and current HashiCorp docs. Nothing was changed by the research. Goal: nobody ever runs `terraform apply` from a laptop again — the same posture `terraform-core` already has.*
