@@ -10,9 +10,7 @@ data/review/*
 test-results/
 playwright-report/
 
-# Terraform. infra/.terraform.lock.hcl IS committed; nothing else here is.
-infra/.terraform/
-infra/tfplan
+# Terraform left this repo 2026-12; keep stray state out anyway.
 *.tfstate
 *.tfstate.backup
 node-compile-cache/
